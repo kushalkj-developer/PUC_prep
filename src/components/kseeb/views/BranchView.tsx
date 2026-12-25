@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowRight, BookMarked } from "lucide-react";
-import { BRANCHES, SUBJECTS, getPapers, type BranchId, type Subject } from "../data";
+import { BRANCHES, SUBJECTS, type BranchId, type Subject } from "../data";
 import { getSubjectIcon } from "../subjectIcons";
 import { Chip, StaggerItem, ViewHeader } from "./shared";
 
@@ -29,9 +29,6 @@ export function BranchView({ branch, onBack, navigateSubject }: BranchViewProps)
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {SUBJECTS.map((subject: Subject, i: number) => {
           const Icon = getSubjectIcon(subject.id);
-          const paperCount = getPapers(branch, subject.id).length;
-          const countLabel =
-            branch === "models" ? `${paperCount} model sets` : `${paperCount} years of papers`;
           return (
             <StaggerItem key={subject.id} index={i}>
               <motion.button
@@ -75,16 +72,13 @@ export function BranchView({ branch, onBack, navigateSubject }: BranchViewProps)
                     <Chip className="border-white/10 bg-white/5 text-slate-300">
                       <BookMarked size={12} aria-hidden="true" /> {subject.chapters} chapters
                     </Chip>
-                    <Chip className="border-white/10 bg-white/5 text-slate-300">
-                      {countLabel}
-                    </Chip>
                   </div>
 
                   <div
                     className="mt-4 flex items-center gap-2 text-sm font-semibold transition-all group-hover:gap-3"
                     style={{ color: subject.accent }}
                   >
-                    Open papers
+                    Open chapters
                     <ArrowRight size={15} aria-hidden="true" />
                   </div>
                 </div>

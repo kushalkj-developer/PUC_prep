@@ -37,20 +37,22 @@ interface BranchCardDef {
   countLabel: string;
 }
 
+const TOTAL_CHAPTERS = SUBJECTS.reduce((sum, s) => sum + s.chapters, 0);
+
 const BRANCH_CARDS: BranchCardDef[] = [
   {
     branch: "models",
     icon: FileStack,
     gradient: "from-cyan-400 to-violet-500",
     glow: "rgba(34,211,238,0.25)",
-    countLabel: `${SUBJECTS.length * 4} curated sets`,
+    countLabel: `${TOTAL_CHAPTERS} chapters · Q&A`,
   },
   {
     branch: "pyqs",
     icon: History,
     gradient: "from-fuchsia-400 to-violet-500",
     glow: "rgba(240,171,252,0.22)",
-    countLabel: "2015 → 2024 · 10 years",
+    countLabel: `${TOTAL_CHAPTERS} chapters · Q&A`,
   },
 ];
 
@@ -109,7 +111,7 @@ export function HomeView({ stats, navigate }: HomeViewProps) {
               : "0 focused minutes"}
           </Chip>
           <Chip className="hidden border-white/10 bg-white/5 text-slate-300 sm:inline-flex">
-            {SUBJECTS.length} subjects · {SUBJECTS.length * 14} papers
+            {SUBJECTS.length} subjects · {TOTAL_CHAPTERS} chapters
           </Chip>
         </div>
       </motion.div>
@@ -173,7 +175,7 @@ export function HomeView({ stats, navigate }: HomeViewProps) {
               view: { view: "stats" } as Route,
               icon: BarChart3,
               title: "Study Stats",
-              desc: "Streaks, subject visits, papers opened and focused minutes at a glance.",
+              desc: "Streaks, subject visits and focused minutes at a glance.",
               accent: "#a78bfa",
             },
           ] as Array<{ view: Route; icon: LucideIcon; title: string; desc: string; accent: string }>

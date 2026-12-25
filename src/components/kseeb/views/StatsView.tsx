@@ -6,7 +6,6 @@ import {
   AlertTriangle,
   CalendarClock,
   Eye,
-  FileStack,
   Flame,
   Timer,
   Trash2,
@@ -92,7 +91,7 @@ export function StatsView({ stats, onStatsChange }: StatsViewProps) {
       <ViewHeader
         eyebrow="Telemetry"
         title="Study Stats"
-        subtitle="Your progress dashboard — focus time, streaks, papers opened and exam countdown, all stored locally on this device."
+        subtitle="Your progress dashboard — focus time, streaks and exam countdown, all stored locally on this device."
         accent="#a78bfa"
       />
 
@@ -140,13 +139,12 @@ export function StatsView({ stats, onStatsChange }: StatsViewProps) {
       </StaggerItem>
 
       {/* KPI grid */}
-      <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+      <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
         {(
           [
             { label: "Focused time", value: formatDurationLong(stats.focusSeconds), icon: Zap, accent: "#34d399" },
             { label: "Sessions", value: String(stats.focusSessions), icon: Timer, accent: "#22d3ee" },
             { label: "Focus breaks", value: String(stats.focusBreaks), icon: AlertTriangle, accent: "#fbbf24" },
-            { label: "Papers opened", value: String(stats.papersOpened), icon: FileStack, accent: "#f0abfc" },
             { label: "Streak", value: `${stats.streak}d`, icon: Flame, accent: "#fb923c" },
             { label: "Subjects visited", value: `${subjectsVisited}/6`, icon: Eye, accent: "#a78bfa" },
           ] as const
@@ -265,8 +263,8 @@ export function StatsView({ stats, onStatsChange }: StatsViewProps) {
                   <AlertDialogHeader>
                     <AlertDialogTitle>Reset all study stats?</AlertDialogTitle>
                     <AlertDialogDescription>
-                      This clears focus history, streaks, subject visits and paper counts stored on
-                      this device. Your custom exam date stays.
+                      This clears focus history, streaks and subject visits stored on this device.
+                      Your custom exam date stays.
                     </AlertDialogDescription>
                   </AlertDialogHeader>
                   <AlertDialogFooter>

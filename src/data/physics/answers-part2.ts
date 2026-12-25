@@ -1,0 +1,422 @@
+import type { PhysicsAnswer } from "./types";
+
+const TOPPER_MICROWAVES: PhysicsAnswer = {
+  sourceType: "topper",
+  sourceRef: "Mar 2025 Topper Booklet 1, p. 6 (2/2 Marks)",
+  croppedImages: [
+    {
+      src: "/assets/physics-answers/topper_ch8_microwaves.jpg",
+      caption: "Evaluated 70/70 topper script — Uses of microwaves (2/2)",
+      marksCovered: "2 / 2 marks",
+    },
+  ],
+  steps: [
+    "Used in radar systems for aircraft navigation and telecommunication.",
+    "Used in microwave ovens for cooking/heating and in speed guns.",
+  ],
+};
+
+const TOPPER_TIR: PhysicsAnswer = {
+  sourceType: "topper",
+  sourceRef: "Mar 2025 Topper Booklet 1, p. 6 (2/2 Marks)",
+  croppedImages: [
+    {
+      src: "/assets/physics-answers/topper_ch9_tir.jpg",
+      caption: "Evaluated 70/70 topper script — Conditions for total internal reflection (2/2)",
+      marksCovered: "2 / 2 marks",
+    },
+  ],
+  steps: [
+    "Light must travel from an optically denser medium to an optically rarer medium.",
+    "The angle of incidence in the denser medium must be greater than the critical angle (i > i_c).",
+  ],
+};
+
+const TOPPER_HUYGENS_SNELL: PhysicsAnswer = {
+  sourceType: "topper",
+  sourceRef: "Mar 2025 Topper Booklet 2, pp. 27–28 (5/5 Marks)",
+  croppedImages: [
+    {
+      src: "/assets/physics-answers/topper_ch10_huygens_snell.jpg",
+      caption: "Evaluated 70/70 topper script — Huygens principle & Snell's law proof (5/5)",
+      marksCovered: "5 / 5 marks",
+    },
+  ],
+  steps: [
+    "Wavefront: Locus of all points oscillating in the same phase (1 mark).",
+    "For plane wavefront AB refracting from medium 1 (v₁) to medium 2 (v₂): sin i = v₁τ/PQ, sin r = v₂τ/PQ.",
+    "Dividing: sin i / sin r = v₁/v₂ = n₂/n₁ ⇒ n₁ sin i = n₂ sin r (Snell's law) (4 marks).",
+  ],
+};
+
+const TOPPER_BOHR_POSTULATES: PhysicsAnswer = {
+  sourceType: "topper",
+  sourceRef: "Mar 2025 Topper Booklet 1, p. 10 (3/3 Marks)",
+  croppedImages: [
+    {
+      src: "/assets/physics-answers/topper_ch12_bohr_postulates.jpg",
+      caption: "Evaluated 70/70 topper script — Bohr's postulates of hydrogen atom (3/3)",
+      marksCovered: "3 / 3 marks",
+    },
+  ],
+  steps: [
+    "Electrons revolve in discrete stable stationary orbits without radiating energy.",
+    "Angular momentum is quantised: L = mvr = nh/(2π), n = 1, 2, 3, …",
+    "Radiation is emitted/absorbed during transition between orbits: hν = E_i − E_f.",
+  ],
+};
+
+const TOPPER_NUCLEAR_FORCE: PhysicsAnswer = {
+  sourceType: "topper",
+  sourceRef: "Mar 2025 Topper Booklet 1, p. 11 (3/3 Marks)",
+  croppedImages: [
+    {
+      src: "/assets/physics-answers/topper_ch13_nuclear_force.jpg",
+      caption: "Evaluated 70/70 topper script — Features of nuclear force (3/3)",
+      marksCovered: "3 / 3 marks",
+    },
+  ],
+  steps: [
+    "Strongest fundamental attractive force in nature.",
+    "Very short-range (acts over a few femtometres, ~1–3 fm).",
+    "Charge-independent (p–p ≈ p–n ≈ n–n), spin-dependent, and saturated.",
+  ],
+};
+
+const TOPPER_FWR: PhysicsAnswer = {
+  sourceType: "topper",
+  sourceRef: "Mar 2025 Topper Booklet 1, pp. 15–17 (5/5 Marks)",
+  croppedImages: [
+    {
+      src: "/assets/physics-answers/topper_ch14_fwr_circuit.jpg",
+      caption: "Evaluated 70/70 topper script — Full-wave rectifier centre-tap circuit diagram",
+      marksCovered: "2 / 5 marks",
+    },
+    {
+      src: "/assets/physics-answers/topper_ch14_fwr_waveforms.jpg",
+      caption: "Evaluated 70/70 topper script — Input/output waveforms & working (5/5)",
+      marksCovered: "3 / 5 marks",
+    },
+  ],
+  steps: [
+    "Rectification: Converting AC into pulsating DC using diodes.",
+    "Positive half-cycle: A is +ve, B is −ve → D₁ forward biased (conducts), D₂ reverse biased.",
+    "Negative half-cycle: B is +ve, A is −ve → D₂ forward biased (conducts), D₁ reverse biased.",
+    "Current flows through R_L in the same direction during both half-cycles, producing full-wave pulsating DC.",
+  ],
+};
+
+const JEEVITH_FWD_BIAS: PhysicsAnswer = {
+  sourceType: "jeevith-plus-kseeb",
+  sourceRef: "Jeevith II PU Physics, Ch 14, pp. 210–211",
+  croppedImages: [
+    {
+      src: "/assets/physics-answers/jeevith_ch14_fwd_bias.jpg",
+      caption: "Jeevith guide — Forward-biased p-n junction & barrier potential drop",
+      marksCovered: "2 / 5 marks",
+    },
+    {
+      src: "/assets/physics-answers/jeevith_ch14_fwd_vi.jpg",
+      caption: "Jeevith guide — Experimental circuit & forward V–I characteristics",
+      marksCovered: "3 / 5 marks",
+    },
+  ],
+  steps: [
+    "Connect p-region to positive and n-region to negative terminal of DC source.",
+    "Applied voltage opposes barrier potential V₀, lowering barrier height to V₀ − V and narrowing depletion layer.",
+    "Above knee/cut-in voltage (~0.7 V for Si, ~0.3 V for Ge), majority carriers cross easily and current increases exponentially (low resistance).",
+  ],
+  additionalLabel: "Additional Note (KSEEB Scheme)",
+  additionalPoints: [
+    "Define dynamic resistance r_d = ΔV/ΔI from the linear portion of the forward V–I curve.",
+  ],
+};
+
+const kseeb = (finalAnswer: string, steps: string[], answerDiagramKey?: string): PhysicsAnswer => ({
+  sourceType: "kseeb-expert",
+  sourceRef: "KSEEB Scheme of Evaluation (Expert Solution)",
+  finalAnswer,
+  steps,
+  ...(answerDiagramKey ? { answerDiagramKey } : {}),
+});
+
+export const ANSWERS_PART_2: Record<string, PhysicsAnswer> = {
+  // ======================= CHAPTER 8 (26) =======================
+  "26-M1-Q8": kseeb("(c) accelerated charges", ["Electromagnetic waves are produced by accelerating electric charges."]),
+  "25-M1-Q8": kseeb("(c) accelerated charges", ["Accelerated charges radiate EM waves."]),
+  "E1-25-Q9": kseeb("(c) Accelerating charge", ["Accelerating charge is the source of electromagnetic waves."]),
+  "26-M2-Q8": kseeb("(c) Ultraviolet rays", ["UV rays kill germs/bacteria in water purifiers."]),
+  "25-M2-Q8": kseeb("(c) Ultraviolet rays", ["Ultraviolet rays."]),
+  "26-M3-Q8": kseeb("(a) i_d = ε₀ dφ_E/dt", ["Maxwell's displacement current i_d = ε₀ dφ_E/dt."]),
+  "25-M3-Q8": kseeb("(a) i_d = ε₀ dφ_E/dt", ["i_d = ε₀ dφ_E/dt."]),
+  "24-M2-Q8": kseeb("(D) i_d = ε₀ dφ_E/dt", ["i_d = ε₀ dφ_E/dt."]),
+  "26-M4-Q9": kseeb("(c) ∮ B·dl = μ₀i_c + μ₀ε₀ dφ_E/dt", ["Ampere-Maxwell law includes both conduction and displacement currents."]),
+  "26-M5-Q9": kseeb("(a) Microwaves", ["Wavelength order: Microwaves > IR > UV > Gamma rays."]),
+  "M1-25-Q8": kseeb("(a) X-rays", ["Fast-moving electrons striking heavy metal target emit X-rays."]),
+  "24-M1-Q9": kseeb("(C) changing electric field", ["Displacement current arises from a time-varying electric field (flux)."]),
+  "24-M3-Q9": kseeb("(C) Microwaves", ["Microwaves are suitable for aircraft RADAR navigation."]),
+  // Ch 8 2M (13)
+  "26-M1-Q26": kseeb("(a) Infrared · (b) Ultraviolet", ["(a) TV remote switches: Infrared rays (1 mark). (b) LASIK eye surgery: Ultraviolet rays (1 mark)."]),
+  "26-M2-Q26": kseeb("∮ B⃗·dl⃗ = μ₀(i_c + ε₀ dφ_E/dt)", ["Displacement current: current arising due to changing electric flux (1 mark).", "Ampere-Maxwell law: ∮ B⃗·dl⃗ = μ₀i_c + μ₀ε₀ dφ_E/dt (1 mark)."]),
+  "25-M2-Q26": kseeb("∮ B⃗·dl⃗ = μ₀(i_c + ε₀ dφ_E/dt)", ["Define displacement current + Ampere-Maxwell equation."]),
+  "26-M3-Q26": TOPPER_MICROWAVES,
+  "26-M4-Q26": kseeb("(a) Radio waves · (b) X-rays", ["(a) Accelerated charges in conducting wires/antennas: Radio waves. (b) Bombarding metal target with high-energy electrons: X-rays."]),
+  "26-M5-Q26": kseeb("Medical imaging, crystal structure, security", ["Any two: diagnosing bone fractures, studying crystal diffraction, radiotherapy, baggage scanning."]),
+  "E1-25-Q25": kseeb("Medical imaging, radiotherapy, crystal study", ["Any two uses of X-rays."]),
+  "M1-25-Q26": kseeb("i_d = ε₀ dφ_E/dt", ["Current produced by a time-varying electric field/flux (1 mark). Expression: i_d = ε₀ dφ_E/dt (1 mark)."]),
+  "24-M3-Q25": kseeb("i_d = ε₀ dφ_E/dt", ["Define displacement current + expression i_d = ε₀ dφ_E/dt."]),
+  "25-M1-Q26": kseeb("(i) Microwaves · (ii) Ultraviolet", ["(i) Aircraft radar: Microwaves. (ii) LASIK eye surgery: Ultraviolet rays."]),
+  "25-M3-Q26": kseeb("TV remotes, night vision, physiotherapy", ["Any two uses of infrared rays (e.g., remote controls, thermal imaging, keeping greenhouses warm)."]),
+  "24-M1-Q25": kseeb("Water purification, LASIK, sterilisation", ["Any two uses of UV radiations (germicidal lamps, LASIK, burglar alarms, detecting forged currency)."]),
+  "24-M2-Q26": kseeb("(a) Microwaves · (b) Infrared rays", ["(a) RADAR navigation: Microwaves. (b) TV remotes: Infrared rays."]),
+
+  // ======================= CHAPTER 9 (50) =======================
+  "26-M1-Q9": kseeb("(a) virtual and magnified", ["Object between pole and focus of a concave mirror produces a virtual, erect, magnified image."]),
+  "25-M1-Q9": kseeb("(a) virtual and magnified", ["Virtual, erect and magnified."]),
+  "24-M1-Q10": kseeb("(C) virtual enlarged image", ["Within focus of concave mirror → virtual, erect, enlarged image."]),
+  "26-M2-Q9": kseeb("(d) all (i), (ii) and (iii)", ["Angle of minimum deviation depends on prism refractive index, surrounding medium refractive index, and prism angle A."]),
+  "25-M2-Q9": kseeb("(d) all (i), (ii) and (iii)", ["Depends on all three."]),
+  "26-M2-Q10": kseeb("(b) virtual, erect and magnified", ["Simple microscope forms a virtual, erect, magnified image when u < f."]),
+  "25-M2-Q10": kseeb("(b) virtual, erect and magnified", ["Virtual, erect and magnified."]),
+  "26-M3-Q9": kseeb("(c) convex lens of large aperture; m = f₀/fₑ", ["Large-aperture convex objective collects more light; normal adjustment m = f₀/fₑ."]),
+  "25-M3-Q9": kseeb("(c) convex lens of large aperture; m = f₀/fₑ", ["Convex lens of large aperture; m = f₀/fₑ."]),
+  "26-M4-Q10": kseeb("(a) virtual and diminished", ["A convex mirror always forms a virtual, erect and diminished image for a real object."]),
+  "26-M5-Q10": kseeb("(c) refracted ray inside prism is parallel to its base", ["At minimum deviation: i = e, r₁ = r₂ = A/2, refracted ray is parallel to base (for equilateral/symmetric prism)."]),
+  "M1-25-Q9": kseeb("(c) Total internal reflection", ["Optical fibres work on total internal reflection (TIR)."]),
+  "E1-25-Q10": kseeb("(a) Total internal reflection", ["Total internal reflection."]),
+  "24-M2-Q9": kseeb("(C) Image formed by objective is real and inverted", ["In a compound microscope, objective forms a real, inverted, magnified image."]),
+  "24-M3-Q10": kseeb("(C) total internal reflection", ["Angle of incidence > critical angle at denser-to-rarer interface causes TIR."]),
+  // Ch 9 FIB (7)
+  "26-M1-Q19": kseeb("90°", ["At critical angle incidence, the refracted ray grazes the interface (r = 90°)."]),
+  "25-M1-Q19": kseeb("90°", ["90°."]),
+  "26-M3-Q19": kseeb("total internal reflection", ["Total internal reflection."]),
+  "25-M3-Q19": kseeb("total internal reflection", ["Total internal reflection."]),
+  "26-M4-Q18": kseeb("greater", ["From denser to rarer medium, ray bends away from normal → r > i."]),
+  "26-M5-Q18": kseeb("focal length", ["Distance between pole P and principal focus F is focal length f."]),
+  "24-M3-Q19": kseeb("magnified images", ["Microscopes produce large magnified images of small objects."]),
+  // Ch 9 2M (4)
+  "E1-25-Q26": kseeb("n = sin[(A + D_m)/2] / sin(A/2)", ["Write prism refractive index formula (1 mark) + terms: A = angle of prism, D_m = angle of minimum deviation (1 mark)."]),
+  "E1-25-Q27": kseeb("See compound microscope ray diagram", ["Labeled ray diagram showing object AB, real inverted image A'B', and final virtual magnified image A''B'' at near point D."], "ch9-compound-microscope"),
+  "24-M1-Q26": kseeb("(a) Convex lens · (b) Concave parabolic mirror", ["(a) Refracting telescope: convex (converging) lens of large aperture. (b) Reflecting telescope: concave mirror."]),
+  "24-M1-Q27": TOPPER_TIR,
+  // Ch 9 3M (11)
+  "26-M1-Q34": kseeb("m₀ = L / f₀", ["Labeled ray diagram of compound microscope (2 marks) + linear magnification of objective m₀ = v₀/u₀ ≈ L/f₀ (1 mark)."], "ch9-compound-microscope"),
+  "25-M1-Q34": kseeb("m₀ = L / f₀", ["Ray diagram + objective magnification m₀ = L/f₀."], "ch9-compound-microscope"),
+  "26-M2-Q34": kseeb("New Cartesian Sign Convention", ["(1) All distances measured from pole. (2) Distances along incident light are +ve, opposite are −ve. (3) Heights above principal axis are +ve, below are −ve."]),
+  "25-M2-Q34": kseeb("New Cartesian Sign Convention", ["Origin at pole; along incident ray +ve, opposite −ve; upward +ve, downward −ve."]),
+  "26-M3-Q34": kseeb("f = R / 2", ["By law of reflection and paraxial approximation: θ = MD/R and 2θ = MD/f ⇒ 2/R = 1/f ⇒ f = R/2."]),
+  "25-M3-Q34": kseeb("f = R / 2", ["Paraxial ray geometry: θ = MD/R, 2θ = MD/f ⇒ f = R/2."]),
+  "24-M2-Q34": kseeb("f = R / 2", ["Derive f = R/2 using concave mirror geometry (θ = MD/R, 2θ = MD/f)."]),
+  "26-M4-Q34": kseeb("No chromatic aberration · Easier large support", ["Reflecting telescopes use a concave mirror objective (Cassegrain/Newtonian). Advantages: free from chromatic aberration, spherical aberration removed with parabolic mirror, lighter and cheaper to support large apertures."]),
+  "26-M5-Q34": kseeb("Higher light-gathering & resolving power", ["Ray diagram of refracting telescope at normal adjustment (2 marks) + advantage of larger objective diameter: greater light-gathering power/brighter image and higher resolving power (1 mark)."]),
+  "M1-25-Q34": kseeb("Refracting & Reflecting · f₀, fₑ", ["Types: refracting (lens) and reflecting (mirror) telescopes. Magnifying power depends on focal lengths of objective (f₀) and eyepiece (fₑ), m = f₀/fₑ."]),
+  "24-M3-Q34": kseeb("v = −60 cm (real, inverted, magnified)", ["f = R/2 = −15 cm, u = −20 cm. Mirror formula: 1/v = 1/f − 1/u = −1/15 + 1/20 = −1/60 ⇒ v = −60 cm.", "Screen should be placed 60 cm in front of the mirror. Image is real, inverted and magnified (m = −3)."]),
+  // Ch 9 5M Der (4)
+  "26-M3-Q40": kseeb("n = sin[(A + D_m)/2] / sin(A/2)", ["From prism geometry: r₁ + r₂ = A and δ = i + e − A.", "At minimum deviation δ = D_m: i = e and r₁ = r₂ = r ⇒ r = A/2 and i = (A + D_m)/2.", "By Snell's law n = sin i / sin r = sin[(A + D_m)/2] / sin(A/2)."], "ch9-prism"),
+  "25-M3-Q40": kseeb("n = sin[(A + D_m)/2] / sin(A/2)", ["r = A/2, i = (A + D_m)/2 ⇒ n = sin[(A + D_m)/2] / sin(A/2)."], "ch9-prism"),
+  "24-M3-Q40": kseeb("n = sin[(A + D_m)/2] / sin(A/2)", ["n = sin[(A + D_m)/2] / sin(A/2)."], "ch9-prism"),
+  "26-M4-Q40": kseeb("1/f = (n − 1)(1/R₁ − 1/R₂)", ["Refraction at first surface (air → lens): n₂/v₁ − n₁/u = (n₂ − n₁)/R₁.", "Refraction at second surface (lens → air, virtual object v₁): n₁/v − n₂/v₁ = (n₁ − n₂)/R₂.", "Adding both: n₁(1/v − 1/u) = (n₂ − n₁)(1/R₁ − 1/R₂). Setting u = ∞ (v = f) gives 1/f = (n₂₁ − 1)(1/R₁ − 1/R₂)."]),
+  // Ch 9 5M Num (9)
+  "26-M1-Q45": kseeb("R = 22 cm;  f_water = 66.5 cm", ["1/f = (n − 1)(2/R) ⇒ 1/20 = 0.55 × 2/R ⇒ R = 22 cm.", "In water (n_w = 1.33): 1/f_w = (1.55/1.33 − 1)(2/22) = 0.1654 × 0.0909 ⇒ f_w = 66.5 cm."]),
+  "25-M1-Q45": kseeb("R = 22 cm;  f_water = 66.5 cm", ["R = 2(0.55)(20) = 22 cm; f_water = 66.5 cm."]),
+  "26-M2-Q45": kseeb("P = −1.0 D;  f = −100 cm (diverging)", ["P = 1/0.25 + 1/(−0.20) = 4 − 5 = −1.0 D.", "f = 1/P = −1.0 m = −100 cm. Negative → diverging combination."]),
+  "25-M2-Q45": kseeb("P = −1.0 D;  f = −100 cm (diverging)", ["P = −1.0 D, f = −100 cm → diverging lens system."]),
+  "26-M5-Q45": kseeb("v = −11.1 cm;  h_i = +0.89 cm (virtual, erect)", ["1/v = 1/f + 1/u = −1/20 − 1/25 = −9/100 ⇒ v = −11.11 cm (same side as object).", "h_i = h_o (v/u) = 2 × (−11.11 / −25) = +0.89 cm (virtual, erect, diminished)."]),
+  "M1-25-Q45": kseeb("n = 1.5;  f_liquid = ∞ (plane glass sheet)", ["1/12 = (n − 1)(1/10 + 1/15) = (n − 1)(1/6) ⇒ n = 1.5.", "In liquid of n = 1.5: 1/f_liq = (1.5/1.5 − 1)(1/6) = 0 ⇒ f_liq = ∞ (lens disappears, acts as plane plate)."]),
+  "E1-25-Q45": kseeb("f₂ = +20 cm (convex lens)", ["First image acts as virtual object: u = +20 cm, final real image v = +10 cm.", "1/f₂ = 1/v − 1/u = 1/10 − 1/20 = +1/20 ⇒ f₂ = +20 cm."]),
+  "24-M1-Q45": kseeb("n = 1.532;  D_m(water) = 10.3°", ["n = sin[(60+40)/2]/sin(30°) = sin 50°/0.5 = 1.532.", "In water: n_rel = 1.532/1.33 = 1.152 = sin[(60+D_m')/2]/0.5 ⇒ sin[(60+D_m')/2] = 0.576 ⇒ (60+D_m')/2 = 35.17° ⇒ D_m' = 10.3°."]),
+  "24-M2-Q45": kseeb("v = +0.6 m (real, inverted);  shift = 0.1 m away", ["1/v = 1/0.2 − 1/0.3 = 1/0.6 ⇒ v = +0.6 m (real, inverted, magnified).", "For m = −1, object must sit at u = −2f = −0.4 m. Shift = 0.4 − 0.3 = 0.1 m away from lens."]),
+
+  // ======================= CHAPTER 10 (40) =======================
+  "26-M1-Q10": kseeb("(b) 6π", ["Constructive interference requires phase difference Δφ = 2nπ (even multiple of π)."]),
+  "25-M1-Q10": kseeb("(b) 6π", ["Even multiple of π: 6π."]),
+  "26-M1-Q11": kseeb("(d) Light waves exhibit both diffraction and polarization", ["Light is a transverse wave, so it shows both diffraction and polarisation (sound is longitudinal)."]),
+  "25-M1-Q11": kseeb("(d) Light waves exhibit both diffraction and polarization", ["Transverse EM waves exhibit both diffraction and polarisation."]),
+  "26-M2-Q11": kseeb("(a) Both correct and II explains I", ["λ_light (~500 nm) << everyday obstacle size, so diffraction is rarely noticeable."]),
+  "25-M2-Q11": kseeb("(a) Both correct and II explains I", ["Both statements true and II explains I."]),
+  "26-M3-Q10": kseeb("(c) I correct but II is wrong", ["Wavefront is a surface of constant phase; a plane wave through a thin prism emerges as a tilted PLANE wavefront (not spherical)."]),
+  "25-M3-Q10": kseeb("(c) I correct but II is wrong", ["Statement I true, II false."]),
+  "26-M4-Q11": kseeb("(d) a prism", ["A thin prism turns a plane wavefront into another plane wavefront (tilted)."]),
+  "26-M5-Q11": kseeb("(b) frequency", ["Frequency stays constant across media during refraction."]),
+  "M1-25-Q10": kseeb("(c) Control the intensity of light", ["Polaroids reduce glare / control light intensity."]),
+  "E1-25-Q11": kseeb("(d) (i)→(q);(ii)→(r);(iii)→(p)", ["Interference: superposition; diffraction: bending at edges; polarisation: restricting vibrations to one plane."]),
+  "24-M1-Q11": kseeb("(D) (I₀/2)cos²θ", ["First polaroid gives I₀/2; second transmits (I₀/2)cos²θ by Malus's law."]),
+  "24-M2-Q10": kseeb("(D) all types of waves", ["Diffraction is exhibited by all waves (light, sound, water, matter)."]),
+  "24-M3-Q11": kseeb("(D) all (a), (b) and (c)", ["Sustained interference needs coherent, narrow, and very close sources."]),
+  // Ch 10 FIB (11)
+  "26-M2-Q19": kseeb("polarisation", ["Polarisation proves light waves are transverse."]),
+  "25-M2-Q19": kseeb("polarisation", ["Polarisation."]),
+  "26-M3-Q20": kseeb("diffraction", ["Bending of light into geometrical shadow is diffraction."]),
+  "25-M3-Q20": kseeb("diffraction", ["Diffraction."]),
+  "24-M3-Q20": kseeb("diffraction", ["Diffraction."]),
+  "26-M4-Q19": kseeb("polaroid", ["A polaroid demonstrates transverse nature of light."]),
+  "26-M5-Q19": kseeb("interference", ["Interference redistributes light energy without violating conservation."]),
+  "M1-25-Q19": kseeb("decreasing", ["Secondary maxima intensities keep decreasing rapidly."]),
+  "E1-25-Q19": kseeb("transverse", ["Polarisation is explained by transverse nature of light."]),
+  "24-M2-Q19": kseeb("transverse", ["Light waves are transverse in nature."]),
+  "24-M1-Q19": kseeb("phase", ["A wavefront is a locus of points of constant phase."]),
+  // Ch 10 2M & 3M (2)
+  "24-M3-Q26": kseeb("Sunglasses, LCD screens, 3D movies", ["Any two uses of polaroids: glare-reducing sunglasses, car headlights/windshields, 3D glasses, stress analysis."]),
+  "24-M3-Q35": kseeb("∠i = ∠r", ["Draw incident plane wavefront AB and reflected wavefront CD touching mirror after time τ. Since BC = AD = vτ, right triangles △ABC ≅ △ADC ⇒ sin i = sin r ⇒ ∠i = ∠r."], "ch10-huygens-reflection"),
+  // Ch 10 5M Der (9)
+  "26-M1-Q40": TOPPER_HUYGENS_SNELL,
+  "E1-25-Q40": TOPPER_HUYGENS_SNELL,
+  "25-M1-Q40": TOPPER_HUYGENS_SNELL,
+  "26-M2-Q40": kseeb("y = 2a cos(φ/2) sin(ωt + φ/2) · 2 uses", ["(i) Let y₁ = a sin ωt and y₂ = a sin(ωt + φ). Resultant y = y₁ + y₂ = 2a cos(φ/2) sin(ωt + φ/2) (amplitude R = 2a cos(φ/2)) (3 marks).", "(ii) Uses of polaroids: sunglasses to cut glare, 3D cinema glasses (2 marks)."]),
+  "25-M2-Q40": kseeb("y = 2a cos(φ/2) sin(ωt + φ/2) · 2 uses", ["Resultant displacement y = 2a cos(φ/2) sin(ωt + φ/2) (3 marks) + two polaroid uses (2 marks)."]),
+  "26-M5-Q40": kseeb("∠i = ∠r  ·  Δx = nλ / (2n+1)λ/2", ["(i) Huygens reflection proof: △ABC ≅ △ADC ⇒ ∠i = ∠r (3 marks).", "(ii) Constructive: path diff Δx = nλ; Destructive: Δx = (n + ½)λ (2 marks)."], "ch10-huygens-reflection"),
+  "M1-25-Q40": kseeb("y = 2a cos(φ/2) sin(ωt + φ/2) · Δφ = 2nπ / (2n+1)π", ["(a) Resultant displacement of two coherent waves (3 marks).", "(b) Constructive: Δφ = 2nπ; Destructive: Δφ = (2n + 1)π (2 marks)."]),
+  "24-M1-Q40": kseeb("y = 2a cos(φ/2) sin(ωt + φ/2) · Δφ = 2nπ / (2n+1)π", ["(a) Superposition derivation (3 marks). (b) Phase difference conditions: 2nπ and (2n + 1)π (2 marks)."]),
+  "24-M2-Q40": kseeb("Wavefront · Prism bending · 2 differences", ["(a) Locus of points oscillating in same phase (1 mark). (b) Lower part traverses thicker glass longer → wavefront tilts toward base (2 marks). (c) Constructive (max intensity, crest+crest, Δφ=2nπ) vs Destructive (min intensity, crest+trough, Δφ=(2n+1)π) (2 marks)."]),
+  // Ch 10 5M Num (3)
+  "26-M3-Q45": kseeb("λ = 481.5 nm;  y₅(dark) = 6.5 mm", ["y₉(bright) = 9λD/d ⇒ λ = (1.3 × 10⁻² × 0.5 × 10⁻³)/(9 × 1.5) = 4.815 × 10⁻⁷ m = 481.5 nm.", "y₅(dark) = 4.5 λD/d = 4.5 × (1.3 × 10⁻²/9) = 0.0065 m = 6.5 mm."]),
+  "25-M3-Q45": kseeb("λ = 481.5 nm;  y₅(dark) = 6.5 mm", ["λ = 481.5 nm; y₅(dark) = 6.5 mm."]),
+  "26-M4-Q45": kseeb("λ = 514.3 nm", ["y₄(bright) − y₁(dark) = (4 − 0.5)λD/d = 3.5 λD/d = 0.6 × 10⁻² m.", "λ = (0.6 × 10⁻² × 0.3 × 10⁻³)/(3.5 × 1) = 5.143 × 10⁻⁷ m = 514.3 nm."]),
+
+  // ======================= CHAPTER 11 (38) =======================
+  "26-M1-Q12": kseeb("(c) stopping potential vs frequency", ["V₀ = (h/e)ν − φ₀/e gives a straight line with slope h/e."]),
+  "25-M1-Q12": kseeb("(c) stopping potential vs frequency", ["Slope of V₀ vs ν graph is h/e."]),
+  "26-M2-Q12": kseeb("(c) field emission", ["High electric field (~10⁸ V/m) pulling electrons out is field emission."]),
+  "25-M2-Q12": kseeb("(c) field emission", ["Field emission."]),
+  "26-M3-Q11": kseeb("(d) y=photocurrent, x=intensity", ["Photocurrent is directly proportional to intensity → straight line through origin."]),
+  "25-M3-Q11": kseeb("(d) y=photocurrent, x=intensity", ["Photocurrent ∝ intensity."]),
+  "26-M3-Q12": kseeb("(b) electron", ["λ = h/(mv). At same speed, smallest mass (electron) has longest wavelength."]),
+  "25-M3-Q12": kseeb("(b) electron", ["Lightest particle (electron) gives longest λ."]),
+  "26-M4-Q12": kseeb("(c) both total energy and total momentum are conserved", ["In photon-particle collisions, both total energy and total momentum are conserved."]),
+  "26-M5-Q12": kseeb("(a) thermionic emission", ["Heating a metal emits electrons via thermionic emission."]),
+  "24-M1-Q12": kseeb("(B) thermionic emission", ["Thermionic emission."]),
+  "M1-25-Q11": kseeb("(a) λ_e > λ_p", ["Since m_e < m_p at equal speed, λ_e = h/(m_e v) > λ_p."]),
+  "E1-25-Q12": kseeb("(d) neither deflected by electric field nor by magnetic field", ["Photons are electrically neutral, so undeflected by E⃗ and B⃗."]),
+  "24-M2-Q11": kseeb("(B) the stopping potential increases", ["Higher frequency increases K_max = hν − φ₀, so stopping potential V₀ increases."]),
+  "24-M3-Q12": kseeb("(A) charge", ["λ = h/p = h/(mv) does not depend on charge."]),
+  // Ch 11 FIB (10)
+  "26-M1-Q20": kseeb("work function", ["Minimum energy to escape metal surface is work function (φ₀)."]),
+  "25-M1-Q20": kseeb("work function", ["Work function."]),
+  "26-M2-Q20": kseeb("intensity", ["Photoelectrons emitted per second ∝ intensity of incident light."]),
+  "25-M2-Q20": kseeb("intensity", ["Intensity."]),
+  "26-M4-Q20": kseeb("smaller / shorter", ["λ = h/p ⇒ larger momentum gives smaller de Broglie wavelength."]),
+  "26-M5-Q20": kseeb("photons (or neutrons)", ["Electric and magnetic fields cannot deflect neutral photons."]),
+  "M1-25-Q20": kseeb("photons", ["Quanta/particles of light energy are photons."]),
+  "E1-25-Q20": kseeb("matter (de Broglie)", ["Waves associated with moving particles are matter waves."]),
+  "24-M1-Q20": kseeb("photons", ["Photons."]),
+  "24-M2-Q20": kseeb("zero", ["A photon carries zero electric charge."]),
+  // Ch 11 3M (12)
+  "26-M1-Q35": kseeb("λ = h/p = h/(mv)", ["Matter waves: waves associated with moving material particles (1 mark). de Broglie hypothesis: λ = h/p = h/(mv), showing wave-particle duality of matter (2 marks)."]),
+  "25-M1-Q35": kseeb("λ = h/p = h/(mv)", ["Define matter waves + de Broglie wavelength formula."]),
+  "26-M2-Q35": kseeb("Three properties of photon", ["(1) Travels at speed of light c in vacuum. (2) Energy E = hν, momentum p = h/λ. (3) Electrically neutral (undeflected by E⃗, B⃗)."]),
+  "25-M2-Q35": kseeb("Three properties of photon", ["Speed c, energy hν / momentum h/λ, electrically neutral."]),
+  "26-M3-Q35": kseeb("ν₀ = 5.17 × 10¹⁴ Hz", ["ν₀ = φ₀ / h = (2.14 × 1.6 × 10⁻¹⁹) / (6.626 × 10⁻³⁴) = 5.17 × 10¹⁴ Hz."]),
+  "25-M3-Q35": kseeb("ν₀ = 5.17 × 10¹⁴ Hz", ["ν₀ = φ₀/h = 5.17 × 10¹⁴ Hz."]),
+  "26-M4-Q35": kseeb("Threshold ν₀, I ∝ intensity, instantaneous", ["(1) Exists a threshold frequency ν₀. (2) Photocurrent ∝ intensity. (3) Emission is instantaneous (~10⁻⁹ s) / K_max depends linearly on ν."], "ch11-photoelectric-graphs"),
+  "M1-25-Q35": kseeb("Threshold ν₀, I ∝ intensity, instantaneous", ["Any three experimental observations of photoelectric effect."], "ch11-photoelectric-graphs"),
+  "E1-25-Q34": kseeb("Threshold ν₀, I ∝ intensity, instantaneous", ["Any three experimental observations."], "ch11-photoelectric-graphs"),
+  "24-M1-Q34": kseeb("Threshold ν₀, I ∝ intensity, instantaneous", ["Any three experimental results."], "ch11-photoelectric-graphs"),
+  "26-M5-Q35": kseeb("K_max = hν − φ₀", ["Einstein's equation: hν = φ₀ + ½ mv_max² (1 mark). Explains (i) threshold frequency: if hν < φ₀, K_max < 0 so no emission; (ii) linear dependence of K_max on ν (2 marks)."]),
+  "24-M2-Q35": kseeb("K_max = hν − φ₀", ["Each photon of energy hν transfers all energy to one electron: φ₀ overcomes binding, remaining appears as K_max = hν − φ₀."]),
+  // Ch 11 5M Num (1)
+  "24-M3-Q45": kseeb("h = 6.61 × 10⁻³⁴ J s", ["eV₁ = hc/λ₁ − φ₀; eV₂ = hc/λ₂ − φ₀. Subtracting: e(V₁ − V₂) = hc(1/λ₁ − 1/λ₂).", "h = [1.6 × 10⁻¹⁹ × (0.96 − 0.34)] / [3 × 10⁸ × (1/400×10⁻⁹ − 1/500×10⁻⁹)] = 6.61 × 10⁻³⁴ J s."]),
+
+  // ======================= CHAPTER 12 (28) =======================
+  "26-M1-Q13": kseeb("(b) n = 1", ["E_n = −13.6/n² eV is lowest (most negative = −13.6 eV) for ground state n = 1."]),
+  "25-M1-Q13": kseeb("(b) n = 1", ["Lowest energy is E₁ = −13.6 eV at n = 1."]),
+  "26-M2-Q13": kseeb("(b) K>0, U<0, E<0", ["For a bound electron: K > 0, U = −2K < 0, E = −K < 0."]),
+  "25-M2-Q13": kseeb("(b) K>0, U<0, E<0", ["K > 0, U < 0, E < 0."]),
+  "26-M3-Q13": kseeb("(d) origin of line spectra of hydrogen atom", ["Rutherford's model fails to explain discrete line spectra and atomic stability."]),
+  "25-M3-Q13": kseeb("(d) origin of line spectra of hydrogen atom", ["Origin of line spectra."]),
+  "26-M4-Q13": kseeb("(b) n²", ["Bohr radius r_n = n² a₀ ∝ n²."]),
+  "26-M5-Q13": kseeb("(c) K = −E", ["Since E = K + U = K − 2K = −K, kinetic energy K = −E."]),
+  "M1-25-Q12": kseeb("(b) Quantum model", ["Bohr introduced quantised angular momentum → quantum model."]),
+  "M1-25-Q13": kseeb("(d) K increases and U decreases", ["Dropping to lower orbit (smaller r): K = kZe²/(2r) increases, U = −kZe²/r becomes more negative (decreases)."]),
+  "E1-25-Q13": kseeb("(b) 13.6 eV", ["Ionisation energy from ground state (−13.6 eV to 0 eV) is +13.6 eV."]),
+  "24-M1-Q13": kseeb("(A) most of the region in an atom is empty space", ["Most α-particles pass straight through because atoms are mostly empty space."]),
+  "24-M2-Q12": kseeb("(A) 180°", ["Head-on collision (b ≈ 0) gives back-scattering angle θ = 180°."]),
+  "24-M2-Q13": kseeb("(D) 4 and 2λ/π", ["4 complete wavelengths around orbit ⇒ n = 4. 2πr_n = 4λ ⇒ r_n = 2λ/π."]),
+  "24-M3-Q13": kseeb("(B) K positive, U and E negative", ["K > 0, U < 0, E < 0."]),
+  // Ch 12 2M (11)
+  "26-M1-Q27": kseeb("Any two limitations of Bohr's model", ["(1) Applicable only to hydrogen/one-electron atoms. (2) Cannot explain fine structure / Zeeman / Stark effects or relative spectral line intensities."]),
+  "25-M1-Q27": kseeb("Any two limitations of Bohr's model", ["Only valid for H-like atoms; fails for fine structure and relative intensities."]),
+  "24-M3-Q27": kseeb("Any two limitations of Bohr's model", ["Fails for multi-electron atoms; cannot explain Zeeman effect / fine structure."]),
+  "26-M2-Q27": kseeb("θ = 180° for minimum impact parameter", ["Impact parameter: perpendicular distance of initial velocity vector of α-particle from centre of nucleus (1 mark). For b = 0 (minimum): scattering angle θ = 180° (1 mark)."]),
+  "25-M2-Q27": kseeb("θ = 180° for minimum impact parameter", ["Define impact parameter + θ = 180°."]),
+  "26-M3-Q27": kseeb("r₂ = 2.12 × 10⁻¹⁰ m", ["r_n = n² r₁ ⇒ r₂ = 2² × 5.3 × 10⁻¹¹ = 4 × 5.3 × 10⁻¹¹ = 2.12 × 10⁻¹⁰ m."]),
+  "25-M3-Q27": kseeb("r₂ = 2.12 × 10⁻¹⁰ m", ["r₂ = 4 × 5.3 × 10⁻¹¹ = 2.12 × 10⁻¹⁰ m."]),
+  "26-M4-Q27": kseeb("Accelerating electron should spiral into nucleus", ["An orbiting electron continuously accelerates centripetally; classical EM theory predicts it radiates energy continuously, losing speed and spiralling into the nucleus in ~10⁻⁸ s."]),
+  "26-M5-Q27": kseeb("L₁ = 1.055 × 10⁻³⁴ J s", ["L₁ = nh/(2π) = 1 × 6.626 × 10⁻³⁴ / (2π) = 1.055 × 10⁻³⁴ J s."]),
+  "M1-25-Q27": kseeb("Stability & discrete line spectra", ["(1) Cannot explain stability of atom against radiative collapse. (2) Cannot explain discrete atomic line spectra."]),
+  "24-M2-Q27": kseeb("E_n = −13.6/n² eV · Bound state", ["E_n ∝ 1/n² (E_n = −13.6/n² eV). Negative sign signifies electron is bound to the nucleus by attractive force (energy needed to free it)."]),
+  // Ch 12 3M (2)
+  "E1-25-Q35": kseeb("L = mvr_n = nh/(2π)", ["For a stable electron wave, orbit circumference must contain an integral number of de Broglie wavelengths: 2πr_n = nλ (1 mark).", "Substitute λ = h/(mv): 2πr_n = nh/(mv) (1 mark).", "Rearranging gives Bohr's second postulate: mvr_n = nh/(2π) (1 mark)."]),
+  "24-M1-Q35": TOPPER_BOHR_POSTULATES,
+
+  // ======================= CHAPTER 13 (26) =======================
+  "26-M1-Q14": kseeb("(d) ³₁H and ³₂He", ["Isobars have the same mass number A (= 3) and different atomic numbers Z (1 and 2)."]),
+  "25-M1-Q14": kseeb("(d) ³₁H and ³₂He", ["Same mass number A = 3."]),
+  "26-M2-Q14": kseeb("(b) ²₁H, ³₂He", ["Both ²₁H (N = 1) and ³₂He (N = 1) have the same neutron number N = A − Z = 1 → isotones."]),
+  "25-M2-Q14": kseeb("(b) ²₁H, ³₂He", ["Both ²₁H and ³₂He have N = A − Z = 1 neutron → isotones."]),
+  "26-M3-Q14": kseeb("(c) less for both light and heavy nuclei", ["BE/A peaks around A ≈ 56 (Fe) and is lower for light (A<30) and heavy (A>170) nuclei."]),
+  "25-M3-Q14": kseeb("(c) less for both light and heavy nuclei", ["Less for both light and heavy nuclei."]),
+  "26-M4-Q14": kseeb("(a) α-decay", ["Emission of a ⁴₂He nucleus is α-decay."]),
+  "26-M5-Q14": kseeb("(b) isotones and isobars", ["¹⁹⁸₈₀Hg (N=118) & ¹⁹⁷₇₉Au (N=118) are isotones; ³₁H & ³₂He (A=3) are isobars."]),
+  "M1-25-Q14": kseeb("(a) Isotones", ["Same neutron number, different mass number → isotones."]),
+  "E1-25-Q14": kseeb("(b) mass number", ["R = R₀ A¹/³ ⇒ Volume V = (4/3)πR³ ∝ A (mass number)."]),
+  "24-M1-Q14": kseeb("(A) isotopes", ["Same atomic number Z → isotopes."]),
+  "24-M2-Q14": kseeb("(A) gamma decay", ["High-energy photon emission is γ-decay."]),
+  "24-M3-Q14": kseeb("(A) 1:1", ["Nuclear density is independent of mass number A, so ratio = 1:1."]),
+  // Ch 13 3M (13)
+  "26-M1-Q36": kseeb("Fission vs Fusion", ["Fission: heavy nucleus splits into lighter nuclei; Fusion: light nuclei combine into heavier nucleus. Fission requires low T (thermal neutrons); fusion requires ultra-high T (~10⁷ K). Fission releases ~200 MeV/reaction; fusion releases more energy per nucleon."]),
+  "25-M1-Q36": kseeb("Fission vs Fusion", ["Heavy splitting vs light combining; neutron-triggered vs thermonuclear; energy per nucleon comparison."]),
+  "26-M2-Q36": kseeb("BE = 28.30 MeV", ["Δm = [2(1.007825) + 2(1.008665)] − 4.002603 = 0.030377 u.", "BE = 0.030377 × 931.5 = 28.30 MeV."]),
+  "25-M2-Q36": kseeb("BE = 28.29 MeV", ["Δm = [2(1.007825) + 2(1.008662)] − 4.00260 = 0.030374 u.", "BE = 0.030374 × 931.5 = 28.29 MeV."]),
+  "26-M3-Q36": TOPPER_NUCLEAR_FORCE,
+  "25-M3-Q36": TOPPER_NUCLEAR_FORCE,
+  "24-M3-Q36": TOPPER_NUCLEAR_FORCE,
+  "26-M4-Q36": kseeb("E = 1.492 × 10⁻¹⁰ J", ["1 u = (1.992647 × 10⁻²⁶)/12 = 1.66054 × 10⁻²⁷ kg.", "E = Δmc² = 1.66054 × 10⁻²⁷ × (2.9979 × 10⁸)² = 1.492 × 10⁻¹⁰ J."]),
+  "26-M5-Q36": kseeb("α, β, γ decay", ["Radioactive decay: spontaneous transformation of an unstable nucleus into a more stable one by emitting particles/radiation (1 mark). Types: α-decay, β-decay, γ-decay (any two, 2 marks)."]),
+  "M1-25-Q36": kseeb("²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3¹₀n + Q", ["Define nuclear fission & fusion (2 marks) + balanced U-235 fission equation (1 mark)."]),
+  "E1-25-Q36": kseeb("Δm = 0.52846 u;  BE = 492.26 MeV", ["For ⁵⁶₂₆Fe: Z = 26, N = 30. Δm = 26(1.007825) + 30(1.008665) − 55.934939 = 0.528461 u.", "BE = 0.528461 × 931.5 = 492.26 MeV."]),
+  "24-M1-Q36": kseeb("E = 1.492 × 10⁻¹⁰ J = 931.56 MeV", ["E = mc² = 1.6605 × 10⁻²⁷ × (2.9979 × 10⁸)² = 1.4924 × 10⁻¹⁰ J.", "In MeV: 1.4924 × 10⁻¹⁰ / (1.602 × 10⁻¹⁹ × 10⁶) = 931.56 MeV."]),
+  "24-M2-Q36": kseeb("BE = Δm · c²", ["Mass defect Δm: difference between sum of masses of constituent nucleons and actual nuclear mass. Binding energy: minimum energy needed to separate a nucleus into its nucleons. Relation: BE = Δm c²."]),
+
+  // ======================= CHAPTER 14 (39) =======================
+  "26-M1-Q15": kseeb("(a) both barrier height and width of depletion region increase", ["Reverse bias aids barrier potential → increases both barrier height and depletion width."]),
+  "25-M1-Q15": kseeb("(a) both barrier height and width of depletion region increase", ["Both increase under reverse bias."]),
+  "26-M2-Q15": kseeb("(c) (E_g)_C > (E_g)_Si > (E_g)_Ge", ["Diamond/C ≈ 5.4 eV, Si ≈ 1.1 eV, Ge ≈ 0.7 eV."]),
+  "25-M2-Q15": kseeb("(c) (E_g)_C > (E_g)_Si > (E_g)_Ge", ["Band gap decreases down Group 14."]),
+  "26-M3-Q15": kseeb("(a) n_e = n_h", ["In an intrinsic semiconductor, electrons and holes are created in pairs: n_e = n_h."]),
+  "25-M3-Q15": kseeb("(a) n_e = n_h", ["n_e = n_h = n_i."]),
+  "26-M4-Q15": kseeb("(d) half wave rectifier", ["Converts only one half-cycle of AC input to pulsating DC."]),
+  "26-M5-Q15": kseeb("(b) 0.7 V", ["Cut-in (knee) voltage of silicon diode ≈ 0.7 V (Ge ≈ 0.3 V)."]),
+  "M1-25-Q15": kseeb("(b) Doping", ["Controlled addition of impurity to pure semiconductor is doping."]),
+  "E1-25-Q15": kseeb("(a) E₁ < E₂ < E₃", ["Conductor ≈ 0 < Semiconductor < 3 eV < Insulator > 3 eV."]),
+  "24-M1-Q15": kseeb("(D) (i)-(b),(ii)-(c),(iii)-(a)", ["Conductors: 0 eV; insulators: > 3 eV; semiconductors: < 3 eV."]),
+  "24-M2-Q15": kseeb("(C) lowers the potential barrier", ["Forward bias opposes and lowers the barrier potential."]),
+  "24-M3-Q15": kseeb("(D) E₁ < E₃ < E₂", ["TWIST ALERT: Order in prompt is conductor (E₁), insulator (E₂), semiconductor (E₃) ⇒ E₁ < E₃ < E₂!"]),
+  // Ch 14 2M (13)
+  "26-M1-Q28": kseeb("p-type (trivalent, holes) vs n-type (pentavalent, electrons)", ["p-type: doped with trivalent impurities (Al, B, In), majority carriers are holes. n-type: doped with pentavalent impurities (P, As, Sb), majority carriers are electrons."]),
+  "25-M1-Q28": kseeb("p-type vs n-type", ["Trivalent/holes vs pentavalent/electrons."]),
+  "E1-25-Q28": kseeb("p-type vs n-type", ["Acceptor dopant (holes majority) vs donor dopant (electrons majority)."]),
+  "26-M2-Q28": kseeb("Pure (n_e = n_h) vs Doped (n_e ≠ n_h)", ["Intrinsic: pure semiconductor, low conductivity, n_e = n_h. Extrinsic: doped, higher conductivity, n_e ≠ n_h."]),
+  "25-M2-Q28": kseeb("Intrinsic vs Extrinsic", ["Pure (n_e = n_h) vs doped (n_e ≠ n_h), higher conductivity."]),
+  "24-M2-Q28": kseeb("Intrinsic vs Extrinsic", ["Define pure semiconductor (intrinsic) and impurity-doped semiconductor (extrinsic)."]),
+  "26-M3-Q28": kseeb("1 diode vs 2/4 diodes · f_out = f vs 2f", ["HWR uses 1 diode and rectifies half-cycle (output f = f_in). FWR uses 2 diodes (centre-tap) and rectifies both half-cycles (output f = 2f_in, higher efficiency)."]),
+  "25-M3-Q28": kseeb("HWR vs FWR", ["1 diode vs 2 diodes; half-cycle vs full-cycle output."]),
+  "26-M4-Q28": kseeb("Trivalent impurities (B, Al, Ga, In)", ["Dopants: deliberately added impurity atoms that increase conductivity (1 mark). For p-type: trivalent (acceptor) dopants (1 mark)."]),
+  "26-M5-Q28": kseeb("E_g = 0 eV for conductors", ["Minimum energy separating top of valence band and bottom of conduction band (1 mark). For a conductor: zero (bands overlap) (1 mark)."]),
+  "M1-25-Q28": kseeb("(a) Electrons · (b) Holes", ["(a) n-type majority: free electrons. (b) p-type majority: holes."]),
+  "24-M1-Q28": kseeb("Majority: electrons · Minority: holes", ["In n-type semiconductor: majority carriers are free electrons; minority carriers are holes."]),
+  "24-M3-Q28": kseeb("p → +ve, n → −ve · Width decreases", ["Connect p-side to positive terminal and n-side to negative terminal of DC source (1 mark). Increasing forward bias decreases depletion width (1 mark)."]),
+  // Ch 14 5M Der (13)
+  "26-M1-Q41": kseeb("Half-wave rectifier (f_out = f_in)", ["Definition: converts AC into pulsating DC using a single diode (1 mark). Circuit + input/output waveforms (2 marks). Working: conducts during +ve half-cycle (forward biased), blocks −ve half-cycle (reverse biased) (2 marks)."], "ch14-hwr"),
+  "25-M1-Q41": kseeb("Half-wave rectifier (f_out = f_in)", ["Single-diode circuit, waveforms, and positive/negative half-cycle working."], "ch14-hwr"),
+  "24-M2-Q41": kseeb("Half-wave rectifier (f_out = f_in)", ["Single diode conducts only on positive half-cycle; output is unidirectional half-wave pulsating DC."], "ch14-hwr"),
+  "26-M2-Q41": TOPPER_FWR,
+  "M1-25-Q41": TOPPER_FWR,
+  "E1-25-Q41": TOPPER_FWR,
+  "25-M2-Q41": TOPPER_FWR,
+  "24-M1-Q41": TOPPER_FWR,
+  "26-M3-Q41": kseeb("Conductor (0) · Semiconductor (<3 eV) · Insulator (>3 eV)", ["(i) Discrete atomic levels split into continuous valence and conduction bands when atoms form a solid (2 marks). (ii) Distinguish via energy band gap: conductor (overlapping, E_g ≈ 0), semiconductor (E_g < 3 eV), insulator (E_g > 3 eV) (3 marks)."], "ch14-energy-bands"),
+  "25-M3-Q41": kseeb("Conductor (0) · Semiconductor (<3 eV) · Insulator (>3 eV)", ["(i) Band formation in solids (2 marks). (ii) Classification using E_g (3 marks)."], "ch14-energy-bands"),
+  "26-M4-Q41": JEEVITH_FWD_BIAS,
+  "26-M5-Q41": kseeb("p-type doping · Depletion: (a) narrows (b) widens", ["(i) Add trivalent impurity (e.g., B/Al/In) to pure Si/Ge; 3 valence electrons bond leaving one hole (vacancy) per dopant atom (3 marks). (ii) (a) Forward bias: width decreases; (b) Reverse bias: width increases (2 marks)."], "ch14-impurity-bands"),
+  "24-M3-Q41": kseeb("3 differences · n-type (E_D) & p-type (E_A) bands", ["(a) Intrinsic vs extrinsic: pure vs doped; n_e = n_h vs n_e ≠ n_h; low vs high conductivity (3 marks). (b) Impurity band diagrams at T > 0 K showing donor level E_D near CB (n-type) and acceptor level E_A near VB (p-type) (2 marks)."], "ch14-impurity-bands"),
+};

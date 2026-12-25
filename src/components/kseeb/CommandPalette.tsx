@@ -105,20 +105,6 @@ export function CommandPalette({ open, onOpenChange, navigate }: CommandPaletteP
             );
           })}
         </CommandGroup>
-        <CommandSeparator />
-        <CommandGroup heading="Jump to paper">
-          {SUBJECTS.slice(0, 2).map((s) => (
-            <CommandItem
-              key={`latest-${s.id}`}
-              value={`${s.name} latest pyq ${s.paperCode}`}
-              onSelect={() => go({ view: "subject", branch: "pyqs", subject: s.id })}
-              className="gap-3"
-            >
-              <History size={16} className="text-fuchsia-300" aria-hidden="true" />
-              <span className="flex-1">{s.name} — latest board paper (PYQ)</span>
-            </CommandItem>
-          ))}
-        </CommandGroup>
       </CommandList>
     </CommandDialog>
   );

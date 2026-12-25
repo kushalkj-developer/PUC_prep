@@ -11,8 +11,6 @@ export interface NovaStats {
   daysLog: string[];
   /** Per-subject visit counts (page views of subject detail pages). */
   subjectVisits: Record<string, number>;
-  /** Total papers opened (view/download actions). */
-  papersOpened: number;
   /** Completed or logged focus sessions. */
   focusSessions: number;
   /** Total focused seconds across all sessions. */
@@ -32,7 +30,6 @@ const STORAGE_KEY = "nova12:stats";
 export const EMPTY_STATS: NovaStats = {
   daysLog: [],
   subjectVisits: {},
-  papersOpened: 0,
   focusSessions: 0,
   focusSeconds: 0,
   focusBreaks: 0,
@@ -117,12 +114,6 @@ export function initSession(): NovaStats {
 export function trackSubjectVisit(subjectId: string): void {
   update((stats) => {
     stats.subjectVisits[subjectId] = (stats.subjectVisits[subjectId] ?? 0) + 1;
-  });
-}
-
-export function trackPaperOpen(): void {
-  update((stats) => {
-    stats.papersOpened += 1;
   });
 }
 

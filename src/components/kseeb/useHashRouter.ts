@@ -67,7 +67,6 @@ export interface HashRouter {
   route: Route;
   navigate: (route: Route) => void;
   back: () => void;
-  canGoBack: boolean;
 }
 
 export function useHashRouter(): HashRouter {
@@ -76,7 +75,6 @@ export function useHashRouter(): HashRouter {
   const routeRef = useRef<Route>(initial);
   const backStack = useRef<Route[]>([]);
   const intent = useRef<"push" | "pop" | null>(null);
-  const [canGoBack, setCanGoBack] = useState(false);
 
   const commit = useCallback((next: Route) => {
     routeRef.current = next;
@@ -100,7 +98,6 @@ export function useHashRouter(): HashRouter {
         backStack.current.push(prev);
       }
     }
-    setCanGoBack(backStack.current.length > 0);
     commit(next);
   }, [commit]);
 
@@ -130,7 +127,6 @@ export function useHashRouter(): HashRouter {
   const back = useCallback(() => {
     if (!isBrowser) return;
     const destination = backStack.current.pop() ?? { view: "home" as const };
-    setCanGoBack(backStack.current.length > 0);
     const hash = routeToHash(destination);
     if (window.location.hash === hash) {
       commit(destination);
@@ -140,5 +136,5 @@ export function useHashRouter(): HashRouter {
     }
   }, [commit]);
 
-  return { route, navigate, back, canGoBack };
+  return { route, navigate, back };
 }

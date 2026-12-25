@@ -16,8 +16,8 @@ import { Chip, GlassCard, StaggerItem, ViewHeader } from "./shared";
 const FEATURES = [
   {
     icon: Layers,
-    title: "Two paper branches",
-    desc: "Fresh blueprint model sets and a full decade (2015–2024) of real KSEEB board papers for six subjects.",
+    title: "Two question branches",
+    desc: "Chapter-wise model questions and previous year board questions with answers for six subjects.",
     accent: "#22d3ee",
   },
   {
@@ -29,7 +29,7 @@ const FEATURES = [
   {
     icon: Moon,
     title: "Study telemetry",
-    desc: "Streaks, subject visits, papers opened and focused minutes — all computed locally on your device.",
+    desc: "Streaks, subject visits and focused minutes — all computed locally on your device.",
     accent: "#a78bfa",
   },
   {
@@ -41,7 +41,7 @@ const FEATURES = [
   {
     icon: Command,
     title: "Command palette",
-    desc: "Press Ctrl K (or ⌘ K) to fuzzy-jump to any page or subject paper list without touching the dock.",
+    desc: "Press Ctrl K (or ⌘ K) to fuzzy-jump to any page or subject without touching the dock.",
     accent: "#fbbf24",
   },
   {

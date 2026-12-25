@@ -188,3 +188,87 @@
 .nova-scroll::-webkit-scrollbar-thumb:hover {
   background: rgba(148, 163, 184, 0.45);
 }
+
+/* ---------- Print stylesheet for Physics bank & Audit report ---------- */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-hide,
+  aside,
+  footer,
+  [data-nova-bg],
+  [aria-hidden="true"].fixed {
+    display: none !important;
+  }
+
+  main {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  section,
+  article,
+  table,
+  div {
+    background: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  strong,
+  th,
+  td,
+  p,
+  li,
+  span,
+  figcaption {
+    color: #0f172a !important;
+  }
+
+  table,
+  th,
+  td {
+    border-color: #cbd5e1 !important;
+  }
+
+  article,
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-color: #cbd5e1 !important;
+  }
+
+  .physics-diagram {
+    background: #f8fafc !important;
+    border-color: #cbd5e1 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .physics-diagram svg {
+    filter: invert(0.92) hue-rotate(180deg);
+  }
+
+  .physics-answer-img {
+    max-height: 220mm;
+    object-fit: contain;
+    border: 1px solid #cbd5e1 !important;
+  }
+}
+
