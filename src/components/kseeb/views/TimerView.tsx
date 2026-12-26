@@ -2,9 +2,8 @@
 
 /**
  * Focus Timer — Pomodoro-style deep work sessions.
- * CRITICAL FEATURE: the timer auto-pauses and warns the user when they
- * leave the page (tab switch / window minimise / focus loss), tracked via
- * `document.visibilitychange` + `window.blur`.
+ * Auto-pauses and warns the user when they leave the page
+ * (tab switch / window minimise / focus loss).
  */
 
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -14,7 +13,7 @@ import { toast } from "sonner";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { FOCUS_PRESETS, formatClock, formatDurationLong } from "../data";
 import { loadStats, logFocusBreak, logFocusSession, todayKey } from "../stats";
-import { Chip, GlassCard, StaggerItem, ViewHeader } from "./shared";
+import { StaggerItem, SurfaceCard, ViewHeader } from "./shared";
 import type { NovaStats } from "../stats";
 
 interface TimerViewProps {
@@ -24,8 +23,8 @@ interface TimerViewProps {
 
 type TimerStatus = "ready" | "focusing" | "paused";
 
-const RING_SIZE = 260;
-const RING_RADIUS = 116;
+const RING_SIZE = 272;
+const RING_RADIUS = 122;
 const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
 
 export function TimerView({ stats, onStatsChange }: TimerViewProps) {
@@ -35,8 +34,6 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
   const [paused, setPaused] = useState(false);
   const [breaksThisSession, setBreaksThisSession] = useState(0);
 
-  // Mirrors for event listeners (avoid stale closures).
-  // Synced in an effect (after commit) so listeners read fresh values.
   const runningRef = useRef(running);
   const pausedRef = useRef(paused);
   const remainingRef = useRef(remaining);
@@ -59,10 +56,11 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
     onStatsChange(loadStats());
   }, [onStatsChange]);
 
-  /** Log the session (completed or early) and reset the timer. */
   const finishSession = useCallback(
     (completed: boolean) => {
-      const seconds = completed ? durationRef.current * 60 : durationRef.current * 60 - remainingRef.current;
+      const seconds = completed
+        ? durationRef.current * 60
+        : durationRef.current * 60 - remainingRef.current;
       setRunning(false);
       setPaused(false);
       setRemaining(durationRef.current * 60);
@@ -73,7 +71,9 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
         refresh();
         toast.success(completed ? "Session complete — well focused!" : "Session logged early", {
           description: `${formatDurationLong(seconds)} added to your study stats${
-            sessionBreaks > 0 ? ` · ${sessionBreaks} focus break${sessionBreaks > 1 ? "s" : ""} recorded` : ""
+            sessionBreaks > 0
+              ? ` · ${sessionBreaks} focus break${sessionBreaks > 1 ? "s" : ""} recorded`
+              : ""
           }.`,
           duration: 5000,
         });
@@ -86,7 +86,6 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
     [breaksThisSession, refresh]
   );
 
-  // 1-second ticker.
   useEffect(() => {
     if (!running || paused) return;
     const id = window.setInterval(() => {
@@ -95,8 +94,6 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
     return () => window.clearInterval(id);
   }, [running, paused]);
 
-  // Completion watcher: reacts to the ticker reaching zero.
-  // setState inside is intentional (external ticker state drives the UI).
   useEffect(() => {
     if (running && remaining === 0) {
       // eslint-disable-next-line react-hooks/set-state-in-effect -- timer completion is a reaction to the external ticker
@@ -104,7 +101,6 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
     }
   }, [running, remaining, finishSession]);
 
-  // Tab-switch / window-blur focus guard. THE key feature.
   useEffect(() => {
     const onLeave = () => {
       if (runningRef.current && !pausedRef.current) {
@@ -114,7 +110,7 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
         refresh();
         toast.error("Focus broken — you left the page", {
           description:
-            "The timer has paused and this break was logged. Switching tabs costs you momentum — press Resume when you're back.",
+            "The timer has paused and this break was logged. Press Resume when you're back.",
           duration: 7000,
         });
       }
@@ -155,28 +151,27 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
 
   const statusLabel =
     status === "focusing"
-      ? "Focusing…"
+      ? "Focusing"
       : status === "paused"
-        ? "Paused — focus broken"
-        : "Ready to launch";
+        ? "Paused · focus broken"
+        : "Ready to start";
   const statusColor =
-    status === "focusing" ? "#34d399" : status === "paused" ? "#fbbf24" : "#94a3b8";
+    status === "focusing" ? "#34D399" : status === "paused" ? "#F59E0B" : "#94A3B8";
 
   const todaySeconds = stats.focusLog[todayKey()] ?? 0;
 
   return (
     <section aria-label="Focus timer">
       <ViewHeader
-        eyebrow="Deep Work Module"
+        eyebrow="Deep Work"
         title="Focus Timer"
-        subtitle="Pick a duration, start the session and stay on this page. The timer pauses the moment you drift away — tab switches are counted as focus breaks."
-        accent="#34d399"
+        subtitle="Pick a duration, start the session and stay on this page. Leaving the tab pauses the timer and logs a break."
+        accent="#34D399"
       />
 
       <div className="grid gap-6 lg:grid-cols-[auto_1fr] lg:items-start">
-        {/* Ring + controls */}
-        <StaggerItem index={0} className="mx-auto">
-          <GlassCard className="relative p-6 sm:p-8">
+        <StaggerItem index={0} className="mx-auto w-full max-w-sm lg:mx-0">
+          <SurfaceCard className="flex flex-col items-center p-7 sm:p-9">
             <div className="relative" style={{ width: RING_SIZE, height: RING_SIZE }}>
               <svg
                 width={RING_SIZE}
@@ -187,9 +182,9 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
               >
                 <defs>
                   <linearGradient id="nova-ring-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#22d3ee" />
-                    <stop offset="55%" stopColor="#34d399" />
-                    <stop offset="100%" stopColor="#a78bfa" />
+                    <stop offset="0%" stopColor="#38BDF8" />
+                    <stop offset="55%" stopColor="#34D399" />
+                    <stop offset="100%" stopColor="#F59E0B" />
                   </linearGradient>
                 </defs>
                 <circle
@@ -197,8 +192,8 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
                   cy={RING_SIZE / 2}
                   r={RING_RADIUS}
                   fill="none"
-                  stroke="rgba(148,163,184,0.12)"
-                  strokeWidth={12}
+                  stroke="rgba(148,163,184,0.14)"
+                  strokeWidth={10}
                 />
                 <circle
                   cx={RING_SIZE / 2}
@@ -206,67 +201,72 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
                   r={RING_RADIUS}
                   fill="none"
                   stroke="url(#nova-ring-gradient)"
-                  strokeWidth={12}
+                  strokeWidth={10}
                   strokeLinecap="round"
                   strokeDasharray={RING_CIRCUMFERENCE}
                   strokeDashoffset={RING_CIRCUMFERENCE * (1 - progress)}
-                  style={{
-                    transition: "stroke-dashoffset 0.9s linear",
-                    filter: "drop-shadow(0 0 10px rgba(52,211,153,0.45))",
-                  }}
+                  style={{ transition: "stroke-dashoffset 0.9s linear" }}
                 />
               </svg>
 
               <div className="absolute inset-0 flex flex-col items-center justify-center">
                 <motion.p
                   key={remaining}
-                  initial={{ opacity: 0.6 }}
+                  initial={{ opacity: 0.72 }}
                   animate={{ opacity: 1 }}
-                  className="font-mono text-5xl font-bold tabular-nums tracking-tight text-white"
+                  className="font-mono text-5xl font-semibold tabular-nums tracking-tight text-white"
                   aria-live="off"
                 >
                   {formatClock(remaining)}
                 </motion.p>
-                <p className="mt-1 text-xs font-semibold" style={{ color: statusColor }}>
+                <p
+                  className="mt-2 font-mono text-[11px] font-medium uppercase tracking-[0.16em]"
+                  style={{ color: statusColor }}
+                >
                   {statusLabel}
                 </p>
-                <p className="mt-0.5 text-[11px] text-slate-500">
-                  {durationMin} min session · {Math.round(progress * 100)}%
+                <p className="mt-1 text-xs tabular-nums text-slate-500">
+                  {durationMin} min · {Math.round(progress * 100)}%
                 </p>
               </div>
             </div>
 
-            {/* Controls */}
-            <div className="mt-6 flex flex-wrap items-center justify-center gap-2">
+            <div className="mt-7 flex flex-wrap items-center justify-center gap-2.5">
               {!running ? (
-                <button
+                <motion.button
                   type="button"
+                  whileTap={{ scale: 0.97 }}
                   onClick={start}
-                  className="inline-flex h-11 items-center gap-2 rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-400 px-6 text-sm font-bold text-[#05070f] shadow-[0_0_24px_rgba(52,211,153,0.35)] transition-all hover:shadow-[0_0_32px_rgba(52,211,153,0.55)]"
+                  className="inline-flex h-11 items-center gap-2 rounded-xl bg-emerald-400 px-6 text-sm font-bold text-[#070B14] transition-colors hover:bg-emerald-300"
                 >
-                  <Play size={16} aria-hidden="true" /> Start focus
-                </button>
+                  <Play size={15} aria-hidden="true" /> Start focus
+                </motion.button>
               ) : (
                 <>
-                  <button
+                  <motion.button
                     type="button"
+                    whileTap={{ scale: 0.97 }}
                     onClick={() => (paused ? resume() : setPaused(true))}
-                    className={`inline-flex h-11 items-center gap-2 rounded-xl px-5 text-sm font-bold transition-all ${
+                    className={`inline-flex h-11 items-center gap-2 rounded-xl px-5 text-sm font-bold transition-colors ${
                       paused
-                        ? "bg-gradient-to-r from-emerald-400 to-cyan-400 text-[#05070f] shadow-[0_0_24px_rgba(52,211,153,0.35)]"
-                        : "border border-amber-300/30 bg-amber-300/10 text-amber-200 hover:bg-amber-300/20"
+                        ? "bg-emerald-400 text-[#070B14] hover:bg-emerald-300"
+                        : "border border-amber-400/40 bg-amber-400/12 text-amber-200 hover:bg-amber-400/20"
                     }`}
                   >
-                    {paused ? <Play size={15} aria-hidden="true" /> : <Pause size={15} aria-hidden="true" />}
+                    {paused ? (
+                      <Play size={15} aria-hidden="true" />
+                    ) : (
+                      <Pause size={15} aria-hidden="true" />
+                    )}
                     {paused ? "Resume" : "Pause"}
-                  </button>
+                  </motion.button>
                   {canLogEarly && (
                     <button
                       type="button"
                       onClick={() => finishSession(false)}
-                      className="inline-flex h-11 items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 text-sm font-semibold text-slate-200 transition-colors hover:border-emerald-400/40 hover:text-emerald-200"
+                      className="inline-flex h-11 items-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-5 text-sm font-semibold text-slate-200 transition-colors hover:border-emerald-400/45 hover:text-emerald-200"
                     >
-                      <Square size={14} aria-hidden="true" /> Finish & log
+                      <Square size={14} aria-hidden="true" /> Finish &amp; log
                     </button>
                   )}
                 </>
@@ -279,50 +279,52 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
                   setBreaksThisSession(0);
                   setRemaining(durationSec);
                 }}
-                className="inline-flex h-11 items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 text-sm font-semibold text-slate-400 transition-colors hover:border-white/30 hover:text-white"
+                className="inline-flex h-11 items-center gap-2 rounded-xl border border-white/12 bg-white/[0.03] px-4 text-sm font-medium text-slate-400 transition-colors hover:border-white/25 hover:text-white"
               >
                 <RotateCcw size={14} aria-hidden="true" /> Reset
               </button>
             </div>
-          </GlassCard>
+          </SurfaceCard>
         </StaggerItem>
 
-        {/* Right column: presets + stats */}
-        <div className="space-y-6">
+        <div className="space-y-5">
           <StaggerItem index={1}>
-            <GlassCard className="p-5">
-              <h2 className="mb-3 text-sm font-bold uppercase tracking-widest text-slate-400">
+            <SurfaceCard className="p-6">
+              <h2 className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-slate-400">
                 Session length
               </h2>
-              <div className="flex flex-wrap gap-2">
-                {FOCUS_PRESETS.map((min) => (
-                  <button
-                    key={min}
-                    type="button"
-                    disabled={running}
-                    onClick={() => pickDuration(min)}
-                    aria-pressed={durationMin === min}
-                    className={`h-10 min-w-[64px] rounded-xl border text-sm font-bold transition-all disabled:cursor-not-allowed disabled:opacity-40 ${
-                      durationMin === min
-                        ? "border-transparent bg-gradient-to-r from-cyan-400 to-emerald-400 text-[#05070f] shadow-[0_0_18px_rgba(52,211,153,0.4)]"
-                        : "border-white/10 bg-white/[0.04] text-slate-300 hover:border-white/30 hover:text-white"
-                    }`}
-                  >
-                    {min}m
-                  </button>
-                ))}
+              <div className="mt-4 flex flex-wrap gap-2">
+                {FOCUS_PRESETS.map((min) => {
+                  const active = durationMin === min;
+                  return (
+                    <button
+                      key={min}
+                      type="button"
+                      disabled={running}
+                      onClick={() => pickDuration(min)}
+                      aria-pressed={active}
+                      className={`h-10 min-w-[64px] rounded-lg border px-4 text-sm font-semibold tabular-nums transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${
+                        active
+                          ? "border-sky-400/60 bg-sky-400/18 text-white"
+                          : "border-white/10 bg-white/[0.03] text-slate-300 hover:border-white/25 hover:text-white"
+                      }`}
+                    >
+                      {min}m
+                    </button>
+                  );
+                })}
                 <Select
                   value={String(durationMin)}
                   onValueChange={(v) => pickDuration(Number(v))}
                   disabled={running}
                 >
                   <SelectTrigger
-                    className="h-10 w-[150px] rounded-xl border-white/10 bg-white/[0.04] text-sm text-slate-300"
+                    className="h-10 w-[150px] rounded-lg border-white/10 bg-white/[0.03] text-sm text-slate-200"
                     aria-label="Custom duration (5 to 60 minutes)"
                   >
                     <SelectValue placeholder="Custom" />
                   </SelectTrigger>
-                  <SelectContent className="nova-scroll max-h-64 border-white/10 bg-[#0b1020]/95">
+                  <SelectContent className="nova-scroll max-h-64 border-white/10 bg-[#0D1424]">
                     {Array.from({ length: 12 }, (_, i) => (i + 1) * 5).map((min) => (
                       <SelectItem key={min} value={String(min)}>
                         {min} minutes
@@ -332,58 +334,59 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
                 </Select>
               </div>
               <p className="mt-3 text-xs text-slate-500">
-                Quick presets above · or any value from 5 to 60 minutes.
+                Choose a preset or any duration from 5 to 60 minutes before starting.
               </p>
-            </GlassCard>
+            </SurfaceCard>
           </StaggerItem>
 
           <StaggerItem index={2}>
-            <GlassCard className="p-5">
-              <h2 className="mb-3 text-sm font-bold uppercase tracking-widest text-slate-400">
-                Focus record
-              </h2>
-              <div className="grid grid-cols-2 gap-3">
-                <StatTile
+            <SurfaceCard className="p-6">
+              <div className="flex items-center justify-between gap-2">
+                <h2 className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-slate-400">
+                  Focus record
+                </h2>
+                {breaksThisSession > 0 && (
+                  <span className="inline-flex items-center gap-1.5 text-xs font-medium text-amber-300">
+                    <AlertTriangle size={12} aria-hidden="true" /> {breaksThisSession} break
+                    {breaksThisSession > 1 ? "s" : ""} this session
+                  </span>
+                )}
+              </div>
+
+              <div className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5 border-t border-white/8 pt-5 sm:grid-cols-4 lg:grid-cols-2">
+                <StatReadout
                   icon={<Zap size={14} aria-hidden="true" />}
                   label="Focused today"
                   value={formatDurationLong(todaySeconds)}
-                  accent="#34d399"
+                  accent="#34D399"
                 />
-                <StatTile
+                <StatReadout
                   icon={<Coffee size={14} aria-hidden="true" />}
                   label="Total focused"
                   value={formatDurationLong(stats.focusSeconds)}
-                  accent="#22d3ee"
+                  accent="#38BDF8"
                 />
-                <StatTile
+                <StatReadout
                   icon={<Play size={14} aria-hidden="true" />}
-                  label="Sessions"
+                  label="Sessions logged"
                   value={String(stats.focusSessions)}
-                  accent="#a78bfa"
+                  accent="#818CF8"
                 />
-                <StatTile
+                <StatReadout
                   icon={<AlertTriangle size={14} aria-hidden="true" />}
-                  label="Focus breaks (all time)"
+                  label="Focus breaks"
                   value={String(stats.focusBreaks)}
-                  accent="#fbbf24"
+                  accent="#F59E0B"
                 />
               </div>
-              {breaksThisSession > 0 && (
-                <Chip className="mt-3 border-amber-400/30 bg-amber-400/10 text-amber-200">
-                  <AlertTriangle size={11} aria-hidden="true" /> {breaksThisSession} break
-                  {breaksThisSession > 1 ? "s" : ""} this session
-                </Chip>
-              )}
-            </GlassCard>
+            </SurfaceCard>
           </StaggerItem>
 
           <StaggerItem index={3}>
-            <p className="rounded-xl border border-white/10 bg-white/[0.02] p-4 text-xs leading-relaxed text-slate-500">
-              <span className="font-semibold text-slate-300">How the guard works:</span> this page
-              listens to <code className="font-mono text-slate-400">visibilitychange</code> and{" "}
-              <code className="font-mono text-slate-400">window blur</code>. Switch tabs, minimise
-              the window or click outside and the running timer pauses instantly, a warning toast
-              appears and the break is permanently counted in your stats.
+            <p className="border-t border-white/8 pt-4 text-xs leading-relaxed text-slate-400">
+              <span className="font-semibold text-slate-200">Focus guard:</span> switching tabs,
+              minimising the window or clicking away while running pauses the timer immediately and
+              records the interruption in your local stats.
             </p>
           </StaggerItem>
         </div>
@@ -392,7 +395,7 @@ export function TimerView({ stats, onStatsChange }: TimerViewProps) {
   );
 }
 
-function StatTile({
+function StatReadout({
   icon,
   label,
   value,
@@ -404,12 +407,12 @@ function StatTile({
   accent: string;
 }) {
   return (
-    <div className="rounded-xl border border-white/10 bg-white/[0.03] p-3">
-      <p className="flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-slate-500">
+    <div>
+      <p className="flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-slate-400">
         <span style={{ color: accent }}>{icon}</span>
         {label}
       </p>
-      <p className="mt-1 text-xl font-bold tabular-nums text-white">{value}</p>
+      <p className="font-display mt-1.5 text-2xl font-bold tabular-nums text-white">{value}</p>
     </div>
   );
 }

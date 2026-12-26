@@ -480,6 +480,265 @@ export function PhysicsDiagram({ diagramKey, caption }: PhysicsDiagramProps) {
         </DiagramShell>
       );
 
+    case "lx25-q7-loop":
+      return (
+        <DiagramShell title={caption ?? "Question Figure [LX-2025 Q7]: Rectangular loop moving out of uniform B-field"} viewBox="0 0 420 170">
+          <rect x="48" y="20" width="185" height="130" fill="rgba(34,211,238,0.06)" stroke="rgba(34,211,238,0.28)" strokeDasharray="4 3" />
+          {[35, 62, 89, 116, 142].map((y) =>
+            [70, 105, 140, 175, 210].map((x) => (
+              <text key={`${x}-${y}`} x={x} y={y} fill={ACCENT} fontSize="13" textAnchor="middle">×</text>
+            ))
+          )}
+          <rect x="145" y="48" width="135" height="72" fill="none" stroke={ACCENT2} strokeWidth="2.2" />
+          <line x1="280" y1="84" x2="352" y2="84" stroke={STROKE} strokeWidth="2" markerEnd="url(#arr-w)" />
+          <text x="364" y="88" fill={STROKE} fontSize="12" fontWeight="bold">v⃗</text>
+          <text x="140" y="164" fill={MUTED} fontSize="10" textAnchor="middle">Uniform magnetic field (⊗)</text>
+          <text x="320" y="164" fill={MUTED} fontSize="10" textAnchor="middle">Field-free region</text>
+        </DiagramShell>
+      );
+
+    case "h25-q6-wire-ring":
+      return (
+        <DiagramShell title={caption ?? "Question Figure [H2-2025 Q6]: Straight wire with increasing current i along axis of metal ring"} viewBox="0 0 360 175">
+          <ellipse cx="180" cy="112" rx="82" ry="26" fill="rgba(34,211,238,0.08)" stroke={STROKE} strokeWidth="2" />
+          <circle cx="180" cy="112" r="2.8" fill={ACCENT2} />
+          <line x1="180" y1="158" x2="180" y2="122" stroke={ACCENT} strokeWidth="2" />
+          <line x1="180" y1="112" x2="180" y2="26" stroke={ACCENT} strokeWidth="2.2" markerEnd="url(#arr-c)" />
+          <text x="194" y="46" fill={ACCENT} fontSize="13" fontWeight="bold">i ↑ (increasing)</text>
+          <text x="180" y="168" fill={MUTED} fontSize="10" textAnchor="middle">Circular conducting ring (viewed from above)</text>
+        </DiagramShell>
+      );
+
+    case "h25-q42-cap-square":
+      return (
+        <DiagramShell title={caption ?? "Question Figure [H2-2025 Q42]: Network of four 9 μF capacitors connected to 300 V"} viewBox="0 0 400 185">
+          {/* Top B-C capacitor */}
+          <line x1="110" y1="38" x2="188" y2="38" stroke={STROKE} strokeWidth="1.7" />
+          <line x1="188" y1="24" x2="188" y2="52" stroke={ACCENT} strokeWidth="2.4" />
+          <line x1="202" y1="24" x2="202" y2="52" stroke={ACCENT} strokeWidth="2.4" />
+          <line x1="202" y1="38" x2="290" y2="38" stroke={STROKE} strokeWidth="1.7" />
+          {/* Left A-B capacitor */}
+          <line x1="110" y1="38" x2="110" y2="80" stroke={STROKE} strokeWidth="1.7" />
+          <line x1="96" y1="80" x2="124" y2="80" stroke={ACCENT} strokeWidth="2.4" />
+          <line x1="96" y1="94" x2="124" y2="94" stroke={ACCENT} strokeWidth="2.4" />
+          <line x1="110" y1="94" x2="110" y2="136" stroke={STROKE} strokeWidth="1.7" />
+          {/* Right C-D capacitor */}
+          <line x1="290" y1="38" x2="290" y2="80" stroke={STROKE} strokeWidth="1.7" />
+          <line x1="276" y1="80" x2="304" y2="80" stroke={ACCENT} strokeWidth="2.4" />
+          <line x1="276" y1="94" x2="304" y2="94" stroke={ACCENT} strokeWidth="2.4" />
+          <line x1="290" y1="94" x2="290" y2="136" stroke={STROKE} strokeWidth="1.7" />
+          {/* Bottom A-D capacitor */}
+          <line x1="110" y1="136" x2="188" y2="136" stroke={STROKE} strokeWidth="1.7" />
+          <line x1="188" y1="122" x2="188" y2="150" stroke={ACCENT} strokeWidth="2.4" />
+          <line x1="202" y1="122" x2="202" y2="150" stroke={ACCENT} strokeWidth="2.4" />
+          <line x1="202" y1="136" x2="290" y2="136" stroke={STROKE} strokeWidth="1.7" />
+          {/* Supply 300V across A-D */}
+          <polyline points="110,136 110,170 172,170" fill="none" stroke={ACCENT2} strokeWidth="1.5" />
+          <polyline points="290,136 290,170 228,170" fill="none" stroke={ACCENT2} strokeWidth="1.5" />
+          <text x="200" y="174" fill={ACCENT2} fontSize="11" fontWeight="bold" textAnchor="middle">300 V</text>
+          <text x="96" y="42" fill={STROKE} fontSize="11" fontWeight="bold" textAnchor="end">B</text>
+          <text x="304" y="42" fill={STROKE} fontSize="11" fontWeight="bold">C</text>
+          <text x="96" y="140" fill={STROKE} fontSize="11" fontWeight="bold" textAnchor="end">A</text>
+          <text x="304" y="140" fill={STROKE} fontSize="11" fontWeight="bold">D</text>
+          <text x="195" y="18" fill={ACCENT} fontSize="10" textAnchor="middle">Each capacitor = 9 μF</text>
+        </DiagramShell>
+      );
+
+    case "x125-q7-vi-wave":
+      return (
+        <DiagramShell title={caption ?? "Question Figure [X1-2025 Q7]: Voltage v and current i vs ωt in an AC circuit"} viewBox="0 0 420 165">
+          <line x1="40" y1="88" x2="395" y2="88" stroke={STROKE} strokeWidth="1.3" markerEnd="url(#arr-w)" />
+          <line x1="48" y1="145" x2="48" y2="20" stroke={STROKE} strokeWidth="1.3" markerEnd="url(#arr-w)" />
+          <path d="M48,88 C92,20 132,20 176,88 C220,156 260,156 304,88 C332,45 352,35 370,45" fill="none" stroke={ACCENT} strokeWidth="2.2" />
+          <path d="M48,88 C92,46 132,46 176,88 C220,130 260,130 304,88 C332,62 352,56 370,62" fill="none" stroke={ACCENT2} strokeWidth="2" />
+          <text x="32" y="34" fill={ACCENT} fontSize="10">v₀</text>
+          <text x="32" y="56" fill={ACCENT2} fontSize="10">i₀</text>
+          <text x="64" y="24" fill={MUTED} fontSize="10">v or i</text>
+          <text x="404" y="92" fill={MUTED} fontSize="10">ωt</text>
+          <text x="275" y="28" fill={ACCENT} fontSize="10">Voltage (v)</text>
+          <text x="275" y="42" fill={ACCENT2} fontSize="10">Current (i)</text>
+        </DiagramShell>
+      );
+
+    case "26e204-q9-prism-graph":
+      return (
+        <DiagramShell title={caption ?? "Question Figure [26E204 Q9]: Angle of deviation (δ) vs angle of incidence (i)"} viewBox="0 0 400 175">
+          <line x1="65" y1="145" x2="360" y2="145" stroke={STROKE} strokeWidth="1.4" markerEnd="url(#arr-w)" />
+          <line x1="65" y1="145" x2="65" y2="20" stroke={STROKE} strokeWidth="1.4" markerEnd="url(#arr-w)" />
+          <path d="M135,52 Q212,118 320,62" fill="none" stroke={ACCENT} strokeWidth="2.2" />
+          <line x1="65" y1="52" x2="135" y2="52" stroke={MUTED} strokeWidth="1.1" strokeDasharray="3 3" />
+          <line x1="135" y1="52" x2="135" y2="145" stroke={MUTED} strokeWidth="1.1" strokeDasharray="3 3" />
+          <line x1="65" y1="88" x2="215" y2="88" stroke={ACCENT2} strokeWidth="1.2" strokeDasharray="4 3" />
+          <line x1="215" y1="88" x2="215" y2="145" stroke={ACCENT2} strokeWidth="1.2" strokeDasharray="4 3" />
+          <text x="55" y="56" fill={STROKE} fontSize="10" textAnchor="end">42°</text>
+          <text x="55" y="92" fill={ACCENT2} fontSize="10" fontWeight="bold" textAnchor="end">38°</text>
+          <text x="135" y="159" fill={STROKE} fontSize="10" textAnchor="middle">30°</text>
+          <text x="215" y="159" fill={ACCENT2} fontSize="10" fontWeight="bold" textAnchor="middle">45°</text>
+          <text x="22" y="82" fill={MUTED} fontSize="10" transform="rotate(-90 22,82)" textAnchor="middle">Angle of deviation</text>
+          <text x="285" y="164" fill={MUTED} fontSize="10">Angle of incidence →</text>
+        </DiagramShell>
+      );
+
+    case "a124-q46-wheatstone":
+      return (
+        <DiagramShell title={caption ?? "Question Figure [A1-2024 Q46]: Wheatstone bridge ABCD (AB=10Ω, BC=20Ω, CD=15Ω, DA=5Ω, G=10Ω, 10V)"} viewBox="0 0 420 205">
+          <polygon points="100,90 210,25 320,90 210,155" fill="none" stroke={STROKE} strokeWidth="1.7" />
+          <line x1="210" y1="25" x2="210" y2="155" stroke={ACCENT} strokeWidth="1.7" />
+          <circle cx="210" cy="90" r="18" fill="#0b1120" stroke={ACCENT} strokeWidth="1.6" />
+          <text x="210" y="94" fill={ACCENT} fontSize="10" fontWeight="bold" textAnchor="middle">G = 10 Ω</text>
+          <text x="145" y="48" fill={ACCENT2} fontSize="11" fontWeight="bold" textAnchor="middle">10 Ω</text>
+          <text x="275" y="48" fill={ACCENT2} fontSize="11" fontWeight="bold" textAnchor="middle">20 Ω</text>
+          <text x="145" y="138" fill={ACCENT2} fontSize="11" fontWeight="bold" textAnchor="middle">5 Ω</text>
+          <text x="275" y="138" fill={ACCENT2} fontSize="11" fontWeight="bold" textAnchor="middle">15 Ω</text>
+          <text x="88" y="94" fill={STROKE} fontSize="11" fontWeight="bold" textAnchor="end">A</text>
+          <text x="210" y="16" fill={STROKE} fontSize="11" fontWeight="bold" textAnchor="middle">B</text>
+          <text x="332" y="94" fill={STROKE} fontSize="11" fontWeight="bold">C</text>
+          <text x="210" y="170" fill={STROKE} fontSize="11" fontWeight="bold" textAnchor="middle">D</text>
+          <polyline points="100,90 60,90 60,185 360,185 360,90 320,90" fill="none" stroke={STROKE} strokeWidth="1.4" />
+          <rect x="176" y="174" width="68" height="22" fill="#0b1120" stroke={ACCENT3} strokeWidth="1.4" rx="4" />
+          <text x="210" y="189" fill={ACCENT3} fontSize="10" fontWeight="bold" textAnchor="middle">10 V (E)</text>
+        </DiagramShell>
+      );
+
+    case "ch1-shell-gauss":
+      return (
+        <DiagramShell title={caption ?? "Gaussian spherical surface (radius r > R) enclosing uniformly charged thin spherical shell (radius R)"} viewBox="0 0 380 185">
+          <circle cx="190" cy="92" r="42" fill="rgba(251,191,36,0.12)" stroke={ACCENT2} strokeWidth="2.2" />
+          <circle cx="190" cy="92" r="76" fill="none" stroke={ACCENT} strokeWidth="1.5" strokeDasharray="5 4" />
+          <circle cx="190" cy="92" r="2.5" fill={STROKE} />
+          <text x="196" y="102" fill={STROKE} fontSize="10">O</text>
+          <line x1="190" y1="92" x2="220" y2="62" stroke={ACCENT2} strokeWidth="1.3" />
+          <text x="210" y="72" fill={ACCENT2} fontSize="10">R</text>
+          <line x1="190" y1="92" x2="266" y2="92" stroke={ACCENT} strokeWidth="1.4" />
+          <text x="242" y="105" fill={ACCENT} fontSize="10">r</text>
+          <line x1="266" y1="92" x2="314" y2="92" stroke={ACCENT3} strokeWidth="2" markerEnd="url(#arr-w)" />
+          <text x="298" y="83" fill={ACCENT3} fontSize="10">E⃗, dS⃗</text>
+          <text x="190" y="180" fill={MUTED} fontSize="10" textAnchor="middle">Outside: E = q/(4πε₀r²) · Inside shell (r &lt; R): q_enc = 0 ⇒ E = 0</text>
+        </DiagramShell>
+      );
+
+    case "ch7-ac-resistor":
+      return (
+        <DiagramShell title={caption ?? "Purely resistive AC circuit: voltage and current in phase (φ = 0, P_avg = V_rms I_rms)"} viewBox="0 0 420 155">
+          <circle cx="72" cy="78" r="18" fill="none" stroke={ACCENT} strokeWidth="1.6" />
+          <path d="M62,78 Q67,68 72,78 T82,78" fill="none" stroke={ACCENT} strokeWidth="1.6" />
+          <polyline points="72,60 72,34 176,34 176,120 72,120 72,96" fill="none" stroke={STROKE} strokeWidth="1.5" />
+          <rect x="158" y="56" width="36" height="42" fill="#0b1120" stroke={ACCENT2} strokeWidth="1.8" />
+          <text x="176" y="81" fill={ACCENT2} fontSize="12" fontWeight="bold" textAnchor="middle">R</text>
+          {/* In-phase waveforms */}
+          <line x1="230" y1="78" x2="395" y2="78" stroke={STROKE} strokeWidth="1.2" markerEnd="url(#arr-w)" />
+          <line x1="240" y1="132" x2="240" y2="24" stroke={STROKE} strokeWidth="1.2" markerEnd="url(#arr-w)" />
+          <path d="M240,78 C268,26 294,26 320,78 C346,130 372,130 390,78" fill="none" stroke={ACCENT} strokeWidth="2" />
+          <path d="M240,78 C268,45 294,45 320,78 C346,111 372,111 390,78" fill="none" stroke={ACCENT2} strokeWidth="1.8" strokeDasharray="4 2" />
+          <text x="315" y="146" fill={MUTED} fontSize="10" textAnchor="middle">φ = 0° · cos φ = 1 (v &amp; i in phase)</text>
+        </DiagramShell>
+      );
+
+    case "ch9-concave-mirror":
+      return (
+        <DiagramShell title={caption ?? "Mirror equation ray diagram for concave mirror: 1/v + 1/u = 1/f"} viewBox="0 0 430 175">
+          <line x1="25" y1="92" x2="385" y2="92" stroke={MUTED} strokeWidth="1.2" strokeDasharray="4 3" />
+          <path d="M335,28 A115,115 0 0,1 335,156" fill="none" stroke={STROKE} strokeWidth="2.4" />
+          <circle cx="245" cy="92" r="2.5" fill={ACCENT2} />
+          <text x="245" y="84" fill={ACCENT2} fontSize="10" textAnchor="middle">F</text>
+          <circle cx="155" cy="92" r="2.5" fill={ACCENT2} />
+          <text x="155" y="84" fill={ACCENT2} fontSize="10" textAnchor="middle">C</text>
+          <text x="358" y="96" fill={STROKE} fontSize="10">P</text>
+          {/* Object AB */}
+          <line x1="92" y1="92" x2="92" y2="48" stroke={ACCENT3} strokeWidth="2.2" markerEnd="url(#arr-w)" />
+          <text x="84" y="45" fill={ACCENT3} fontSize="10">A</text>
+          <text x="84" y="105" fill={ACCENT3} fontSize="10">B</text>
+          {/* Image A'B' */}
+          <line x1="192" y1="92" x2="192" y2="119" stroke={ROSE} strokeWidth="2" />
+          <text x="192" y="132" fill={ROSE} fontSize="10" textAnchor="middle">A'B'</text>
+          {/* Rays */}
+          <polyline points="92,48 343,48 192,119" fill="none" stroke={ACCENT} strokeWidth="1.3" />
+          <polyline points="92,48 348,92 192,119" fill="none" stroke={ACCENT2} strokeWidth="1.2" />
+          <text x="210" y="164" fill={MUTED} fontSize="10" textAnchor="middle">Similar △s A'B'F &amp; MPF and A'B'P &amp; ABP ⇒ 1/v + 1/u = 1/f</text>
+        </DiagramShell>
+      );
+
+    case "ch9-tir-cone":
+      return (
+        <DiagramShell title={caption ?? "TIR circular illuminated patch at water surface: R = h tan i_c"} viewBox="0 0 380 175">
+          <rect x="45" y="54" width="290" height="95" fill="rgba(34,211,238,0.08)" />
+          <line x1="45" y1="54" x2="335" y2="54" stroke={ACCENT} strokeWidth="2" />
+          <circle cx="190" cy="134" r="5" fill={ACCENT2} />
+          <text x="206" y="140" fill={ACCENT2} fontSize="10">Bulb (h = 80 cm)</text>
+          <line x1="190" y1="134" x2="190" y2="54" stroke={MUTED} strokeWidth="1.1" strokeDasharray="3 3" />
+          <polyline points="190,134 102,54 48,54" fill="none" stroke={ACCENT2} strokeWidth="1.7" />
+          <polyline points="190,134 278,54 332,54" fill="none" stroke={ACCENT2} strokeWidth="1.7" />
+          <text x="190" y="42" fill={ACCENT3} fontSize="10" textAnchor="middle">Radius R = h / √(n² − 1)</text>
+          <text x="155" y="88" fill={STROKE} fontSize="10">i_c</text>
+          <text x="190" y="166" fill={MUTED} fontSize="10" textAnchor="middle">sin i_c = 1/n (water n = 1.33)</text>
+        </DiagramShell>
+      );
+
+    case "ch9-prism-dev-graph":
+      return (
+        <DiagramShell title={caption ?? "Variation of angle of deviation (δ) with angle of incidence (i) in a prism"} viewBox="0 0 390 165">
+          <line x1="55" y1="132" x2="345" y2="132" stroke={STROKE} strokeWidth="1.3" markerEnd="url(#arr-w)" />
+          <line x1="55" y1="132" x2="55" y2="20" stroke={STROKE} strokeWidth="1.3" markerEnd="url(#arr-w)" />
+          <path d="M98,42 C145,108 188,108 295,46" fill="none" stroke={ACCENT} strokeWidth="2.2" />
+          <circle cx="176" cy="91" r="3.5" fill={ACCENT2} />
+          <line x1="55" y1="91" x2="176" y2="91" stroke={ACCENT2} strokeWidth="1.2" strokeDasharray="3 3" />
+          <line x1="176" y1="91" x2="176" y2="132" stroke={ACCENT2} strokeWidth="1.2" strokeDasharray="3 3" />
+          <text x="48" y="95" fill={ACCENT2} fontSize="10" textAnchor="end">D_m</text>
+          <text x="176" y="146" fill={ACCENT2} fontSize="10" textAnchor="middle">i = e</text>
+          <text x="200" y="158" fill={MUTED} fontSize="10" textAnchor="middle">n = sin[(A + D_m)/2] / sin(A/2)</text>
+        </DiagramShell>
+      );
+
+    case "ch12-bohr-orbits":
+      return (
+        <DiagramShell title={caption ?? "Bohr stationary orbits & quantized energy levels: ΔE = hν = E_i − E_f"} viewBox="0 0 420 175">
+          <circle cx="105" cy="90" r="18" fill="none" stroke={ACCENT} strokeWidth="1.3" />
+          <circle cx="105" cy="90" r="36" fill="none" stroke={ACCENT2} strokeWidth="1.3" />
+          <circle cx="105" cy="90" r="56" fill="none" stroke={ACCENT3} strokeWidth="1.3" />
+          <circle cx="105" cy="90" r="4" fill={ROSE} />
+          <text x="105" y="162" fill={MUTED} fontSize="10" textAnchor="middle">r_n = n² r₁ (mvr = nh/2π)</text>
+          {/* Energy levels */}
+          <line x1="215" y1="42" x2="365" y2="42" stroke={ACCENT3} strokeWidth="1.6" />
+          <text x="372" y="45" fill={ACCENT3} fontSize="10">E₃ = −1.51 eV</text>
+          <line x1="215" y1="78" x2="365" y2="78" stroke={ACCENT2} strokeWidth="1.6" />
+          <text x="372" y="81" fill={ACCENT2} fontSize="10">E₂ = −3.40 eV</text>
+          <line x1="215" y1="138" x2="365" y2="138" stroke={ACCENT} strokeWidth="1.8" />
+          <text x="372" y="141" fill={ACCENT} fontSize="10">E₁ = −13.6 eV</text>
+          <line x1="285" y1="42" x2="285" y2="134" stroke={ROSE} strokeWidth="1.8" markerEnd="url(#arr-r)" />
+          <text x="294" y="96" fill={ROSE} fontSize="10">hν = E_i − E_f</text>
+        </DiagramShell>
+      );
+
+    case "ch14-fwr":
+      return (
+        <DiagramShell title={caption ?? "Full-wave rectifier circuit (D₁, D₂ + centre-tap transformer) and input/output waveforms"} viewBox="0 0 440 175">
+          {/* Top D1 */}
+          <line x1="60" y1="44" x2="110" y2="44" stroke={STROKE} strokeWidth="1.5" />
+          <polygon points="110,34 110,54 130,44" fill="rgba(34,211,238,0.22)" stroke={ACCENT} strokeWidth="1.5" />
+          <line x1="130" y1="34" x2="130" y2="54" stroke={ACCENT} strokeWidth="2" />
+          <polyline points="130,44 164,44 164,84" fill="none" stroke={STROKE} strokeWidth="1.5" />
+          {/* Bottom D2 */}
+          <line x1="60" y1="124" x2="110" y2="124" stroke={STROKE} strokeWidth="1.5" />
+          <polygon points="110,114 110,134 130,124" fill="rgba(34,211,238,0.22)" stroke={ACCENT} strokeWidth="1.5" />
+          <line x1="130" y1="114" x2="130" y2="134" stroke={ACCENT} strokeWidth="2" />
+          <polyline points="130,124 164,124 164,84" fill="none" stroke={STROKE} strokeWidth="1.5" />
+          {/* Centre tap & RL */}
+          <line x1="60" y1="84" x2="195" y2="84" stroke={MUTED} strokeWidth="1.4" />
+          <rect x="195" y="72" width="24" height="24" fill="#0b1120" stroke={ACCENT2} strokeWidth="1.5" />
+          <text x="207" y="109" fill={ACCENT2} fontSize="10" textAnchor="middle">R_L</text>
+          <text x="120" y="27" fill={ACCENT} fontSize="10" textAnchor="middle">D₁</text>
+          <text x="120" y="148" fill={ACCENT} fontSize="10" textAnchor="middle">D₂</text>
+          <text x="48" y="88" fill={MUTED} fontSize="9" textAnchor="end">Tap</text>
+          {/* Waveforms */}
+          <line x1="252" y1="54" x2="420" y2="54" stroke={MUTED} strokeWidth="1" />
+          <path d="M254,54 C270,26 286,26 300,54 C314,82 330,82 346,54 C362,26 378,26 392,54 C406,82 414,82 420,54" fill="none" stroke={ACCENT2} strokeWidth="1.6" />
+          <text x="248" y="34" fill={ACCENT2} fontSize="9" textAnchor="end">In</text>
+          <line x1="252" y1="132" x2="420" y2="132" stroke={MUTED} strokeWidth="1" />
+          <path d="M254,132 C270,104 286,104 300,132 C314,104 330,104 346,132 C362,104 378,104 392,132 C406,104 414,104 420,132" fill="none" stroke={ACCENT3} strokeWidth="2" />
+          <text x="248" y="112" fill={ACCENT3} fontSize="9" textAnchor="end">Out</text>
+        </DiagramShell>
+      );
+
     default:
       return null;
   }

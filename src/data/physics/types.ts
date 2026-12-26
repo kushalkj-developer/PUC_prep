@@ -1,4 +1,4 @@
-export type PaperCode =
+export type ModelPaperCode =
   | "26-M1"
   | "26-M2"
   | "26-M3"
@@ -12,6 +12,20 @@ export type PaperCode =
   | "24-M1"
   | "24-M2"
   | "24-M3";
+
+export type PyqPaperCode =
+  | "A1-2024"
+  | "A2-2024"
+  | "A3-2024"
+  | "LX-2025"
+  | "H2-2025"
+  | "X1-2025"
+  | "M1-25"
+  | "E1-25"
+  | "V1-2026"
+  | "26E204";
+
+export type PaperCode = ModelPaperCode | PyqPaperCode;
 
 export type MarkCategory =
   | "1m-mcq"
@@ -68,6 +82,7 @@ export interface PhysicsAnswer {
   additionalLabel?: string;
   croppedImages?: CroppedAnswerImage[];
   answerDiagramKey?: string;
+  secondary?: PhysicsAnswer;
 }
 
 export interface PaperInventoryEntry {
@@ -77,6 +92,16 @@ export interface PaperInventoryEntry {
   kind: "MQP" | "PYQ";
   language: "English";
   expectedCount: number;
+}
+
+export interface PartEAppendixEntry {
+  paperCode: PyqPaperCode;
+  qLabel: string;
+  chapter: number;
+  category: MarkCategory;
+  stem: string;
+  options?: string[];
+  answerSummary: string;
 }
 
 export const PAPER_INVENTORY: PaperInventoryEntry[] = [
@@ -93,6 +118,94 @@ export const PAPER_INVENTORY: PaperInventoryEntry[] = [
   { code: "24-M1", title: "2024–25 Model Question Paper 1", session: "2024–25", kind: "MQP", language: "English", expectedCount: 45 },
   { code: "24-M2", title: "2024–25 Model Question Paper 2", session: "2024–25", kind: "MQP", language: "English", expectedCount: 45 },
   { code: "24-M3", title: "2024–25 Model Question Paper 3", session: "2024–25", kind: "MQP", language: "English", expectedCount: 45 },
+];
+
+export const PYQ_PAPER_INVENTORY: PaperInventoryEntry[] = [
+  { code: "V1-2026", title: "2026 Annual Examination – 1 (V1 – 2026)", session: "Mar 2026", kind: "PYQ", language: "English", expectedCount: 45 },
+  { code: "26E204", title: "2026 Examination – 2 (26E204)", session: "2026", kind: "PYQ", language: "English", expectedCount: 45 },
+  { code: "M1-25", title: "2025 Annual Examination – 1 (M1-25)", session: "Mar 2025", kind: "PYQ", language: "English", expectedCount: 45 },
+  { code: "E1-25", title: "2025 Examination – 2 (E1-25)", session: "2025", kind: "PYQ", language: "English", expectedCount: 45 },
+  { code: "H2-2025", title: "2025 Exam – April (H2 – 2025)", session: "Apr 2025", kind: "PYQ", language: "English", expectedCount: 45 },
+  { code: "LX-2025", title: "2025 Exam – 3 (LX – 2025)", session: "2025", kind: "PYQ", language: "English", expectedCount: 45 },
+  { code: "X1-2025", title: "2025 New Syllabus Exam (X1 – 2025)", session: "2025", kind: "PYQ", language: "English", expectedCount: 45 },
+  { code: "A1-2024", title: "2024 Annual Examination – 1 (A1 – 2024)", session: "Mar 2024", kind: "PYQ", language: "English", expectedCount: 48 },
+  { code: "A2-2024", title: "2024 Examination – 2 (A2 – 2024)", session: "2024", kind: "PYQ", language: "English", expectedCount: 48 },
+  { code: "A3-2024", title: "2024 Examination – 3 (A3 – 2024)", session: "2024", kind: "PYQ", language: "English", expectedCount: 48 },
+];
+
+export const PART_E_PYQ_APPENDIX: PartEAppendixEntry[] = [
+  {
+    paperCode: "A1-2024",
+    qLabel: "Part-E Q46 (VC Alt)",
+    chapter: 3,
+    category: "5m-numerical",
+    stem: "In a Wheatstone's network ABCD, resistances AB = 10 Ω, BC = 20 Ω, CD = 15 Ω and DA = 5 Ω are connected in cyclic order. A cell of emf 10 V is connected between A and C. A galvanometer of resistance 10 Ω is connected between B and D. Calculate the electric current flowing through the galvanometer.",
+    answerSummary: "I_g = 2/49 A ≈ 0.0408 A (40.8 mA) flowing from D to B (I₁ = 15/49 A, I₂ = 26/49 A by KVL)",
+  },
+  {
+    paperCode: "X1-2025",
+    qLabel: "Part-E Q7 (VC Alt)",
+    chapter: 7,
+    category: "1m-mcq",
+    stem: "When a.c. is passed through an a.c. circuit, it is observed that the voltage and the current are in phase. Along with the a.c. source, the circuit :",
+    options: [
+      "a) has a series combination of resistance and capacitance.",
+      "b) has only inductance.",
+      "c) has only capacitance.",
+      "d) may have only resistance or may have a suitable series combination of inductance (L), capacitance (C) and resistance (R).",
+    ],
+    answerSummary: "(d) may have only resistance or may have a suitable series combination of L, C and R (at resonance X_L = X_C)",
+  },
+  {
+    paperCode: "H2-2025",
+    qLabel: "Part-E Q6 (VC Alt)",
+    chapter: 6,
+    category: "1m-mcq",
+    stem: "A long straight wire having increasing current at steady rate is placed along the axis of a circular conducting ring with plane of the ring perpendicular to the plane of paper. When viewed from above towards the ring, the wire",
+    options: [
+      "a) induces clockwise current in the ring",
+      "b) induces anti-clockwise current in the ring",
+      "c) does not induce current in the ring",
+      "d) induces current in the ring, which changes its direction with respect to time.",
+    ],
+    answerSummary: "(c) does not induce current in the ring (magnetic field lines lie in the plane of the ring, φ_B = 0)",
+  },
+  {
+    paperCode: "H2-2025",
+    qLabel: "Part-E Q42 (VC Alt)",
+    chapter: 2,
+    category: "5m-numerical",
+    stem: "Four 9 μF capacitors are connected at each side of a square. A 300V supply is connected across adjacent corners of the square. Determine a) Equivalent capacitance across adjacent corners of square and b) the charge on each capacitor.",
+    answerSummary: "C_eq = 12 μF; Q on directly connected capacitor = 2.7 mC, Q on each of the 3 series capacitors = 0.9 mC",
+  },
+  {
+    paperCode: "LX-2025",
+    qLabel: "Part-E Q7 (VC Alt)",
+    chapter: 6,
+    category: "1m-mcq",
+    stem: "A rectangular loop is moving out of a uniform magnetic field region to a field – free region with constant velocity V⃗. Here the magnetic field direction is perpendicular to the plane of the loop. Then, in the coil",
+    options: [
+      "a) No emf is induced",
+      "b) No current is induced",
+      "c) Constant emf is induced",
+      "d) Varying emf is induced",
+    ],
+    answerSummary: "(c) Constant emf is induced (ε = Bℓv is constant while exiting at uniform velocity)",
+  },
+  {
+    paperCode: "26E204",
+    qLabel: "Part-E VII.9 (VC Alt)",
+    chapter: 9,
+    category: "1m-mcq",
+    stem: "When the angle of incidence of a ray of light in a triangular prism is increased, how does the angle of deviation change?",
+    options: [
+      "a) Increases",
+      "b) Decreases",
+      "c) Remains same",
+      "d) First decreases then increases.",
+    ],
+    answerSummary: "(d) First decreases then increases",
+  },
 ];
 
 export interface ChapterMeta {

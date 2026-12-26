@@ -16,7 +16,7 @@ export function SubjectView({ branch, subjectId, onBack }: SubjectViewProps) {
   const subject = SUBJECT_MAP[subjectId];
   const branchMeta = BRANCHES[branch];
   const Icon = SUBJECT_ICONS[subjectId] ?? BookOpenText;
-  const isPhysicsModels = branch === "models" && subjectId === "physics";
+  const isPhysicsBank = subjectId === "physics" && (branch === "models" || branch === "pyqs");
 
   if (!subject) {
     return (
@@ -34,7 +34,7 @@ export function SubjectView({ branch, subjectId, onBack }: SubjectViewProps) {
 
   return (
     <section aria-label={`${subject.name} — ${branchMeta.title}`}>
-      <div className={isPhysicsModels ? "print-hide" : undefined}>
+      <div className={isPhysicsBank ? "print-hide" : undefined}>
         <ViewHeader
           eyebrow={`${branchMeta.shortTitle} · ${subject.stream}`}
           title={`${subject.name} — ${branchMeta.title}`}
@@ -44,30 +44,31 @@ export function SubjectView({ branch, subjectId, onBack }: SubjectViewProps) {
           backLabel={branchMeta.shortTitle}
           right={
             <span
-              className="flex h-16 w-16 items-center justify-center rounded-2xl border"
+              className="flex h-14 w-14 items-center justify-center rounded-2xl border"
               style={{
                 backgroundColor: subject.accentSoft,
                 borderColor: `${subject.accent}44`,
                 color: subject.accent,
-                boxShadow: `0 0 32px ${subject.accent}22`,
               }}
               aria-hidden="true"
             >
-              <Icon size={30} strokeWidth={1.8} />
+              <Icon size={26} strokeWidth={1.9} />
             </span>
           }
         />
       </div>
 
-      {isPhysicsModels ? (
-        <PhysicsBankView />
+      {isPhysicsBank ? (
+        <PhysicsBankView mode={branch as "models" | "pyqs"} />
       ) : (
         <StaggerItem index={0}>
-          <div className="rounded-2xl border border-dashed border-white/15 bg-white/[0.02] p-10 text-center">
-            <BookOpenText size={24} className="mx-auto mb-3 text-slate-600" aria-hidden="true" />
-            <p className="font-medium text-slate-300">Chapter-wise questions with answers</p>
-            <p className="mt-1 text-sm text-slate-500">
-              {subject.name} chapters ({subject.chapters}) will appear here.
+          <div className="rounded-2xl border border-dashed border-white/15 bg-[#0D1424]/50 p-12 text-center">
+            <BookOpenText size={24} className="mx-auto mb-3 text-slate-500" aria-hidden="true" />
+            <p className="font-display text-lg font-semibold text-slate-200">
+              Chapter-wise questions coming soon
+            </p>
+            <p className="mt-1.5 text-sm text-slate-400">
+              {subject.name} ({subject.chapters} chapters) is queued for this track. Physics is fully live in both Model QPs and PYQs.
             </p>
           </div>
         </StaggerItem>
@@ -75,4 +76,3 @@ export function SubjectView({ branch, subjectId, onBack }: SubjectViewProps) {
     </section>
   );
 }
-

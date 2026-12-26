@@ -32,7 +32,7 @@ import {
   type NovaStats,
 } from "../stats";
 import { getSubjectIcon } from "../subjectIcons";
-import { Chip, GlassCard, StaggerItem, ViewHeader } from "./shared";
+import { StaggerItem, SurfaceCard, ViewHeader } from "./shared";
 
 interface StatsViewProps {
   stats: NovaStats;
@@ -61,7 +61,12 @@ export function StatsView({ stats, onStatsChange }: StatsViewProps) {
     const keys = lastNDays(7);
     return keys.map((key) => {
       const d = new Date(`${key}T00:00:00`);
-      return { key, seconds: stats.focusLog[key] ?? 0, weekday: WEEKDAY[d.getDay()], isToday: key === todayKey() };
+      return {
+        key,
+        seconds: stats.focusLog[key] ?? 0,
+        weekday: WEEKDAY[d.getDay()],
+        isToday: key === todayKey(),
+      };
     });
   }, [stats.focusLog]);
   const maxFocusSeconds = Math.max(60, ...focusWeek.map((d) => d.seconds));
@@ -83,116 +88,150 @@ export function StatsView({ stats, onStatsChange }: StatsViewProps) {
     resetStats();
     onStatsChange(loadStats());
     setConfirmOpen(false);
-    toast.info("Study stats cleared", { description: "A fresh orbit begins today." });
+    toast.info("Study stats cleared", { description: "Starting fresh from today." });
   };
 
   return (
     <section aria-label="Study stats">
       <ViewHeader
-        eyebrow="Telemetry"
+        eyebrow="Progress"
         title="Study Stats"
-        subtitle="Your progress dashboard — focus time, streaks and exam countdown, all stored locally on this device."
-        accent="#a78bfa"
+        subtitle="Your local study record — focus time, streaks, subject coverage, and exam countdown stored privately on this device."
+        accent="#818CF8"
       />
 
       {/* Exam countdown */}
       <StaggerItem index={0}>
-        <GlassCard className="mb-6 overflow-hidden p-6">
-          <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+        <SurfaceCard className="mb-6 p-6 sm:p-8">
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.25em] text-fuchsia-300">
+              <p className="flex items-center gap-2 font-mono text-xs font-medium uppercase tracking-[0.2em] text-amber-300">
                 <CalendarClock size={14} aria-hidden="true" /> Board exam countdown
               </p>
-              <p className="mt-2 text-4xl font-black tracking-tight text-white sm:text-5xl">
+              <p className="font-display mt-2 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
                 {examDays > 0 ? (
                   <>
-                    <span className="bg-gradient-to-r from-fuchsia-300 to-violet-300 bg-clip-text text-transparent">
-                      {examDays}
-                    </span>{" "}
-                    <span className="text-xl font-bold text-slate-400 sm:text-2xl">days to go</span>
+                    <span className="tabular-nums text-sky-300">{examDays}</span>{" "}
+                    <span className="text-xl font-semibold text-slate-400 sm:text-2xl">
+                      days to go
+                    </span>
                   </>
                 ) : (
-                  <span className="bg-gradient-to-r from-fuchsia-300 to-violet-300 bg-clip-text text-transparent">
+                  <span className="text-sky-300">
                     The board window is here — all the best!
                   </span>
                 )}
               </p>
-              <p className="mt-1 text-sm text-slate-500">
+              <p className="mt-1.5 text-sm text-slate-400">
                 KSEEB PUC-II exams · target date{" "}
-                <span className="font-mono text-slate-300">{stats.examDate}</span>
+                <span className="font-mono text-slate-200">{stats.examDate}</span>
               </p>
             </div>
             <div className="shrink-0">
-              <label htmlFor="exam-date" className="mb-1.5 block text-xs font-medium text-slate-400">
-                Set your own exam date
+              <label
+                htmlFor="exam-date"
+                className="mb-1.5 block font-mono text-[11px] uppercase tracking-[0.14em] text-slate-400"
+              >
+                Target exam date
               </label>
               <input
                 id="exam-date"
                 type="date"
                 value={stats.examDate}
                 onChange={(e) => handleDateChange(e.target.value)}
-                className="h-11 w-full rounded-xl border border-white/15 bg-white/[0.04] px-3 text-sm text-slate-200 outline-none backdrop-blur transition-colors [color-scheme:dark] focus:border-fuchsia-400/50 focus:ring-2 focus:ring-fuchsia-400/20 sm:w-52"
+                className="h-11 w-full rounded-lg border border-white/15 bg-[#070B14] px-3 text-sm text-slate-100 outline-none transition-colors [color-scheme:dark] focus:border-sky-400/60 focus:ring-2 focus:ring-sky-400/20 sm:w-52"
               />
             </div>
           </div>
-        </GlassCard>
+        </SurfaceCard>
       </StaggerItem>
 
-      {/* KPI grid */}
-      <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-        {(
-          [
-            { label: "Focused time", value: formatDurationLong(stats.focusSeconds), icon: Zap, accent: "#34d399" },
-            { label: "Sessions", value: String(stats.focusSessions), icon: Timer, accent: "#22d3ee" },
-            { label: "Focus breaks", value: String(stats.focusBreaks), icon: AlertTriangle, accent: "#fbbf24" },
-            { label: "Streak", value: `${stats.streak}d`, icon: Flame, accent: "#fb923c" },
-            { label: "Subjects visited", value: `${subjectsVisited}/6`, icon: Eye, accent: "#a78bfa" },
-          ] as const
-        ).map((kpi, i) => (
-          <StaggerItem key={kpi.label} index={i + 1}>
-            <GlassCard className="h-full p-4">
-              <p className="flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-slate-500">
+      {/* Unboxed 5-column KPI row */}
+      <StaggerItem index={1}>
+        <div className="mb-8 grid grid-cols-2 gap-6 border-y border-white/10 py-6 sm:grid-cols-3 lg:grid-cols-5">
+          {(
+            [
+              {
+                label: "Focused time",
+                value: formatDurationLong(stats.focusSeconds),
+                icon: Zap,
+                accent: "#34D399",
+              },
+              {
+                label: "Sessions",
+                value: String(stats.focusSessions),
+                icon: Timer,
+                accent: "#38BDF8",
+              },
+              {
+                label: "Focus breaks",
+                value: String(stats.focusBreaks),
+                icon: AlertTriangle,
+                accent: "#F59E0B",
+              },
+              {
+                label: "Streak",
+                value: `${stats.streak}d`,
+                icon: Flame,
+                accent: "#FB923C",
+              },
+              {
+                label: "Subjects visited",
+                value: `${subjectsVisited}/6`,
+                icon: Eye,
+                accent: "#818CF8",
+              },
+            ] as const
+          ).map((kpi) => (
+            <div key={kpi.label}>
+              <p className="flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-slate-400">
                 <kpi.icon size={13} style={{ color: kpi.accent }} aria-hidden="true" />
                 {kpi.label}
               </p>
-              <p className="mt-1.5 text-2xl font-bold tabular-nums text-white">{kpi.value}</p>
-            </GlassCard>
-          </StaggerItem>
-        ))}
-      </div>
+              <p className="font-display mt-1.5 text-2xl font-bold tabular-nums text-white sm:text-3xl">
+                {kpi.value}
+              </p>
+            </div>
+          ))}
+        </div>
+      </StaggerItem>
 
       <div className="grid gap-6 lg:grid-cols-2">
         {/* Subject visits */}
-        <StaggerItem index={7}>
-          <GlassCard className="h-full p-5">
-            <h2 className="text-sm font-bold uppercase tracking-widest text-slate-400">
+        <StaggerItem index={2}>
+          <SurfaceCard className="h-full p-6">
+            <h2 className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-slate-400">
               Subject visits
             </h2>
-            <div className="mt-4 space-y-3">
+            <div className="mt-5 space-y-4">
               {SUBJECTS.map((s) => {
                 const visits = stats.subjectVisits[s.id] ?? 0;
                 const Icon = getSubjectIcon(s.id);
                 return (
-                  <div key={s.id} className="flex items-center gap-3">
+                  <div key={s.id} className="flex items-center gap-3.5">
                     <span
-                      className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg"
-                      style={{ backgroundColor: s.accentSoft, color: s.accent }}
+                      className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border"
+                      style={{
+                        backgroundColor: s.accentSoft,
+                        borderColor: `${s.accent}35`,
+                        color: s.accent,
+                      }}
                       aria-hidden="true"
                     >
-                      <Icon size={15} />
+                      <Icon size={16} />
                     </span>
                     <div className="min-w-0 flex-1">
-                      <div className="mb-1 flex items-center justify-between text-xs">
-                        <span className="font-medium text-slate-300">{s.name}</span>
-                        <span className="tabular-nums text-slate-500">{visits}</span>
+                      <div className="mb-1.5 flex items-center justify-between text-xs">
+                        <span className="font-medium text-slate-200">{s.name}</span>
+                        <span className="font-mono tabular-nums text-slate-400">{visits}</span>
                       </div>
-                      <div className="h-2 w-full overflow-hidden rounded-full bg-white/5">
+                      <div className="h-2 w-full overflow-hidden rounded-full bg-white/[0.06]">
                         <motion.div
                           initial={{ width: 0 }}
                           animate={{ width: `${(visits / maxSubjectVisits) * 100}%` }}
-                          transition={{ duration: 0.7, ease: "easeOut" }}
+                          transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
                           className="h-full rounded-full"
-                          style={{ background: `linear-gradient(90deg, ${s.accent}88, ${s.accent})` }}
+                          style={{ backgroundColor: s.accent }}
                         />
                       </div>
                     </div>
@@ -201,42 +240,42 @@ export function StatsView({ stats, onStatsChange }: StatsViewProps) {
               })}
             </div>
             {subjectsVisited === 0 && (
-              <p className="mt-4 text-xs text-slate-600">
-                Visit subject pages from a branch to populate this chart.
+              <p className="mt-4 text-xs text-slate-500">
+                Open any subject bank to populate this chart.
               </p>
             )}
-          </GlassCard>
+          </SurfaceCard>
         </StaggerItem>
 
         {/* Focus week */}
-        <StaggerItem index={8}>
-          <GlassCard className="flex h-full flex-col p-5">
-            <h2 className="text-sm font-bold uppercase tracking-widest text-slate-400">
+        <StaggerItem index={3}>
+          <SurfaceCard className="flex h-full flex-col p-6">
+            <h2 className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-slate-400">
               Focus minutes · last 7 days
             </h2>
-            <div className="mt-6 flex flex-1 items-end justify-between gap-2 sm:gap-3">
+            <div className="mt-8 flex flex-1 items-end justify-between gap-2.5 sm:gap-3.5">
               {focusWeek.map((day) => {
                 const pct = Math.max(4, (day.seconds / maxFocusSeconds) * 100);
                 return (
                   <div key={day.key} className="flex flex-1 flex-col items-center gap-2">
-                    <span className="text-[10px] font-medium tabular-nums text-slate-500">
+                    <span className="font-mono text-[10px] tabular-nums text-slate-400">
                       {day.seconds > 0 ? formatDurationLong(day.seconds) : ""}
                     </span>
                     <motion.div
                       initial={{ height: 4 }}
                       animate={{ height: `${pct}%` }}
-                      transition={{ duration: 0.6, ease: "easeOut" }}
-                      className={`w-full max-w-[38px] rounded-t-lg ${
+                      transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
+                      className={`w-full max-w-[40px] rounded-t-md ${
                         day.isToday
-                          ? "bg-gradient-to-t from-cyan-400/60 to-emerald-300 shadow-[0_0_16px_rgba(52,211,153,0.35)]"
-                          : "bg-gradient-to-t from-violet-500/50 to-fuchsia-400/80"
+                          ? "bg-gradient-to-t from-sky-500/80 to-emerald-300"
+                          : "bg-gradient-to-t from-indigo-500/50 to-sky-400/75"
                       }`}
                       style={{ minHeight: 6 }}
                       role="img"
                       aria-label={`${day.weekday}: ${formatDurationLong(day.seconds)} focused`}
                     />
                     <span
-                      className={`text-[10px] font-semibold ${
+                      className={`font-mono text-[10px] font-medium ${
                         day.isToday ? "text-emerald-300" : "text-slate-500"
                       }`}
                     >
@@ -246,20 +285,27 @@ export function StatsView({ stats, onStatsChange }: StatsViewProps) {
                 );
               })}
             </div>
-            <div className="mt-6 flex items-center justify-between">
-              <Chip className="border-white/10 bg-white/5 text-slate-400">
-                Streak: {stats.streak > 0 ? `${stats.streak} day${stats.streak > 1 ? "s" : ""} in a row` : "—"}
-              </Chip>
+
+            <div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-white/8 pt-4">
+              <span className="font-mono text-xs text-slate-400">
+                Streak:{" "}
+                <span className="text-slate-200">
+                  {stats.streak > 0
+                    ? `${stats.streak} day${stats.streak > 1 ? "s" : ""}`
+                    : "0 days"}
+                </span>
+              </span>
+
               <AlertDialog open={confirmOpen} onOpenChange={setConfirmOpen}>
                 <AlertDialogTrigger asChild>
                   <button
                     type="button"
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-red-400/25 bg-red-400/10 px-3 py-1.5 text-xs font-semibold text-red-300 transition-colors hover:bg-red-400/20"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-rose-400/30 bg-rose-400/10 px-3 py-1.5 text-xs font-semibold text-rose-200 transition-colors hover:bg-rose-400/20"
                   >
-                    <Trash2 size={13} aria-hidden="true" /> Reset all stats
+                    <Trash2 size={13} aria-hidden="true" /> Reset stats
                   </button>
                 </AlertDialogTrigger>
-                <AlertDialogContent className="border-white/15 bg-[#0b1020]/95">
+                <AlertDialogContent className="border-white/15 bg-[#0D1424]">
                   <AlertDialogHeader>
                     <AlertDialogTitle>Reset all study stats?</AlertDialogTitle>
                     <AlertDialogDescription>
@@ -271,7 +317,7 @@ export function StatsView({ stats, onStatsChange }: StatsViewProps) {
                     <AlertDialogCancel>Keep my data</AlertDialogCancel>
                     <AlertDialogAction
                       onClick={handleReset}
-                      className="bg-gradient-to-r from-red-500 to-orange-500 text-white"
+                      className="bg-rose-500 text-white hover:bg-rose-400"
                     >
                       Yes, reset
                     </AlertDialogAction>
@@ -279,7 +325,7 @@ export function StatsView({ stats, onStatsChange }: StatsViewProps) {
                 </AlertDialogContent>
               </AlertDialog>
             </div>
-          </GlassCard>
+          </SurfaceCard>
         </StaggerItem>
       </div>
     </section>

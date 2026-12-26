@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "V1-2026-Q1",
+    "chapter": 1,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q1]",
+    "paperCode": "V1-2026",
+    "qNumber": 1,
+    "stem": "Which one of the following charge cannot exist on a body?",
+    "options": [
+      "a) 2 e",
+      "b) 3 e",
+      "c) 3.5 e",
+      "d) −4 e"
+    ],
+    "repeatGroupId": "pyq-ch1-1m-mcq-quantisation-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q1",
+    "chapter": 1,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q1]",
+    "paperCode": "26E204",
+    "qNumber": 1,
+    "stem": "Which of the following is not a basic property of electric charge?",
+    "options": [
+      "a) Charge is quantised",
+      "b) Charge is conserved",
+      "c) Charge is vector",
+      "d) Charge is additive"
+    ]
+  },
+  {
+    "id": "M1-25-Q1",
+    "chapter": 1,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q1]",
+    "paperCode": "M1-25",
+    "qNumber": 1,
+    "stem": "The electrostatic force between two point charges does not depend on:",
+    "options": [
+      "(a) Magnitude of charges",
+      "(b) Distance between the charges",
+      "(c) Medium where charges are present",
+      "(d) Mass of the charges"
+    ]
+  },
+  {
+    "id": "E1-25-Q1",
+    "chapter": 1,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q1]",
+    "paperCode": "E1-25",
+    "qNumber": 1,
+    "stem": "According to Gauss law in electrostatics, the electric flux through a closed surface is equal to:",
+    "options": [
+      "(a) qε₀",
+      "(b) q/ε₀",
+      "(c) μ₀I",
+      "(d) μ₀/I"
+    ]
+  },
+  {
+    "id": "H2-2025-Q1",
+    "chapter": 1,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q1]",
+    "paperCode": "H2-2025",
+    "qNumber": 1,
+    "stem": "According to Coulomb's law, electrostatic force F between two point charges separated by the distance r varies as",
+    "options": [
+      "a) F ∝ 1/r",
+      "b) F ∝ r",
+      "c) F ∝ 1/r²",
+      "d) F ∝ r²"
+    ]
+  },
+  {
+    "id": "LX-2025-Q1",
+    "chapter": 1,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q1]",
+    "paperCode": "LX-2025",
+    "qNumber": 1,
+    "stem": "The total charge of an electric dipole is",
+    "options": [
+      "a) Infinity",
+      "b) Zero",
+      "c) +e",
+      "d) −e"
+    ]
+  },
+  {
+    "id": "X1-2025-Q1",
+    "chapter": 1,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q1]",
+    "paperCode": "X1-2025",
+    "qNumber": 1,
+    "stem": "A point charge q₁ exerts a force F on another point charge q₂ when placed at a fixed distance. If another point charge q₃ is brought near q₂, the force on q₂ due to q₁ :",
+    "options": [
+      "a) increases",
+      "b) decreases",
+      "c) may increase or decrease",
+      "d) does not change"
+    ]
+  },
+  {
+    "id": "A1-2024-Q1",
+    "chapter": 1,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q1]",
+    "paperCode": "A1-2024",
+    "qNumber": 1,
+    "stem": "The electric dipole placed in uniform electric field is unstable, if the angle between electric field and dipole moment is",
+    "options": [
+      "a) 0°",
+      "b) 60°",
+      "c) 90°",
+      "d) 180°"
+    ],
+    "repeatGroupId": "pyq-ch1-1m-mcq-dipole-in-uniform-e",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q1",
+    "chapter": 1,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q1]",
+    "paperCode": "A2-2024",
+    "qNumber": 1,
+    "stem": "How many electrons must be removed from a body to get charge on the body +1 C?",
+    "options": [
+      "(a) 6.25 × 10¹²",
+      "(b) 6.25 × 10¹⁸",
+      "(c) 1.6 × 10¹⁸",
+      "(d) 1.6 × 10¹²"
+    ],
+    "repeatGroupId": "pyq-ch1-1m-mcq-quantisation-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A3-2024-Q1",
+    "chapter": 1,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q1]",
+    "paperCode": "A3-2024",
+    "qNumber": 1,
+    "stem": "The electric dipole placed in uniform electric field experiences",
+    "options": [
+      "a) Only force",
+      "b) Only torque",
+      "c) Force and torque",
+      "d) Neither force nor torque"
+    ],
+    "repeatGroupId": "pyq-ch1-1m-mcq-dipole-in-uniform-e",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "H2-2025-Q16",
+    "chapter": 1,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q16]",
+    "paperCode": "H2-2025",
+    "qNumber": 16,
+    "stem": "In a charge distribution, the ratio of electric charge to the length is ________ charge density. [Options: electrostatic potential, refraction, reflection, Iron, linear, zero]"
+  },
+  {
+    "id": "LX-2025-Q16",
+    "chapter": 1,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q16]",
+    "paperCode": "LX-2025",
+    "qNumber": 16,
+    "stem": "Polar molecules have permanent ________. [Options: magnetic flux, magnetic susceptibility, electric dipole moment, greater than, photon, half of]"
+  },
+  {
+    "id": "X1-2025-Q16",
+    "chapter": 1,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q16]",
+    "paperCode": "X1-2025",
+    "qNumber": 16,
+    "stem": "An electric dipole placed in a uniform electric field experiences a net ________. [Options: diamagnetic, ferromagnetic, instantaneous, transverse, force, torque]"
+  },
+  {
+    "id": "V1-2026-Q21",
+    "chapter": 1,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[V1-2026 Q21]",
+    "paperCode": "V1-2026",
+    "qNumber": 21,
+    "stem": "Write any two properties of electric field lines.",
+    "repeatGroupId": "pyq-ch1-2m-sa-field-lines-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q21",
+    "chapter": 1,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[26E204 Q21]",
+    "paperCode": "26E204",
+    "qNumber": 21,
+    "stem": "Two identical point charges are separated by a distance 0.2 m in air repel each other with a force 9 × 10⁹ N. Find the magnitude of each charge. (Given: 1/(4πε₀) = 9 × 10⁹ N m²/C²)"
+  },
+  {
+    "id": "M1-25-Q21",
+    "chapter": 1,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[M1-25 Q21]",
+    "paperCode": "M1-25",
+    "qNumber": 21,
+    "stem": "Explain the quantisation of charges."
+  },
+  {
+    "id": "E1-25-Q21",
+    "chapter": 1,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[E1-25 Q21]",
+    "paperCode": "E1-25",
+    "qNumber": 21,
+    "stem": "State Coulomb's law in electrostatics and write the Coulomb's law in vector form.",
+    "repeatGroupId": "pyq-ch1-2m-sa-coulomb-law-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "H2-2025-Q21",
+    "chapter": 1,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[H2-2025 Q21]",
+    "paperCode": "H2-2025",
+    "qNumber": 21,
+    "stem": "Give any two properties of electric field lines.",
+    "repeatGroupId": "pyq-ch1-2m-sa-field-lines-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "H2-2025-Q22",
+    "chapter": 1,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[H2-2025 Q22]",
+    "paperCode": "H2-2025",
+    "qNumber": 22,
+    "stem": "Find the force on a point charge 2 × 10⁻⁶ C, placed at a point in a uniform electric field of 0.8 N C⁻¹."
+  },
+  {
+    "id": "LX-2025-Q21",
+    "chapter": 1,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[LX-2025 Q21]",
+    "paperCode": "LX-2025",
+    "qNumber": 21,
+    "stem": "State and explain Coulomb's law in electrostatics.",
+    "repeatGroupId": "pyq-ch1-2m-sa-coulomb-law-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A1-2024-Q21",
+    "chapter": 1,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A1-2024 Q21]",
+    "paperCode": "A1-2024",
+    "qNumber": 21,
+    "stem": "State and explain Gauss's law in electrostatics.",
+    "repeatGroupId": "pyq-ch1-2m-sa-gauss-law-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A2-2024-Q21",
+    "chapter": 1,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A2-2024 Q21]",
+    "paperCode": "A2-2024",
+    "qNumber": 21,
+    "stem": "State and explain Gauss's law in electrostatics.",
+    "repeatGroupId": "pyq-ch1-2m-sa-gauss-law-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A3-2024-Q21",
+    "chapter": 1,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A3-2024 Q21]",
+    "paperCode": "A3-2024",
+    "qNumber": 21,
+    "stem": "State and explain Gauss's law in electrostatics.",
+    "repeatGroupId": "pyq-ch1-2m-sa-gauss-law-2m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "V1-2026-Q29",
+    "chapter": 1,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[V1-2026 Q29]",
+    "paperCode": "V1-2026",
+    "qNumber": 29,
+    "stem": "Give Coulomb's law in vector form and explain the terms. Define SI unit of charge."
+  },
+  {
+    "id": "26E204-Q29",
+    "chapter": 1,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[26E204 Q29]",
+    "paperCode": "26E204",
+    "qNumber": 29,
+    "stem": "Derive an expression for the torque experienced by an electric dipole placed in a uniform electric field."
+  },
+  {
+    "id": "M1-25-Q29",
+    "chapter": 1,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[M1-25 Q29]",
+    "paperCode": "M1-25",
+    "qNumber": 29,
+    "stem": "Write any three properties of electric field lines.",
+    "repeatGroupId": "pyq-ch1-3m-sa-field-lines-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 4
+  },
+  {
+    "id": "E1-25-Q29",
+    "chapter": 1,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[E1-25 Q29]",
+    "paperCode": "E1-25",
+    "qNumber": 29,
+    "stem": "Mention the basic properties of electric charge.",
+    "repeatGroupId": "pyq-ch1-3m-sa-charge-props-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "LX-2025-Q29",
+    "chapter": 1,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[LX-2025 Q29]",
+    "paperCode": "LX-2025",
+    "qNumber": 29,
+    "stem": "Write three properties of electric field lines.",
+    "repeatGroupId": "pyq-ch1-3m-sa-field-lines-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 4
+  },
+  {
+    "id": "X1-2025-Q29",
+    "chapter": 1,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[X1-2025 Q29]",
+    "paperCode": "X1-2025",
+    "qNumber": 29,
+    "stem": "Mention three properties of electric field lines.",
+    "repeatGroupId": "pyq-ch1-3m-sa-field-lines-3m",
+    "repeatIndex": 3,
+    "repeatTotal": 4
+  },
+  {
+    "id": "A1-2024-Q30",
+    "chapter": 1,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A1-2024 Q30]",
+    "paperCode": "A1-2024",
+    "qNumber": 30,
+    "stem": "Mention any three properties of the electric field lines.",
+    "repeatGroupId": "pyq-ch1-3m-sa-field-lines-3m",
+    "repeatIndex": 4,
+    "repeatTotal": 4
+  },
+  {
+    "id": "A2-2024-Q30",
+    "chapter": 1,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A2-2024 Q30]",
+    "paperCode": "A2-2024",
+    "qNumber": 30,
+    "stem": "Mention three basic properties of electric charges.",
+    "repeatGroupId": "pyq-ch1-3m-sa-charge-props-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A3-2024-Q30",
+    "chapter": 1,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A3-2024 Q30]",
+    "paperCode": "A3-2024",
+    "qNumber": 30,
+    "stem": "Mention any three basic properties of electric charge.",
+    "repeatGroupId": "pyq-ch1-3m-sa-charge-props-3m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "V1-2026-Q37",
+    "chapter": 1,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[V1-2026 Q37]",
+    "paperCode": "V1-2026",
+    "qNumber": 37,
+    "stem": "Arrive at the expression for the electric field at a point due to an infinitely long uniformly charged straight wire using Gauss's law.",
+    "repeatGroupId": "pyq-ch1-5m-derivation-gauss-infinite-wire-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q37",
+    "chapter": 1,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[26E204 Q37]",
+    "paperCode": "26E204",
+    "qNumber": 37,
+    "stem": "State Gauss's law in electrostatics. Using it arrive at the expression for the electric field due to an infinitely long straight uniformly-charged conducting wire.",
+    "repeatGroupId": "pyq-ch1-5m-derivation-gauss-infinite-wire-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "H2-2025-Q37",
+    "chapter": 1,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[H2-2025 Q37]",
+    "paperCode": "H2-2025",
+    "qNumber": 37,
+    "stem": "Deduce an expression for electric field at a point outside a thin uniformly-charged spherical shell using Gauss's law."
+  },
+  {
+    "id": "M1-25-Q42",
+    "chapter": 1,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[M1-25 Q42]",
+    "paperCode": "M1-25",
+    "qNumber": 42,
+    "stem": "Two charges of equal magnitude +3 nC are placed at two corners X and Y of an equilateral triangle XYZ of side 10 cm. Find the magnitude of resultant electric field at point Z. Also calculate the force acting on a charge of magnitude +2 mC at Z."
+  },
+  {
+    "id": "E1-25-Q42",
+    "chapter": 1,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[E1-25 Q42]",
+    "paperCode": "E1-25",
+    "qNumber": 42,
+    "stem": "Two-point charges q_A = 3 μC and q_B = −3 μC are located 20 cm apart in vacuum. (a) What is the electric field at the midpoint 'O' of the line AB joining the two charges? (b) If a negative test charge of magnitude 1.5 × 10⁻⁹ C is placed at this point, what is the force experienced by the test charge?"
+  },
+  {
+    "id": "LX-2025-Q42",
+    "chapter": 1,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[LX-2025 Q42]",
+    "paperCode": "LX-2025",
+    "qNumber": 42,
+    "stem": "Two-point charges 2 μC and 3 μC are placed at the two corners A and B of an equilateral triangle ABC of side 0.2 m. Calculate the magnitude of resultant electric field at the corner C of that triangle."
+  },
+  {
+    "id": "X1-2025-Q42",
+    "chapter": 1,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[X1-2025 Q42]",
+    "paperCode": "X1-2025",
+    "qNumber": 42,
+    "stem": "A uniformly charged spherical shell of radius 10 cm has a surface charge density of 16 μ cm⁻² [printed typo for 16 μC m⁻²]. Find the electric field due to the shell at a distance of\na) 20 cm and\nb) 5 cm from the centre of the shell."
+  },
+  {
+    "id": "A1-2024-Q45",
+    "chapter": 1,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A1-2024 Q45]",
+    "paperCode": "A1-2024",
+    "qNumber": 45,
+    "stem": "Two point charges +15 μC and −10 μC are separated by a distance of 20 cm in air. Calculate the electric field at the mid point of line joining two charges. If a point charge of 20 mC is placed at that mid-point, What is the magnitude of electric force experienced by it?"
+  },
+  {
+    "id": "A2-2024-Q45",
+    "chapter": 1,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A2-2024 Q45]",
+    "paperCode": "A2-2024",
+    "qNumber": 45,
+    "stem": "The electrostatic force on a small sphere of charge 0.4 μC due to another small sphere of charge −0.8 μC in air separated by a distance (d) is 0.2 N.\n(a) Find the distance between the two spheres.\n(b) What is the magnitude and nature of force on the second sphere due to the first?"
+  },
+  {
+    "id": "A3-2024-Q45",
+    "chapter": 1,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A3-2024 Q45]",
+    "paperCode": "A3-2024",
+    "qNumber": 45,
+    "stem": "The electrostatic force on a metal sphere of charge 0.6 μC due to another identical metal sphere of charge −1.2 μC is 45 × 10⁻³ N. Find the distance between two spheres. Also find the force between the same two spheres when they are brought into contact and then placed at their initial position."
+  },
+  {
+    "id": "V1-2026-Q2",
+    "chapter": 2,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q2]",
+    "paperCode": "V1-2026",
+    "qNumber": 2,
+    "stem": "The equipotential surfaces of an isolated point charge are :",
+    "options": [
+      "a) Coaxial cylindrical surfaces",
+      "b) Plane surfaces parallel to each other",
+      "c) Concentric spherical surfaces centred at the charge",
+      "d) Spherical surfaces but not centred on the charge"
+    ],
+    "repeatGroupId": "pyq-ch2-1m-mcq-equipotential-point-charge-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q2",
+    "chapter": 2,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q2]",
+    "paperCode": "26E204",
+    "qNumber": 2,
+    "stem": "The values of electric field (E) and electric potential (V) at any point on the equatorial plane of an electric dipole are such that",
+    "options": [
+      "a) E = 0 and V = 0",
+      "b) E ≠ 0 and V = 0",
+      "c) E = 0 and V ≠ 0",
+      "d) E ≠ 0 and V ≠ 0"
+    ],
+    "repeatGroupId": "pyq-ch2-1m-mcq-dipole-equatorial-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q2",
+    "chapter": 2,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q2]",
+    "paperCode": "M1-25",
+    "qNumber": 2,
+    "stem": "The electrostatic potential due to an electric dipole at a point in the equatorial plane is:",
+    "options": [
+      "(a) Zero",
+      "(b) p cosθ / (4πε₀r³)",
+      "(c) 2p cosθ / (4πε₀r²)",
+      "(d) p cosθ / (4πε₀r)"
+    ],
+    "repeatGroupId": "pyq-ch2-1m-mcq-dipole-equatorial-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "E1-25-Q2",
+    "chapter": 2,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q2]",
+    "paperCode": "E1-25",
+    "qNumber": 2,
+    "stem": "The electric dipole moment per unit volume in a dielectric is called:",
+    "options": [
+      "(a) Electric polarisation",
+      "(b) Electrification",
+      "(c) Volume charge density",
+      "(d) Magnetisation"
+    ]
+  },
+  {
+    "id": "H2-2025-Q2",
+    "chapter": 2,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q2]",
+    "paperCode": "H2-2025",
+    "qNumber": 2,
+    "stem": "The maximum electric field that a dielectric medium can withstand without breakdown of dielectric property is",
+    "options": [
+      "a) dielectric constant",
+      "b) dielectric strength",
+      "c) dielectric polarization",
+      "d) electrical susceptibility"
+    ]
+  },
+  {
+    "id": "LX-2025-Q2",
+    "chapter": 2,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q2]",
+    "paperCode": "LX-2025",
+    "qNumber": 2,
+    "stem": "Identify the 'WRONG' statement regarding electrostatics of conductors.",
+    "options": [
+      "a) Electric field inside a charged conductor is zero",
+      "b) There is no excess charge inside a charged conductor",
+      "c) Electric potential is constant throughout the volume of a conductor",
+      "d) Electric field is tangential at all points on the surface of a charged conductor"
+    ]
+  },
+  {
+    "id": "X1-2025-Q2",
+    "chapter": 2,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q2]",
+    "paperCode": "X1-2025",
+    "qNumber": 2,
+    "stem": "Equipotential surfaces for an isolated point charge are ________ in shape.",
+    "options": [
+      "a) spherical",
+      "b) planar",
+      "c) cylindrical",
+      "d) conical"
+    ],
+    "repeatGroupId": "pyq-ch2-1m-mcq-equipotential-point-charge-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A1-2024-Q2",
+    "chapter": 2,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q2]",
+    "paperCode": "A1-2024",
+    "qNumber": 2,
+    "stem": "The capacitance of a capacitor is 6 × 10⁻⁶ farad. It is connected to 200 volt cell. The energy released on discharging it fully, will be",
+    "options": [
+      "a) 0.12 J",
+      "b) 0.24 J",
+      "c) 0.6 J",
+      "d) 12 J"
+    ]
+  },
+  {
+    "id": "A2-2024-Q2",
+    "chapter": 2,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q2]",
+    "paperCode": "A2-2024",
+    "qNumber": 2,
+    "stem": "Water molecule is a polar molecule because",
+    "options": [
+      "(a) the centres of positive and negative charges coincide",
+      "(b) the centres of positive and negative charges do not coincide",
+      "(c) it does not have permanent dipole moment",
+      "(d) in an external electric field it does not induce charges"
+    ]
+  },
+  {
+    "id": "A3-2024-Q2",
+    "chapter": 2,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q2]",
+    "paperCode": "A3-2024",
+    "qNumber": 2,
+    "stem": "A sphere has charge Q. Relative to V = 0 at infinity, the electrostatic potential V and electric field E inside the sphere are",
+    "options": [
+      "a) V = 0 and E = 0",
+      "b) V ≠ 0 and E = 0",
+      "c) V ≠ 0 and E ≠ 0",
+      "d) V = 0 and E ≠ 0"
+    ]
+  },
+  {
+    "id": "E1-25-Q16",
+    "chapter": 2,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q16]",
+    "paperCode": "E1-25",
+    "qNumber": 16,
+    "stem": "At the surface of a charged conductor, the electrostatic field must be _______ to the surface at every point."
+  },
+  {
+    "id": "H2-2025-Q17",
+    "chapter": 2,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q17]",
+    "paperCode": "H2-2025",
+    "qNumber": 17,
+    "stem": "________ is equal to work done to transfer unit positive test charge from infinity to a point in electric field opposite to field. [Options: electrostatic potential, refraction, reflection, Iron, linear, zero]"
+  },
+  {
+    "id": "V1-2026-Q22",
+    "chapter": 2,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[V1-2026 Q22]",
+    "paperCode": "V1-2026",
+    "qNumber": 22,
+    "stem": "What is electrostatic shielding? Mention one use of it."
+  },
+  {
+    "id": "26E204-Q22",
+    "chapter": 2,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[26E204 Q22]",
+    "paperCode": "26E204",
+    "qNumber": 22,
+    "stem": "Name any two factors on which the capacitance of a parallel plate capacitor depends."
+  },
+  {
+    "id": "M1-25-Q22",
+    "chapter": 2,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[M1-25 Q22]",
+    "paperCode": "M1-25",
+    "qNumber": 22,
+    "stem": "Mention any two factors on which the capacitance of parallel plate capacitor depends."
+  },
+  {
+    "id": "X1-2025-Q21",
+    "chapter": 2,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[X1-2025 Q21]",
+    "paperCode": "X1-2025",
+    "qNumber": 21,
+    "stem": "Define electric potential energy of a system of charges.\nWhat happens to the potential energy of a system of two unlike charges when the distance between them is increased (assume there is no external electric field)?"
+  },
+  {
+    "id": "A1-2024-Q22",
+    "chapter": 2,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A1-2024 Q22]",
+    "paperCode": "A1-2024",
+    "qNumber": 22,
+    "stem": "Two point charges 5 × 10⁻⁸ C and −3 × 10⁻⁸ C are located 10 cm apart. Find the point between the two charges where potential is zero."
+  },
+  {
+    "id": "A2-2024-Q22",
+    "chapter": 2,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A2-2024 Q22]",
+    "paperCode": "A2-2024",
+    "qNumber": 22,
+    "stem": "Two capacitors 3 μF and 6 μF are connected in series. Find the equivalent capacitance of the combination."
+  },
+  {
+    "id": "A3-2024-Q22",
+    "chapter": 2,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A3-2024 Q22]",
+    "paperCode": "A3-2024",
+    "qNumber": 22,
+    "stem": "The potential at a point is given by V = ax − bx² where a and b are constants. Find the value of electric field at that point."
+  },
+  {
+    "id": "V1-2026-Q30",
+    "chapter": 2,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[V1-2026 Q30]",
+    "paperCode": "V1-2026",
+    "qNumber": 30,
+    "stem": "What is a capacitor? Mention any two factors on which capacitance of a parallel plate capacitor depends.",
+    "repeatGroupId": "pyq-ch2-3m-sa-cap-parallel-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "26E204-Q30",
+    "chapter": 2,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[26E204 Q30]",
+    "paperCode": "26E204",
+    "qNumber": 30,
+    "stem": "List out the three important results regarding electrostatics of conductors."
+  },
+  {
+    "id": "M1-25-Q30",
+    "chapter": 2,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[M1-25 Q30]",
+    "paperCode": "M1-25",
+    "qNumber": 30,
+    "stem": "(a) What are polar and non-polar molecules? (b) Write one use of electrostatic shielding."
+  },
+  {
+    "id": "E1-25-Q30",
+    "chapter": 2,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[E1-25 Q30]",
+    "paperCode": "E1-25",
+    "qNumber": 30,
+    "stem": "Derive an expression for potential energy of system of two charges in the absence of external electric field.",
+    "repeatGroupId": "pyq-ch2-3m-sa-pe-two-charges-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "H2-2025-Q29",
+    "chapter": 2,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[H2-2025 Q29]",
+    "paperCode": "H2-2025",
+    "qNumber": 29,
+    "stem": "a) What is meant by an equipotential surface?\nb) Draw equipotential surfaces for uniform electric field and a point charge."
+  },
+  {
+    "id": "LX-2025-Q30",
+    "chapter": 2,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[LX-2025 Q30]",
+    "paperCode": "LX-2025",
+    "qNumber": 30,
+    "stem": "Obtain an expression for effective capacitance of two capacitors connected in parallel.",
+    "repeatGroupId": "pyq-ch2-3m-sa-cap-parallel-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "X1-2025-Q30",
+    "chapter": 2,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[X1-2025 Q30]",
+    "paperCode": "X1-2025",
+    "qNumber": 30,
+    "stem": "Derive the expression for the equivalent capacitance of two capacitors connected in parallel.",
+    "repeatGroupId": "pyq-ch2-3m-sa-cap-parallel-3m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A1-2024-Q31",
+    "chapter": 2,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A1-2024 Q31]",
+    "paperCode": "A1-2024",
+    "qNumber": 31,
+    "stem": "Deduce E = −dV/dx where, the terms have usual meaning.",
+    "repeatGroupId": "pyq-ch2-3m-sa-e-dv-dx-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q31",
+    "chapter": 2,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A2-2024 Q31]",
+    "paperCode": "A2-2024",
+    "qNumber": 31,
+    "stem": "Derive the relation between electric field and electric potential in a uniform electric field.",
+    "repeatGroupId": "pyq-ch2-3m-sa-e-dv-dx-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A3-2024-Q31",
+    "chapter": 2,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A3-2024 Q31]",
+    "paperCode": "A3-2024",
+    "qNumber": 31,
+    "stem": "Obtain an expression for potential energy of system of two charges in the absence of electric field.",
+    "repeatGroupId": "pyq-ch2-3m-sa-pe-two-charges-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q37",
+    "chapter": 2,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[M1-25 Q37]",
+    "paperCode": "M1-25",
+    "qNumber": 37,
+    "stem": "Obtain an expression for electrostatic potential due to point charge in free space."
+  },
+  {
+    "id": "E1-25-Q37",
+    "chapter": 2,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[E1-25 Q37]",
+    "paperCode": "E1-25",
+    "qNumber": 37,
+    "stem": "Define capacitance. Derive an expression for capacitance of a parallel plate capacitor with air between the plates.",
+    "repeatGroupId": "pyq-ch2-5m-derivation-pp-capacitor-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "LX-2025-Q37",
+    "chapter": 2,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[LX-2025 Q37]",
+    "paperCode": "LX-2025",
+    "qNumber": 37,
+    "stem": "Define electrostatic potential. Obtain an expression for electrostatic potential at a point due to an isolated point charge.",
+    "repeatGroupId": "pyq-ch2-5m-derivation-potential-point-charge-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "X1-2025-Q37",
+    "chapter": 2,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[X1-2025 Q37]",
+    "paperCode": "X1-2025",
+    "qNumber": 37,
+    "stem": "Derive the expression for the electric potential at a point due to a point charge.",
+    "repeatGroupId": "pyq-ch2-5m-derivation-potential-point-charge-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A1-2024-Q39",
+    "chapter": 2,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A1-2024 Q39]",
+    "paperCode": "A1-2024",
+    "qNumber": 39,
+    "stem": "a) What are polar and non-polar molecules? (2)\nb) Derive the expression for the capacitance of a parallel plate capacitor. (3)",
+    "markSplit": "2+3",
+    "repeatGroupId": "pyq-ch2-5m-derivation-pp-capacitor-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q39",
+    "chapter": 2,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A2-2024 Q39]",
+    "paperCode": "A2-2024",
+    "qNumber": 39,
+    "stem": "Obtain an expression for electrostatic potential at a point due to an isolated point charge.",
+    "repeatGroupId": "pyq-ch2-5m-derivation-potential-point-charge-5m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A3-2024-Q39",
+    "chapter": 2,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A3-2024 Q39]",
+    "paperCode": "A3-2024",
+    "qNumber": 39,
+    "stem": "a) Derive an expression for equivalent capacitance of two capacitors connected in series. (3)\nb) Write any two properties of the equipotential surface. (2)",
+    "markSplit": "3+2"
+  },
+  {
+    "id": "V1-2026-Q42",
+    "chapter": 2,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[V1-2026 Q42]",
+    "paperCode": "V1-2026",
+    "qNumber": 42,
+    "stem": "Two charges 5 × 10⁻⁸ C and −3 × 10⁻⁸ C are located 16 cm apart in vacuum. Find the positions along the line passing through the two charges at which the electric potential is zero."
+  },
+  {
+    "id": "26E204-Q42",
+    "chapter": 2,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[26E204 Q42]",
+    "paperCode": "26E204",
+    "qNumber": 42,
+    "stem": "Three point charges +4 μC, −6 μC and +8 μC are placed at the corners A, B and C respectively of a square ABCD of side 10 cm. Calculate the work done to transfer a point charge +3 nC from the corner D to the centre O of the square. (Given: 1/(4πε₀) = 9 × 10⁹ N m²/C²)"
+  },
+  {
+    "id": "H2-2025-Q42",
+    "chapter": 2,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[H2-2025 Q42]",
+    "paperCode": "H2-2025",
+    "qNumber": 42,
+    "stem": "A network of four 9 μF capacitors is connected to a 300 V supply as shown in figure.\nDetermine a) Equivalent capacitance of the network and\nb) The charge on each capacitor.",
+    "questionDiagramKey": "h25-q42-cap-square"
+  },
+  {
+    "id": "V1-2026-Q3",
+    "chapter": 3,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q3]",
+    "paperCode": "V1-2026",
+    "qNumber": 3,
+    "stem": "Consider the following statements about a balanced Wheatstone's bridge.\nStatement-I : The current through the galvanometer is zero.\nStatement-II : If the positions of the galvanometer and the battery are interchanged in the circuit, the current in the galvanometer will be zero.\nAmong the above two statements :",
+    "options": [
+      "a) Only Statement-I is true",
+      "b) Only Statement-II is true",
+      "c) Both the Statements are wrong",
+      "d) Both the Statements are true"
+    ],
+    "repeatGroupId": "pyq-ch3-1m-mcq-wheatstone-balance-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q3",
+    "chapter": 3,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q3]",
+    "paperCode": "26E204",
+    "qNumber": 3,
+    "stem": "A Wheatstone bridge is said to be balanced only if",
+    "options": [
+      "a) The current through the galvanometer is zero.",
+      "b) All the four resistances in the bridge must be equal.",
+      "c) The current through the galvanometer is non-zero.",
+      "d) The potential difference across the galvanometer is non-zero."
+    ],
+    "repeatGroupId": "pyq-ch3-1m-mcq-wheatstone-balance-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q3",
+    "chapter": 3,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q3]",
+    "paperCode": "M1-25",
+    "qNumber": 3,
+    "stem": "Column I contains graph of resistivity against temperature (I: non-linear increase, II: linear increase, III: non-linear decrease). Different materials are listed in Column II (A. Semiconductor, B. Copper, C. Nichrome). Identify the correct match:",
+    "options": [
+      "(a) I-B, II-A, III-C",
+      "(b) I-B, II-C, III-A",
+      "(c) I-C, II-B, III-A",
+      "(d) I-A, II-C, III-B"
+    ],
+    "matchTable": {
+      "col1Title": "Column I (Graph of ρ vs T)",
+      "col2Title": "Column II (Material)",
+      "rows": [
+        [
+          "I",
+          "Non-linear increase",
+          "A",
+          "Semiconductor"
+        ],
+        [
+          "II",
+          "Linear increase",
+          "B",
+          "Copper"
+        ],
+        [
+          "III",
+          "Non-linear decrease",
+          "C",
+          "Nichrome"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "E1-25-Q3",
+    "chapter": 3,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q3]",
+    "paperCode": "E1-25",
+    "qNumber": 3,
+    "stem": "If a conductor at room temperature is heated, then its resistivity:",
+    "options": [
+      "(a) decreases",
+      "(b) remains constant",
+      "(c) becomes zero",
+      "(d) increases"
+    ]
+  },
+  {
+    "id": "H2-2025-Q3",
+    "chapter": 3,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q3]",
+    "paperCode": "H2-2025",
+    "qNumber": 3,
+    "stem": "The electric current per unit area of cross-section of a conductor is called",
+    "options": [
+      "a) Conductivity",
+      "b) Resistivity",
+      "c) Current density",
+      "d) Mobility"
+    ]
+  },
+  {
+    "id": "LX-2025-Q3",
+    "chapter": 3,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q3]",
+    "paperCode": "LX-2025",
+    "qNumber": 3,
+    "stem": "The magnitude of drift velocity per unit electric field is called ________",
+    "options": [
+      "a) mobility",
+      "b) current density",
+      "c) resistivity",
+      "d) conductivity"
+    ],
+    "repeatGroupId": "pyq-ch3-1m-mcq-mobility-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "X1-2025-Q3",
+    "chapter": 3,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q3]",
+    "paperCode": "X1-2025",
+    "qNumber": 3,
+    "stem": "Resistivity of a metal wire depends on its :",
+    "options": [
+      "a) area of cross-section",
+      "b) length",
+      "c) material",
+      "d) volume"
+    ]
+  },
+  {
+    "id": "A1-2024-Q3",
+    "chapter": 3,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q3]",
+    "paperCode": "A1-2024",
+    "qNumber": 3,
+    "stem": "The current density is a",
+    "options": [
+      "a) scalar and its SI unit is A m²",
+      "b) vector and its SI unit is A / m³",
+      "c) vector and its SI unit is A / m²",
+      "d) scalar and its SI unit is A / m"
+    ]
+  },
+  {
+    "id": "A2-2024-Q3",
+    "chapter": 3,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q3]",
+    "paperCode": "A2-2024",
+    "qNumber": 3,
+    "stem": "The resistance R of a metallic conductor is inversely proportional to ________",
+    "options": [
+      "(a) Length of the conductor",
+      "(b) area of cross section of the conductor",
+      "(c) both length and area of cross section of the conductor",
+      "(d) temperature of the conductor"
+    ]
+  },
+  {
+    "id": "A3-2024-Q3",
+    "chapter": 3,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q3]",
+    "paperCode": "A3-2024",
+    "qNumber": 3,
+    "stem": "The ratio of magnitude of drift velocity and electric field is",
+    "options": [
+      "a) Acceleration",
+      "b) Resistivity",
+      "c) Conductivity",
+      "d) Mobility"
+    ],
+    "repeatGroupId": "pyq-ch3-1m-mcq-mobility-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "V1-2026-Q23",
+    "chapter": 3,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[V1-2026 Q23]",
+    "paperCode": "V1-2026",
+    "qNumber": 23,
+    "stem": "How does the resistivity of a semiconductor vary if its temperature is increased? Also show the variation graphically.",
+    "repeatGroupId": "pyq-ch3-2m-sa-rho-temp-graph-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "26E204-Q23",
+    "chapter": 3,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[26E204 Q23]",
+    "paperCode": "26E204",
+    "qNumber": 23,
+    "stem": "Graphically represent the variation of resistivity with absolute temperature for the following materials:\ni) Copper\nii) Silicon",
+    "repeatGroupId": "pyq-ch3-2m-sa-rho-temp-graph-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "M1-25-Q23",
+    "chapter": 3,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[M1-25 Q23]",
+    "paperCode": "M1-25",
+    "qNumber": 23,
+    "stem": "State Kirchhoff's current law. What is the significance of this law?",
+    "repeatGroupId": "pyq-ch3-2m-sa-kirchhoff-rules-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "E1-25-Q22",
+    "chapter": 3,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[E1-25 Q22]",
+    "paperCode": "E1-25",
+    "qNumber": 22,
+    "stem": "Draw the Wheatstone bridge circuit and write the condition for its balance."
+  },
+  {
+    "id": "H2-2025-Q23",
+    "chapter": 3,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[H2-2025 Q23]",
+    "paperCode": "H2-2025",
+    "qNumber": 23,
+    "stem": "State Kirchhoff's rules of electrical networks.",
+    "repeatGroupId": "pyq-ch3-2m-sa-kirchhoff-rules-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "LX-2025-Q22",
+    "chapter": 3,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[LX-2025 Q22]",
+    "paperCode": "LX-2025",
+    "qNumber": 22,
+    "stem": "Graphically represent the variation of resistivity with absolute temperature for the following materials.\n(i) Copper\n(ii) Semi conductor",
+    "repeatGroupId": "pyq-ch3-2m-sa-rho-temp-graph-2m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "X1-2025-Q22",
+    "chapter": 3,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[X1-2025 Q22]",
+    "paperCode": "X1-2025",
+    "qNumber": 22,
+    "stem": "List any two limitations of Ohm's law."
+  },
+  {
+    "id": "A1-2024-Q32",
+    "chapter": 3,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A1-2024 Q32]",
+    "paperCode": "A1-2024",
+    "qNumber": 32,
+    "stem": "Give any three limitations of Ohm's law."
+  },
+  {
+    "id": "A2-2024-Q32",
+    "chapter": 3,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A2-2024 Q32]",
+    "paperCode": "A2-2024",
+    "qNumber": 32,
+    "stem": "State and explain Kirchhoff's rules of electrical network."
+  },
+  {
+    "id": "A3-2024-Q32",
+    "chapter": 3,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A3-2024 Q32]",
+    "paperCode": "A3-2024",
+    "qNumber": 32,
+    "stem": "Mention any three factors on which resistance of a conductor depends."
+  },
+  {
+    "id": "V1-2026-Q38",
+    "chapter": 3,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[V1-2026 Q38]",
+    "paperCode": "V1-2026",
+    "qNumber": 38,
+    "stem": "Obtain the expression for equivalent emf and equivalent internal resistance of two cells of different emfs and different internal resistances connected in series.",
+    "repeatGroupId": "pyq-ch3-5m-derivation-cells-series-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "26E204-Q38",
+    "chapter": 3,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[26E204 Q38]",
+    "paperCode": "26E204",
+    "qNumber": 38,
+    "stem": "Obtain the expressions for equivalent emf and equivalent internal resistance, when two different cells are connected in series.",
+    "repeatGroupId": "pyq-ch3-5m-derivation-cells-series-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "M1-25-Q38",
+    "chapter": 3,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[M1-25 Q38]",
+    "paperCode": "M1-25",
+    "qNumber": 38,
+    "stem": "Derive an expression for effective emf and internal resistance of two cells of different emfs and internal resistances connected in parallel.",
+    "repeatGroupId": "pyq-ch3-5m-derivation-cells-parallel-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "E1-25-Q38",
+    "chapter": 3,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[E1-25 Q38]",
+    "paperCode": "E1-25",
+    "qNumber": 38,
+    "stem": "Derive the expression for conductivity of a material σ = ne²τ/m where the symbols have their usual meaning."
+  },
+  {
+    "id": "H2-2025-Q38",
+    "chapter": 3,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[H2-2025 Q38]",
+    "paperCode": "H2-2025",
+    "qNumber": 38,
+    "stem": "Obtain an expression for electrical conductivity of conducting electrons in a metallic conductor in terms of charge (e) and mass (m) of the electrons."
+  },
+  {
+    "id": "LX-2025-Q38",
+    "chapter": 3,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[LX-2025 Q38]",
+    "paperCode": "LX-2025",
+    "qNumber": 38,
+    "stem": "Using Kirchhoff's laws, arrive at the balancing condition of the Wheatstone bridge.",
+    "repeatGroupId": "pyq-ch3-5m-derivation-wheatstone-bridge-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "X1-2025-Q38",
+    "chapter": 3,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[X1-2025 Q38]",
+    "paperCode": "X1-2025",
+    "qNumber": 38,
+    "stem": "Arrive at the condition for balance of a Wheatstone's network using Kirchhoff's rules.",
+    "repeatGroupId": "pyq-ch3-5m-derivation-wheatstone-bridge-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A1-2024-Q40",
+    "chapter": 3,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A1-2024 Q40]",
+    "paperCode": "A1-2024",
+    "qNumber": 40,
+    "stem": "Arrive at the expressions for equivalent emf and internal resistance of two cells connected in series.",
+    "repeatGroupId": "pyq-ch3-5m-derivation-cells-series-5m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A2-2024-Q40",
+    "chapter": 3,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A2-2024 Q40]",
+    "paperCode": "A2-2024",
+    "qNumber": 40,
+    "stem": "Deduce expressions for equivalent emf and equivalent internal resistance, when two different cells are connected in parallel.",
+    "repeatGroupId": "pyq-ch3-5m-derivation-cells-parallel-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A3-2024-Q40",
+    "chapter": 3,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A3-2024 Q40]",
+    "paperCode": "A3-2024",
+    "qNumber": 40,
+    "stem": "Deduce the condition for balance of a Wheatstone's bridge using Kirchhoff's laws.",
+    "repeatGroupId": "pyq-ch3-5m-derivation-wheatstone-bridge-5m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "V1-2026-Q43",
+    "chapter": 3,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[V1-2026 Q43]",
+    "paperCode": "V1-2026",
+    "qNumber": 43,
+    "stem": "The power dissipated across a wire of length 0.5 m and area of cross-section 0.2 × 10⁻⁶ m² is 10 W when a steady current flows through it. Calculate the following quantities : (Given : resistivity of the material of the wire is 1 × 10⁻⁶ Ω m)\ni) Resistance of the wire ;\nii) The current flowing through the wire ;\niii) The current density for the wire."
+  },
+  {
+    "id": "26E204-Q43",
+    "chapter": 3,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[26E204 Q43]",
+    "paperCode": "26E204",
+    "qNumber": 43,
+    "stem": "A copper wire of length 50 cm and cross-sectional area 0.30 mm² carries a current of 1.5 A. The number density of free electrons in copper is 8.5 × 10²⁸ m⁻³. Determine the drift velocity of free electrons and the current density in the wire. (Given e = 1.6 × 10⁻¹⁹ C).",
+    "repeatGroupId": "pyq-ch3-5m-numerical-drift-velocity-num",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "M1-25-Q43",
+    "chapter": 3,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[M1-25 Q43]",
+    "paperCode": "M1-25",
+    "qNumber": 43,
+    "stem": "The copper wire of length 5 m and radius 0.25 mm carries a current 5 A. The number density of electrons in copper wire is 8.5 × 10²⁸ m⁻³. Calculate the time taken by an electron to drift from one end to other end of the wire. [Charge of electron e = 1.6 × 10⁻¹⁹ C]"
+  },
+  {
+    "id": "E1-25-Q43",
+    "chapter": 3,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[E1-25 Q43]",
+    "paperCode": "E1-25",
+    "qNumber": 43,
+    "stem": "Two cells of emf 2 V and 3 V each having internal resistance 1 Ω are connected in parallel combination so as to send the current in the same direction. (a) Calculate the equivalent emf and equivalent internal resistance of the combination. (b) If this combination is connected across an external resistor of resistance 2 Ω, then determine the terminal potential difference across the resistor."
+  },
+  {
+    "id": "H2-2025-Q43",
+    "chapter": 3,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[H2-2025 Q43]",
+    "paperCode": "H2-2025",
+    "qNumber": 43,
+    "stem": "Two cells 8 V, 1 Ω and 10 V, 2 Ω are connected in parallel such that they send currents in the same direction through an external resistance 20 Ω. Find the current and potential difference across 20 Ω."
+  },
+  {
+    "id": "LX-2025-Q43",
+    "chapter": 3,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[LX-2025 Q43]",
+    "paperCode": "LX-2025",
+    "qNumber": 43,
+    "stem": "Two identical cells either connected in series or in parallel combination give the same value of current 0.5 A through an external resistor of resistance 2 Ω. Find the emf and internal resistance of each cell.",
+    "repeatGroupId": "pyq-ch3-5m-numerical-identical-cells-series-parallel-num",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "X1-2025-Q43",
+    "chapter": 3,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[X1-2025 Q43]",
+    "paperCode": "X1-2025",
+    "qNumber": 43,
+    "stem": "Two identical cells each of emf 15 V either connected in series or connected in parallel across an external resistance of 5 Ω produce the same current through the resistor.\na) Calculate the value of internal resistance of the cell.\nb) Find the current through the external resistor in either case.",
+    "repeatGroupId": "pyq-ch3-5m-numerical-identical-cells-series-parallel-num",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A1-2024-Q46",
+    "chapter": 3,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A1-2024 Q46]",
+    "paperCode": "A1-2024",
+    "qNumber": 46,
+    "stem": "In the given Wheatstone's network, calculate the value of electric current flowing through the galvanometer.",
+    "questionDiagramKey": "a124-q46-wheatstone"
+  },
+  {
+    "id": "A2-2024-Q46",
+    "chapter": 3,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A2-2024 Q46]",
+    "paperCode": "A2-2024",
+    "qNumber": 46,
+    "stem": "The number density of free electrons in a metallic wire is 8.0 × 10²⁸ m⁻³. The area of cross section of the wire is 1.5 × 10⁻⁶ m² and carries a current 2.0 A. Find the drift velocity of free electrons and current density.",
+    "repeatGroupId": "pyq-ch3-5m-numerical-drift-velocity-num",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A3-2024-Q46",
+    "chapter": 3,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A3-2024 Q46]",
+    "paperCode": "A3-2024",
+    "qNumber": 46,
+    "stem": "The number density of free electrons in copper is estimated to be 8.5 × 10²⁸ m⁻³. A copper wire of length 5.0 m and area of cross-section 1.5 mm² is carrying a current of 3.0 A. Calculate the drift velocity of electrons. How long does an electron take to drift from one end of the wire to its other end?",
+    "repeatGroupId": "pyq-ch3-5m-numerical-drift-velocity-num",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "V1-2026-Q4",
+    "chapter": 4,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q4]",
+    "paperCode": "V1-2026",
+    "qNumber": 4,
+    "stem": "The path traced by a charged particle moving perpendicular to a uniform magnetic field is :",
+    "options": [
+      "a) circle",
+      "b) straight line",
+      "c) helix",
+      "d) ellipse"
+    ]
+  },
+  {
+    "id": "26E204-Q4",
+    "chapter": 4,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q4]",
+    "paperCode": "26E204",
+    "qNumber": 4,
+    "stem": "If the number of turns in a moving coil galvanometer is doubled, then",
+    "options": [
+      "a) both current sensitivity and voltage sensitivity double",
+      "b) both current sensitivity and voltage sensitivity remain same",
+      "c) current sensitivity doubles and voltage sensitivity remains same",
+      "d) current sensitivity remains same and voltage sensitivity doubles"
+    ]
+  },
+  {
+    "id": "M1-25-Q4",
+    "chapter": 4,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q4]",
+    "paperCode": "M1-25",
+    "qNumber": 4,
+    "stem": "The magnetic field B at a distance R due to straight infinite wire, carrying current i is equal to:",
+    "options": [
+      "(a) μ₀i/(4πR)",
+      "(b) μ₀i/(4πR²)",
+      "(c) μ₀i/(2πR)",
+      "(d) μ₀i/(2πR²)"
+    ]
+  },
+  {
+    "id": "E1-25-Q4",
+    "chapter": 4,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q4]",
+    "paperCode": "E1-25",
+    "qNumber": 4,
+    "stem": "Statement (i): When two parallel wires hanging freely are connected in series to a battery, they attract each other. Statement (ii): Parallel wires carrying current in the same direction attract each other. Choose the correct option:",
+    "options": [
+      "(a) Both correct, (ii) explains (i)",
+      "(b) Both correct, (ii) not explanation",
+      "(c) (i) wrong, (ii) correct",
+      "(d) (i) correct, (ii) wrong"
+    ]
+  },
+  {
+    "id": "H2-2025-Q4",
+    "chapter": 4,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q4]",
+    "paperCode": "H2-2025",
+    "qNumber": 4,
+    "stem": "A Galvanometer which is converted to ammeter has",
+    "options": [
+      "a) low resistance in series",
+      "b) low resistance in parallel",
+      "c) high resistance in series",
+      "d) high resistance in parallel"
+    ],
+    "repeatGroupId": "pyq-ch4-1m-mcq-galv-ammeter-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "LX-2025-Q4",
+    "chapter": 4,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q4]",
+    "paperCode": "LX-2025",
+    "qNumber": 4,
+    "stem": "Statement I: A galvanometer is converted into an ammeter by connecting a resistor of low resistance in parallel with it.\nStatement II: The voltage sensitivity of a galvanometer depends on number of turns of the coil.\nPick the correct answer:",
+    "options": [
+      "a) Both statements I and II are correct",
+      "b) Both statements I and II are wrong",
+      "c) Only statement I is correct",
+      "d) Only statement II is correct"
+    ],
+    "repeatGroupId": "pyq-ch4-1m-mcq-galv-ammeter-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "X1-2025-Q4",
+    "chapter": 4,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q4]",
+    "paperCode": "X1-2025",
+    "qNumber": 4,
+    "stem": "The following table lists magnetic fields due to different current configurations. Column – I lists the current configurations and Column – II lists expressions for magnetic fields. Symbols have usual meanings.\nMatch the current configurations in Column – I with the correct magnetic field expressions in Column – II.",
+    "options": [
+      "a) (i) – (p), (ii) – (q), (iii) – (r)",
+      "b) (i) – (r), (ii) – (q), (iii) – (p)",
+      "c) (i) – (r), (ii) – (p), (iii) – (q)",
+      "d) (i) – (q), (ii) – (r), (iii) – (p)"
+    ],
+    "matchTable": {
+      "col1Title": "Column – I",
+      "col2Title": "Column – II",
+      "rows": [
+        [
+          "i)",
+          "At a distance r from an infinitely long straight wire.",
+          "p)",
+          "B = μ₀nI"
+        ],
+        [
+          "ii)",
+          "At the centre of a circular current loop of radius r.",
+          "q)",
+          "B = μ₀I / (2r)"
+        ],
+        [
+          "iii)",
+          "At the centre of a current carrying solenoid.",
+          "r)",
+          "B = μ₀I / (2πr)"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "A1-2024-Q4",
+    "chapter": 4,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q4]",
+    "paperCode": "A1-2024",
+    "qNumber": 4,
+    "stem": "A current I flows along the length of an infinitely long, straight thin walled pipe, then the magnetic field",
+    "options": [
+      "a) at all points inside the pipe is same but not zero",
+      "b) at any point inside the pipe is zero",
+      "c) is zero only on the axis of the pipe",
+      "d) is different at different points inside the pipe"
+    ]
+  },
+  {
+    "id": "A2-2024-Q4",
+    "chapter": 4,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q4]",
+    "paperCode": "A2-2024",
+    "qNumber": 4,
+    "stem": "SI unit of magnetic field is",
+    "options": [
+      "(a) gauss",
+      "(b) newton metre ampere",
+      "(c) tesla",
+      "(d) newton metre"
+    ]
+  },
+  {
+    "id": "A1-2024-Q16",
+    "chapter": 4,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q16]",
+    "paperCode": "A1-2024",
+    "qNumber": 16,
+    "stem": "The torque on a rectangular current loop in a uniform magnetic field increases by ________ the area of the loop. [Options: decreasing, interference, helium, greater, diffraction, increasing]"
+  },
+  {
+    "id": "A2-2024-Q16",
+    "chapter": 4,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q16]",
+    "paperCode": "A2-2024",
+    "qNumber": 16,
+    "stem": "Two parallel long straight conductors carrying currents in the same direction ________ each other. [Options: Heavy nucleus, diffraction, attract, decreases, Lenz's law, repel]"
+  },
+  {
+    "id": "A3-2024-Q16",
+    "chapter": 4,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q16]",
+    "paperCode": "A3-2024",
+    "qNumber": 16,
+    "stem": "The charged particle moving perpendicular to the direction of uniform magnetic field traverse a ________ path. [Options: Diffraction, Circular, Silicon, Independent, Interference, AC generator]"
+  },
+  {
+    "id": "V1-2026-Q24",
+    "chapter": 4,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[V1-2026 Q24]",
+    "paperCode": "V1-2026",
+    "qNumber": 24,
+    "stem": "A thin long straight wire carries a current of 5 A. Calculate the magnitude of the magnetic field at a distance of 0.25 m from the wire. (μ₀ = 4π × 10⁻⁷ H m⁻¹)"
+  },
+  {
+    "id": "26E204-Q24",
+    "chapter": 4,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[26E204 Q24]",
+    "paperCode": "26E204",
+    "qNumber": 24,
+    "stem": "Obtain an expression for the radius of circular path described by a charged particle moving perpendicular to the uniform magnetic field."
+  },
+  {
+    "id": "M1-25-Q24",
+    "chapter": 4,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[M1-25 Q24]",
+    "paperCode": "M1-25",
+    "qNumber": 24,
+    "stem": "Calculate the magnetic field at the centre of circular coil of radius 3.14 m carrying a current of 2 A. [μ₀ = 4π × 10⁻⁷ T m A⁻¹]"
+  },
+  {
+    "id": "E1-25-Q23",
+    "chapter": 4,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[E1-25 Q23]",
+    "paperCode": "E1-25",
+    "qNumber": 23,
+    "stem": "Discuss any two cases in which the magnetic force on a charged particle in a magnetic field is zero."
+  },
+  {
+    "id": "H2-2025-Q24",
+    "chapter": 4,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[H2-2025 Q24]",
+    "paperCode": "H2-2025",
+    "qNumber": 24,
+    "stem": "Mention any two factors on which current sensitivity of a galvanometer depends."
+  },
+  {
+    "id": "LX-2025-Q23",
+    "chapter": 4,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[LX-2025 Q23]",
+    "paperCode": "LX-2025",
+    "qNumber": 23,
+    "stem": "What is Lorentz force? Write the expression for it.",
+    "repeatGroupId": "pyq-ch4-2m-sa-lorentz-force-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "X1-2025-Q23",
+    "chapter": 4,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[X1-2025 Q23]",
+    "paperCode": "X1-2025",
+    "qNumber": 23,
+    "stem": "Write the expression for Lorentz force and explain the terms.",
+    "repeatGroupId": "pyq-ch4-2m-sa-lorentz-force-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A1-2024-Q23",
+    "chapter": 4,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A1-2024 Q23]",
+    "paperCode": "A1-2024",
+    "qNumber": 23,
+    "stem": "When the force experienced by a moving charge in magnetic field becomes\na) maximum\nb) minimum?",
+    "repeatGroupId": "pyq-ch4-2m-sa-mag-force-max-min-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q23",
+    "chapter": 4,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A2-2024 Q23]",
+    "paperCode": "A2-2024",
+    "qNumber": 23,
+    "stem": "When does a charged particle moving in a uniform magnetic field experience\n(i) Maximum force\n(ii) Minimum force.",
+    "repeatGroupId": "pyq-ch4-2m-sa-mag-force-max-min-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A3-2024-Q23",
+    "chapter": 4,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A3-2024 Q23]",
+    "paperCode": "A3-2024",
+    "qNumber": 23,
+    "stem": "Write the expression for Lorentz's force and explain the terms used.",
+    "repeatGroupId": "pyq-ch4-2m-sa-lorentz-force-2m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "V1-2026-Q31",
+    "chapter": 4,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[V1-2026 Q31]",
+    "paperCode": "V1-2026",
+    "qNumber": 31,
+    "stem": "With the help of a circuit diagram, explain how to convert a galvanometer into a voltmeter.",
+    "repeatGroupId": "pyq-ch4-3m-sa-galv-voltmeter-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 5
+  },
+  {
+    "id": "26E204-Q31",
+    "chapter": 4,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[26E204 Q31]",
+    "paperCode": "26E204",
+    "qNumber": 31,
+    "stem": "State and explain Biot-Savart law with relevant diagram."
+  },
+  {
+    "id": "M1-25-Q31",
+    "chapter": 4,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[M1-25 Q31]",
+    "paperCode": "M1-25",
+    "qNumber": 31,
+    "stem": "With the circuit diagram explain the conversion of galvanometer into voltmeter.",
+    "repeatGroupId": "pyq-ch4-3m-sa-galv-voltmeter-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 5
+  },
+  {
+    "id": "E1-25-Q31",
+    "chapter": 4,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[E1-25 Q31]",
+    "paperCode": "E1-25",
+    "qNumber": 31,
+    "stem": "Define current sensitivity of a galvanometer. Explain with a relevant diagram, the conversion of galvanometer to ammeter.",
+    "repeatGroupId": "pyq-ch4-3m-sa-galv-ammeter-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "H2-2025-Q30",
+    "chapter": 4,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[H2-2025 Q30]",
+    "paperCode": "H2-2025",
+    "qNumber": 30,
+    "stem": "Derive an expression for magnetic field due to a straight infinite conductor carrying current using Ampere's circuital law."
+  },
+  {
+    "id": "LX-2025-Q31",
+    "chapter": 4,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[LX-2025 Q31]",
+    "paperCode": "LX-2025",
+    "qNumber": 31,
+    "stem": "A square coil of side 10 cm, 50 turns, carrying a current of 10 A is placed in uniform magnetic field of 0.80 T in such a way that, the normal drawn to the plane of the coil makes an angle 30° with the direction of magnetic field. Find the magnitude of torque experienced by the coil."
+  },
+  {
+    "id": "X1-2025-Q31",
+    "chapter": 4,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[X1-2025 Q31]",
+    "paperCode": "X1-2025",
+    "qNumber": 31,
+    "stem": "Explain with a circuit diagram, how a galvanometer can be converted into voltmeter.",
+    "repeatGroupId": "pyq-ch4-3m-sa-galv-voltmeter-3m",
+    "repeatIndex": 3,
+    "repeatTotal": 5
+  },
+  {
+    "id": "A1-2024-Q33",
+    "chapter": 4,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A1-2024 Q33]",
+    "paperCode": "A1-2024",
+    "qNumber": 33,
+    "stem": "Explain, how a galvanometer is converted into an voltmeter?",
+    "repeatGroupId": "pyq-ch4-3m-sa-galv-voltmeter-3m",
+    "repeatIndex": 4,
+    "repeatTotal": 5
+  },
+  {
+    "id": "A2-2024-Q33",
+    "chapter": 4,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A2-2024 Q33]",
+    "paperCode": "A2-2024",
+    "qNumber": 33,
+    "stem": "With a circuit diagram explain conversion of galvanometer to voltmeter.",
+    "repeatGroupId": "pyq-ch4-3m-sa-galv-voltmeter-3m",
+    "repeatIndex": 5,
+    "repeatTotal": 5
+  },
+  {
+    "id": "A3-2024-Q33",
+    "chapter": 4,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A3-2024 Q33]",
+    "paperCode": "A3-2024",
+    "qNumber": 33,
+    "stem": "Explain the conversion of given galvanometer into an ammeter.",
+    "repeatGroupId": "pyq-ch4-3m-sa-galv-ammeter-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "V1-2026-Q39",
+    "chapter": 4,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[V1-2026 Q39]",
+    "paperCode": "V1-2026",
+    "qNumber": 39,
+    "stem": "Derive the expression for the magnitude of the magnetic field at a point on the axis of a circular loop carrying current.",
+    "repeatGroupId": "pyq-ch4-5m-derivation-axis-circular-loop-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 6
+  },
+  {
+    "id": "26E204-Q39",
+    "chapter": 4,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[26E204 Q39]",
+    "paperCode": "26E204",
+    "qNumber": 39,
+    "stem": "Derive an expression for the force per unit length between two infinitely long straight parallel current carrying conductors placed in vacuum. Hence define the unit \"ampere\".",
+    "repeatGroupId": "pyq-ch4-5m-derivation-parallel-wires-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q39",
+    "chapter": 4,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[M1-25 Q39]",
+    "paperCode": "M1-25",
+    "qNumber": 39,
+    "stem": "(a) Obtain an expression for radius of a charged particle moving perpendicular to uniform magnetic field. (3) (b) What is the nature of force between two conductors carrying parallel and antiparallel current? (2)",
+    "markSplit": "3+2"
+  },
+  {
+    "id": "E1-25-Q39",
+    "chapter": 4,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[E1-25 Q39]",
+    "paperCode": "E1-25",
+    "qNumber": 39,
+    "stem": "(a) State and explain Ampere's circuital law. (2) (b) Obtain an expression for the magnetic field of a current carrying solenoid. (3)",
+    "markSplit": "2+3"
+  },
+  {
+    "id": "H2-2025-Q39",
+    "chapter": 4,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[H2-2025 Q39]",
+    "paperCode": "H2-2025",
+    "qNumber": 39,
+    "stem": "Derive an expression for magnetic field at a point on the axis of a circular current loop.",
+    "repeatGroupId": "pyq-ch4-5m-derivation-axis-circular-loop-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 6
+  },
+  {
+    "id": "LX-2025-Q39",
+    "chapter": 4,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[LX-2025 Q39]",
+    "paperCode": "LX-2025",
+    "qNumber": 39,
+    "stem": "Derive an expression for magnetic field at a point on the axis of a circular current loop.",
+    "repeatGroupId": "pyq-ch4-5m-derivation-axis-circular-loop-5m",
+    "repeatIndex": 3,
+    "repeatTotal": 6
+  },
+  {
+    "id": "X1-2025-Q39",
+    "chapter": 4,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[X1-2025 Q39]",
+    "paperCode": "X1-2025",
+    "qNumber": 39,
+    "stem": "Obtain the expression for the force per unit length between two infinitely long straight parallel current carrying conductors placed in vacuum. Hence define the unit 'ampere'.",
+    "repeatGroupId": "pyq-ch4-5m-derivation-parallel-wires-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A1-2024-Q41",
+    "chapter": 4,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A1-2024 Q41]",
+    "paperCode": "A1-2024",
+    "qNumber": 41,
+    "stem": "Deduce the expression for the magnetic field at a point on axis of a circular current loop.",
+    "repeatGroupId": "pyq-ch4-5m-derivation-axis-circular-loop-5m",
+    "repeatIndex": 4,
+    "repeatTotal": 6
+  },
+  {
+    "id": "A2-2024-Q41",
+    "chapter": 4,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A2-2024 Q41]",
+    "paperCode": "A2-2024",
+    "qNumber": 41,
+    "stem": "Derive an expression for magnetic field at a point on axis of circular current loop.",
+    "repeatGroupId": "pyq-ch4-5m-derivation-axis-circular-loop-5m",
+    "repeatIndex": 5,
+    "repeatTotal": 6
+  },
+  {
+    "id": "A3-2024-Q41",
+    "chapter": 4,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A3-2024 Q41]",
+    "paperCode": "A3-2024",
+    "qNumber": 41,
+    "stem": "Using Biot-Savart law, arrive at the expression for magnetic field at a point on the axis of circular current loop.",
+    "repeatGroupId": "pyq-ch4-5m-derivation-axis-circular-loop-5m",
+    "repeatIndex": 6,
+    "repeatTotal": 6
+  },
+  {
+    "id": "V1-2026-Q5",
+    "chapter": 5,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q5]",
+    "paperCode": "V1-2026",
+    "qNumber": 5,
+    "stem": "A magnetic dipole of magnetic moment m⃗ is placed in a uniform magnetic field B⃗ such that the angle between m⃗ and B⃗ is θ. If the magnetic dipole is in stable equilibrium position, then :",
+    "options": [
+      "a) θ = 0°",
+      "b) θ = 90°",
+      "c) θ = 180°",
+      "d) θ = 45°"
+    ]
+  },
+  {
+    "id": "26E204-Q5",
+    "chapter": 5,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q5]",
+    "paperCode": "26E204",
+    "qNumber": 5,
+    "stem": "Consider the following statements:\nStatement I: The net magnetic flux through any closed surface is zero.\nStatement II: The number of magnetic field lines leaving a closed surface is balanced by the number of magnetic field lines entering the surface.\nAmong the above two statements,",
+    "options": [
+      "a) Both the statements are false",
+      "b) Both the statements are true",
+      "c) Statement I is true and Statement II is false",
+      "d) Statement I is false and Statement II is true"
+    ],
+    "repeatGroupId": "pyq-ch5-1m-mcq-gauss-mag-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q5",
+    "chapter": 5,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q5]",
+    "paperCode": "M1-25",
+    "qNumber": 5,
+    "stem": "The ratio of magnetisation to magnetic intensity is called:",
+    "options": [
+      "(a) Magnetic permeability",
+      "(b) Relative magnetic permeability",
+      "(c) Magnetic moment",
+      "(d) Magnetic susceptibility"
+    ]
+  },
+  {
+    "id": "E1-25-Q5",
+    "chapter": 5,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q5]",
+    "paperCode": "E1-25",
+    "qNumber": 5,
+    "stem": "The ratio of magnetisation to magnetic intensity is:",
+    "options": [
+      "(a) Relative magnetic permeability",
+      "(b) Magnetic dipole moment",
+      "(c) Magnetic susceptibility",
+      "(d) Magnetic permeability"
+    ]
+  },
+  {
+    "id": "H2-2025-Q5",
+    "chapter": 5,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q5]",
+    "paperCode": "H2-2025",
+    "qNumber": 5,
+    "stem": "The substances which have the tendency to move from stronger to weaker part of external magnetic field are",
+    "options": [
+      "a) Diamagnetic",
+      "b) Ferromagnetic",
+      "c) Paramagnetic",
+      "d) Ferro and Paramagnetic"
+    ]
+  },
+  {
+    "id": "LX-2025-Q5",
+    "chapter": 5,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q5]",
+    "paperCode": "LX-2025",
+    "qNumber": 5,
+    "stem": "A small compass needle of magnetic dipole moment 'm' is placed in uniform magnetic field 'B' at an angle θ, then the magnetic potential energy of the needle is",
+    "options": [
+      "a) +mB sin θ",
+      "b) −mB sin θ",
+      "c) +mB cos θ",
+      "d) −mB cos θ"
+    ]
+  },
+  {
+    "id": "X1-2025-Q5",
+    "chapter": 5,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q5]",
+    "paperCode": "X1-2025",
+    "qNumber": 5,
+    "stem": "'The net magnetic flux through any closed surface is zero'. This law is called",
+    "options": [
+      "a) Gauss' law in electrostatics",
+      "b) Gauss' law in magnetism",
+      "c) Ampere's circuital law",
+      "d) Faraday's law of electromagnetic induction"
+    ],
+    "repeatGroupId": "pyq-ch5-1m-mcq-gauss-mag-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A1-2024-Q5",
+    "chapter": 5,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q5]",
+    "paperCode": "A1-2024",
+    "qNumber": 5,
+    "stem": "The universal property among all substances is",
+    "options": [
+      "a) Diamagnetism",
+      "b) Paramagnetism",
+      "c) Ferromagnetism",
+      "d) Non-magnetism"
+    ]
+  },
+  {
+    "id": "A2-2024-Q5",
+    "chapter": 5,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q5]",
+    "paperCode": "A2-2024",
+    "qNumber": 5,
+    "stem": "The net magnetic moment per unit volume of a substance is",
+    "options": [
+      "(a) magnetisation",
+      "(b) magnetic permeability",
+      "(c) magnetic susceptibility",
+      "(d) magnetic flux"
+    ]
+  },
+  {
+    "id": "A3-2024-Q5",
+    "chapter": 5,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q5]",
+    "paperCode": "A3-2024",
+    "qNumber": 5,
+    "stem": "Below are two statements related to diamagnetism:\nI. Diamagnetic material do not have permanent magnetic moment.\nII. The resultant magnetic moment of individual electrons neutralizes each other.",
+    "options": [
+      "a) Both statements I and II are correct and II statement is not the correct explanation for I",
+      "b) Both statements I and II are correct and II statement is the correct explanation for I",
+      "c) Statement I is wrong and statement II is correct",
+      "d) Statement I is correct and statement II is wrong"
+    ]
+  },
+  {
+    "id": "V1-2026-Q16",
+    "chapter": 5,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q16]",
+    "paperCode": "V1-2026",
+    "qNumber": 16,
+    "stem": "According to Gauss's law in magnetism, magnetic ________ are not known to exist. [Options: photons, diffraction, polarity, monopoles, greater than unity, less than unity]",
+    "repeatGroupId": "pyq-ch5-1m-fib-gauss-mag-fib",
+    "repeatIndex": 1,
+    "repeatTotal": 4
+  },
+  {
+    "id": "26E204-Q16",
+    "chapter": 5,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[26E204 Q16]",
+    "paperCode": "26E204",
+    "qNumber": 16,
+    "stem": "The net magnetic moment per unit volume of a sample is called ________. [Options: Diffraction, Magnetisation, Polarisation, AC generator, Photon, Transformer]"
+  },
+  {
+    "id": "M1-25-Q16",
+    "chapter": 5,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q16]",
+    "paperCode": "M1-25",
+    "qNumber": 16,
+    "stem": "The magnetic flux through any closed surface is equal to _______.",
+    "repeatGroupId": "pyq-ch5-1m-fib-gauss-mag-fib",
+    "repeatIndex": 2,
+    "repeatTotal": 4
+  },
+  {
+    "id": "E1-25-Q17",
+    "chapter": 5,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q17]",
+    "paperCode": "E1-25",
+    "qNumber": 17,
+    "stem": "The net _______ through any closed surface is zero.",
+    "repeatGroupId": "pyq-ch5-1m-fib-gauss-mag-fib",
+    "repeatIndex": 3,
+    "repeatTotal": 4
+  },
+  {
+    "id": "H2-2025-Q18",
+    "chapter": 5,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q18]",
+    "paperCode": "H2-2025",
+    "qNumber": 18,
+    "stem": "An example for ferromagnetic substance is ________. [Options: electrostatic potential, refraction, reflection, Iron, linear, zero]"
+  },
+  {
+    "id": "LX-2025-Q17",
+    "chapter": 5,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q17]",
+    "paperCode": "LX-2025",
+    "qNumber": 17,
+    "stem": "The ________ through any closed surface is zero. [Options: magnetic flux, magnetic susceptibility, electric dipole moment, greater than, photon, half of]",
+    "repeatGroupId": "pyq-ch5-1m-fib-gauss-mag-fib",
+    "repeatIndex": 4,
+    "repeatTotal": 4
+  },
+  {
+    "id": "X1-2025-Q17",
+    "chapter": 5,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q17]",
+    "paperCode": "X1-2025",
+    "qNumber": 17,
+    "stem": "Water is an example for ________ material. [Options: diamagnetic, ferromagnetic, instantaneous, transverse, force, torque]"
+  },
+  {
+    "id": "A1-2024-Q24",
+    "chapter": 5,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A1-2024 Q24]",
+    "paperCode": "A1-2024",
+    "qNumber": 24,
+    "stem": "Define susceptibility and magnetisation for a magnetic material.",
+    "repeatGroupId": "pyq-ch5-2m-sa-mag-terms-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q24",
+    "chapter": 5,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A2-2024 Q24]",
+    "paperCode": "A2-2024",
+    "qNumber": 24,
+    "stem": "Give any two properties of magnetic field lines."
+  },
+  {
+    "id": "A3-2024-Q24",
+    "chapter": 5,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A3-2024 Q24]",
+    "paperCode": "A3-2024",
+    "qNumber": 24,
+    "stem": "Define magnetisation and write its SI unit.",
+    "repeatGroupId": "pyq-ch5-2m-sa-mag-terms-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "V1-2026-Q32",
+    "chapter": 5,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[V1-2026 Q32]",
+    "paperCode": "V1-2026",
+    "qNumber": 32,
+    "stem": "Differentiate between diamagnetic and ferromagnetic materials.",
+    "repeatGroupId": "pyq-ch5-3m-sa-dia-vs-ferro-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 5
+  },
+  {
+    "id": "26E204-Q32",
+    "chapter": 5,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[26E204 Q32]",
+    "paperCode": "26E204",
+    "qNumber": 32,
+    "stem": "Write the three differences between diamagnetic and ferromagnetic materials.",
+    "repeatGroupId": "pyq-ch5-3m-sa-dia-vs-ferro-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 5
+  },
+  {
+    "id": "M1-25-Q32",
+    "chapter": 5,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[M1-25 Q32]",
+    "paperCode": "M1-25",
+    "qNumber": 32,
+    "stem": "Write any three differences between diamagnetic and ferromagnetic materials.",
+    "repeatGroupId": "pyq-ch5-3m-sa-dia-vs-ferro-3m",
+    "repeatIndex": 3,
+    "repeatTotal": 5
+  },
+  {
+    "id": "E1-25-Q32",
+    "chapter": 5,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[E1-25 Q32]",
+    "paperCode": "E1-25",
+    "qNumber": 32,
+    "stem": "Write any three differences between diamagnetic and ferromagnetic materials.",
+    "repeatGroupId": "pyq-ch5-3m-sa-dia-vs-ferro-3m",
+    "repeatIndex": 4,
+    "repeatTotal": 5
+  },
+  {
+    "id": "H2-2025-Q31",
+    "chapter": 5,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[H2-2025 Q31]",
+    "paperCode": "H2-2025",
+    "qNumber": 31,
+    "stem": "Define a) magnetic susceptibility and b) magnetic relative permeability and write an expression relating them."
+  },
+  {
+    "id": "LX-2025-Q32",
+    "chapter": 5,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[LX-2025 Q32]",
+    "paperCode": "LX-2025",
+    "qNumber": 32,
+    "stem": "Distinguish between diamagnetic and paramagnetic materials."
+  },
+  {
+    "id": "X1-2025-Q32",
+    "chapter": 5,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[X1-2025 Q32]",
+    "paperCode": "X1-2025",
+    "qNumber": 32,
+    "stem": "Define the terms :\na) Magnetization\nb) Magnetic permeability and\nc) Magnetic susceptibility."
+  },
+  {
+    "id": "A1-2024-Q34",
+    "chapter": 5,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A1-2024 Q34]",
+    "paperCode": "A1-2024",
+    "qNumber": 34,
+    "stem": "Mention any three properties of paramagnetic materials."
+  },
+  {
+    "id": "A2-2024-Q34",
+    "chapter": 5,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A2-2024 Q34]",
+    "paperCode": "A2-2024",
+    "qNumber": 34,
+    "stem": "Write any three differences between diamagnetic and ferromagnetic substances.",
+    "repeatGroupId": "pyq-ch5-3m-sa-dia-vs-ferro-3m",
+    "repeatIndex": 5,
+    "repeatTotal": 5
+  },
+  {
+    "id": "A3-2024-Q34",
+    "chapter": 5,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A3-2024 Q34]",
+    "paperCode": "A3-2024",
+    "qNumber": 34,
+    "stem": "Write any three properties of magnetic field lines."
+  },
+  {
+    "id": "V1-2026-Q6",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q6]",
+    "paperCode": "V1-2026",
+    "qNumber": 6,
+    "stem": "The working principle of an A.C. generator is :",
+    "options": [
+      "a) mutual induction",
+      "b) eddy currents",
+      "c) self induction",
+      "d) electromagnetic induction"
+    ],
+    "repeatGroupId": "pyq-ch6-1m-mcq-ac-generator-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q6",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q6]",
+    "paperCode": "26E204",
+    "qNumber": 6,
+    "stem": "Lenz's law is the consequence of law of conservation of ________.",
+    "options": [
+      "a) Energy",
+      "b) Charge",
+      "c) Mass",
+      "d) Momentum"
+    ],
+    "repeatGroupId": "pyq-ch6-1m-mcq-lenz-law-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "M1-25-Q6",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q6]",
+    "paperCode": "M1-25",
+    "qNumber": 6,
+    "stem": "The magnitude of induced emf in a coil is equal to:",
+    "options": [
+      "(a) Magnetic flux",
+      "(b) Rate of change of magnetic flux",
+      "(c) Electric flux",
+      "(d) Rate of change of electric flux"
+    ]
+  },
+  {
+    "id": "E1-25-Q6",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q6]",
+    "paperCode": "E1-25",
+    "qNumber": 6,
+    "stem": "Lenz's law is a consequence of conservation of:",
+    "options": [
+      "(a) energy",
+      "(b) linear momentum",
+      "(c) angular momentum",
+      "(d) charge"
+    ],
+    "repeatGroupId": "pyq-ch6-1m-mcq-lenz-law-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "E1-25-Q7",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q7]",
+    "paperCode": "E1-25",
+    "qNumber": 7,
+    "stem": "The motional emf induced in a straight conductor moving perpendicular to a uniform magnetic field depends on: (i) strength of magnetic field (ii) speed of conductor (iii) length of conductor:",
+    "options": [
+      "(a) Only (i) and (ii)",
+      "(b) Only (ii) and (iii)",
+      "(c) Only (i) and (iii)",
+      "(d) All (i), (ii) and (iii)"
+    ]
+  },
+  {
+    "id": "H2-2025-Q6",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q6]",
+    "paperCode": "H2-2025",
+    "qNumber": 6,
+    "stem": "A long straight wire having increasing current at steady rate is placed along the axis of a circular metal ring as shown in the figure. When viewed from above towards the ring, the wire",
+    "options": [
+      "a) induces clockwise current in the ring",
+      "b) induces anti-clockwise current in the ring",
+      "c) does not induce current in the ring",
+      "d) induces current in the ring which changes its direction with respect to time"
+    ],
+    "questionDiagramKey": "h25-q6-wire-ring",
+    "repeatGroupId": "pyq-ch6-1m-mcq-induced-current-fig-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "LX-2025-Q6",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q6]",
+    "paperCode": "LX-2025",
+    "qNumber": 6,
+    "stem": "The Polarity of induced emf is given by",
+    "options": [
+      "a) Faraday's law",
+      "b) Lenz's law",
+      "c) Gauss's law in magnetostatics",
+      "d) Ampere's circuital law"
+    ]
+  },
+  {
+    "id": "LX-2025-Q7",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q7]",
+    "paperCode": "LX-2025",
+    "qNumber": 7,
+    "stem": "A rectangular loop is moving out of a uniform magnetic field region to a field-free region with constant velocity V⃗ as shown in figure. Then, in the coil",
+    "options": [
+      "a) No emf is induced",
+      "b) No current is induced",
+      "c) Constant emf is induced",
+      "d) Varying emf is induced"
+    ],
+    "questionDiagramKey": "lx25-q7-loop",
+    "repeatGroupId": "pyq-ch6-1m-mcq-induced-current-fig-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "X1-2025-Q6",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q6]",
+    "paperCode": "X1-2025",
+    "qNumber": 6,
+    "stem": "Consider the following statements :\nStatement – 1 : A.C. Generator works on the principle of electromagnetic induction\nStatement – 2 : In an A.C. Generator, as the armature is rotated in a uniform magnetic field, the magnetic flux linked with the coil changes which induces an emf in the coil.\nAmong the above two statements :",
+    "options": [
+      "a) Both Statements are true",
+      "b) Both Statements are false",
+      "c) Statement-1 is true and Statement-2 is false",
+      "d) Statement-1 is false and Statement-2 is true"
+    ],
+    "repeatGroupId": "pyq-ch6-1m-mcq-ac-generator-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A1-2024-Q6",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q6]",
+    "paperCode": "A1-2024",
+    "qNumber": 6,
+    "stem": "A bar magnet is kept along the axis of a circular coil. If the magnet is rotated about its axis, then",
+    "options": [
+      "a) a current will be induced in the coil",
+      "b) no current will be induced in the coil",
+      "c) an emf and current both will be induced in the coil",
+      "d) only an emf will be induced in the coil"
+    ]
+  },
+  {
+    "id": "A1-2024-Q7",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q7]",
+    "paperCode": "A1-2024",
+    "qNumber": 7,
+    "stem": "Current in a coil changes from 1.6 A to 0.2 A in 2 second inducing an emf of 2.8 V. The value of self-inductance of the coil is",
+    "options": [
+      "a) 40 H",
+      "b) 28 H",
+      "c) 4 H",
+      "d) 56 H"
+    ]
+  },
+  {
+    "id": "A2-2024-Q6",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q6]",
+    "paperCode": "A2-2024",
+    "qNumber": 6,
+    "stem": "The magnitude of the induced emf in a circuit is equal to the time rate of change of magnetic flux through the circuit is the statement of:",
+    "options": [
+      "(a) Gauss's law in magnetism",
+      "(b) Faraday's law",
+      "(c) Ampere's circuital law",
+      "(d) Biot-Savart's law"
+    ]
+  },
+  {
+    "id": "A2-2024-Q7",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q7]",
+    "paperCode": "A2-2024",
+    "qNumber": 7,
+    "stem": "Statement I : Inductance is a scalar quantity\nStatement II : The dimensional formula of inductance is [ML²T⁻²A⁻²]",
+    "options": [
+      "(a) Statement I is correct and statement II is wrong",
+      "(b) Both the statements I and II are correct",
+      "(c) Both the statements I and II are wrong",
+      "(d) Statement I is wrong and statement II is correct"
+    ]
+  },
+  {
+    "id": "A3-2024-Q6",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q6]",
+    "paperCode": "A3-2024",
+    "qNumber": 6,
+    "stem": "Lenz's law is the law of conservation of",
+    "options": [
+      "a) Momentum",
+      "b) Charge",
+      "c) Resistance",
+      "d) Energy"
+    ],
+    "repeatGroupId": "pyq-ch6-1m-mcq-lenz-law-mcq",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A3-2024-Q7",
+    "chapter": 6,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q7]",
+    "paperCode": "A3-2024",
+    "qNumber": 7,
+    "stem": "Self inductance of a coil measures its",
+    "options": [
+      "a) Magnetic flux",
+      "b) Electrical inertia",
+      "c) Motional emf",
+      "d) Mutual inductance"
+    ]
+  },
+  {
+    "id": "V1-2026-Q17",
+    "chapter": 6,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q17]",
+    "paperCode": "V1-2026",
+    "qNumber": 17,
+    "stem": "Lenz's law gives the ________ of induced emf. [Options: photons, diffraction, polarity, monopoles, greater than unity, less than unity]",
+    "repeatGroupId": "pyq-ch6-1m-fib-lenz-law-fib",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q17",
+    "chapter": 6,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[26E204 Q17]",
+    "paperCode": "26E204",
+    "qNumber": 17,
+    "stem": "The device which converts mechanical energy into electrical energy is ________. [Options: Diffraction, Magnetisation, Polarisation, AC generator, Photon, Transformer]",
+    "repeatGroupId": "pyq-ch6-1m-fib-ac-generator-fib",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q17",
+    "chapter": 6,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q17]",
+    "paperCode": "M1-25",
+    "qNumber": 17,
+    "stem": "Self inductance L of a coil plays the role of _______."
+  },
+  {
+    "id": "X1-2025-Q18",
+    "chapter": 6,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q18]",
+    "paperCode": "X1-2025",
+    "qNumber": 18,
+    "stem": "When a ________ rod is inserted into a coil, its self-inductance increases. [Options: diamagnetic, ferromagnetic, instantaneous, transverse, force, torque]"
+  },
+  {
+    "id": "A1-2024-Q17",
+    "chapter": 6,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q17]",
+    "paperCode": "A1-2024",
+    "qNumber": 17,
+    "stem": "The mutual inductance of a solenoid can be decreased by ________ the number of turns per unit length either in inner or outer solenoid. [Options: decreasing, interference, helium, greater, diffraction, increasing]"
+  },
+  {
+    "id": "A2-2024-Q17",
+    "chapter": 6,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q17]",
+    "paperCode": "A2-2024",
+    "qNumber": 17,
+    "stem": "________ gives polarity of induced emf. [Options: Heavy nucleus, diffraction, attract, decreases, Lenz's law, repel]",
+    "repeatGroupId": "pyq-ch6-1m-fib-lenz-law-fib",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A3-2024-Q17",
+    "chapter": 6,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q17]",
+    "paperCode": "A3-2024",
+    "qNumber": 17,
+    "stem": "The device working on the principle of electromagnetic induction is ________. [Options: Diffraction, Circular, Silicon, Independent, Interference, AC generator]",
+    "repeatGroupId": "pyq-ch6-1m-fib-ac-generator-fib",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "V1-2026-Q25",
+    "chapter": 6,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[V1-2026 Q25]",
+    "paperCode": "V1-2026",
+    "qNumber": 25,
+    "stem": "Write the expression for the motional emf induced in a straight conductor moving perpendicular to a uniform magnetic field. Explain the terms.",
+    "repeatGroupId": "pyq-ch6-2m-sa-motional-emf-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q25",
+    "chapter": 6,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[26E204 Q25]",
+    "paperCode": "26E204",
+    "qNumber": 25,
+    "stem": "How does the self inductance of a solenoid change if\ni) an iron rod is inserted into it?\nii) current through it is increased?"
+  },
+  {
+    "id": "M1-25-Q25",
+    "chapter": 6,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[M1-25 Q25]",
+    "paperCode": "M1-25",
+    "qNumber": 25,
+    "stem": "What is an AC generator? Why the current induced in it is called alternating current?"
+  },
+  {
+    "id": "E1-25-Q24",
+    "chapter": 6,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[E1-25 Q24]",
+    "paperCode": "E1-25",
+    "qNumber": 24,
+    "stem": "Kamala peddles a stationary bicycle. The pedals of the bicycle are attached to a 100 turn coil of area 0.10 m². The coil rotates at an angular frequency of π rad/s and it is placed in a uniform magnetic field of 0.01 T perpendicular to the axis of rotation of the coil. Calculate the maximum voltage generated in the coil."
+  },
+  {
+    "id": "H2-2025-Q25",
+    "chapter": 6,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[H2-2025 Q25]",
+    "paperCode": "H2-2025",
+    "qNumber": 25,
+    "stem": "Draw a neat diagram of a simple a.c. generator and label the parts."
+  },
+  {
+    "id": "LX-2025-Q24",
+    "chapter": 6,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[LX-2025 Q24]",
+    "paperCode": "LX-2025",
+    "qNumber": 24,
+    "stem": "The current in a coil falls from 2 A to 0 in time 0.1 s. If an average emf of 20 V is induced in this coil, then calculate its self-inductance."
+  },
+  {
+    "id": "X1-2025-Q24",
+    "chapter": 6,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[X1-2025 Q24]",
+    "paperCode": "X1-2025",
+    "qNumber": 24,
+    "stem": "State Lenz's law. What is its significance?"
+  },
+  {
+    "id": "A1-2024-Q25",
+    "chapter": 6,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A1-2024 Q25]",
+    "paperCode": "A1-2024",
+    "qNumber": 25,
+    "stem": "Write the principle of AC generator. Mention the expression for induced emf in it."
+  },
+  {
+    "id": "A2-2024-Q25",
+    "chapter": 6,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A2-2024 Q25]",
+    "paperCode": "A2-2024",
+    "qNumber": 25,
+    "stem": "Write an expression for induced emf in a straight conductor moving perpendicular to uniform magnetic field and explain the terms.",
+    "repeatGroupId": "pyq-ch6-2m-sa-motional-emf-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A3-2024-Q25",
+    "chapter": 6,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A3-2024 Q25]",
+    "paperCode": "A3-2024",
+    "qNumber": 25,
+    "stem": "When the magnetic flux through a given surface is\na) Maximum?\nb) Minimum?"
+  },
+  {
+    "id": "V1-2026-Q33",
+    "chapter": 6,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[V1-2026 Q33]",
+    "paperCode": "V1-2026",
+    "qNumber": 33,
+    "stem": "Obtain the expression for energy stored in an inductor."
+  },
+  {
+    "id": "26E204-Q33",
+    "chapter": 6,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[26E204 Q33]",
+    "paperCode": "26E204",
+    "qNumber": 33,
+    "stem": "Describe the coil and bar magnet experiment to demonstrate the phenomenon of electromagnetic induction.",
+    "repeatGroupId": "pyq-ch6-3m-sa-coil-magnet-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q33",
+    "chapter": 6,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[M1-25 Q33]",
+    "paperCode": "M1-25",
+    "qNumber": 33,
+    "stem": "Current in the coil of 4 H falls from 5 A to 2 A. If the induced emf in the coil is 20 V, calculate the time taken."
+  },
+  {
+    "id": "E1-25-Q33",
+    "chapter": 6,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[E1-25 Q33]",
+    "paperCode": "E1-25",
+    "qNumber": 33,
+    "stem": "Consider a coil of self-inductance L carrying a current I. If the current in the coil starts changing, then arrive at the expression for emf induced in it."
+  },
+  {
+    "id": "H2-2025-Q32",
+    "chapter": 6,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[H2-2025 Q32]",
+    "paperCode": "H2-2025",
+    "qNumber": 32,
+    "stem": "a) What is meant by electromagnetic induction?\nb) State and explain Faraday's law of electromagnetic induction."
+  },
+  {
+    "id": "LX-2025-Q33",
+    "chapter": 6,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[LX-2025 Q33]",
+    "paperCode": "LX-2025",
+    "qNumber": 33,
+    "stem": "Derive the expression for motional emf induced in a straight conductor moving perpendicular to the uniform magnetic field.",
+    "repeatGroupId": "pyq-ch6-3m-sa-motional-emf-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "X1-2025-Q33",
+    "chapter": 6,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[X1-2025 Q33]",
+    "paperCode": "X1-2025",
+    "qNumber": 33,
+    "stem": "Derive the expression for motional emf induced in a rod moving in a uniform magnetic field.",
+    "repeatGroupId": "pyq-ch6-3m-sa-motional-emf-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A1-2024-Q35",
+    "chapter": 6,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A1-2024 Q35]",
+    "paperCode": "A1-2024",
+    "qNumber": 35,
+    "stem": "Lenz's law is the consequence of law of conservation of energy. Explain."
+  },
+  {
+    "id": "A2-2024-Q35",
+    "chapter": 6,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A2-2024 Q35]",
+    "paperCode": "A2-2024",
+    "qNumber": 35,
+    "stem": "Obtain an expression for instantaneous induced emf produced in an ac generator."
+  },
+  {
+    "id": "A3-2024-Q35",
+    "chapter": 6,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A3-2024 Q35]",
+    "paperCode": "A3-2024",
+    "qNumber": 35,
+    "stem": "Describe the coil and magnet experiment of electromagnetic induction.",
+    "repeatGroupId": "pyq-ch6-3m-sa-coil-magnet-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "V1-2026-Q7",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q7]",
+    "paperCode": "V1-2026",
+    "qNumber": 7,
+    "stem": "Power factor of a series LCR circuit is maximum when :",
+    "options": [
+      "a) X_L = X_C",
+      "b) X_C = 0",
+      "c) X_L > X_C",
+      "d) X_L < X_C"
+    ],
+    "repeatGroupId": "pyq-ch7-1m-mcq-lcr-resonance-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "26E204-Q7",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q7]",
+    "paperCode": "26E204",
+    "qNumber": 7,
+    "stem": "When an alternating voltage is applied to a resistor, which of the following statements is wrong?",
+    "options": [
+      "a) The average current over a complete cycle is zero",
+      "b) The average voltage over a complete cycle is zero",
+      "c) The phase difference between voltage and current is zero",
+      "d) The average power dissipated by the resistor over a complete cycle is zero"
+    ]
+  },
+  {
+    "id": "M1-25-Q7",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q7]",
+    "paperCode": "M1-25",
+    "qNumber": 7,
+    "stem": "Thick winding wires are used in transformers, to reduce the energy loss due to:",
+    "options": [
+      "(a) Flux leakage",
+      "(b) Eddy current",
+      "(c) Resistance",
+      "(d) Hysteresis"
+    ],
+    "repeatGroupId": "pyq-ch7-1m-mcq-transformer-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "E1-25-Q8",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q8]",
+    "paperCode": "E1-25",
+    "qNumber": 8,
+    "stem": "In a pure inductive circuit, the phase difference between the current and voltage is:",
+    "options": [
+      "(a) π",
+      "(b) π/2",
+      "(c) π/3",
+      "(d) π/6"
+    ]
+  },
+  {
+    "id": "H2-2025-Q7",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q7]",
+    "paperCode": "H2-2025",
+    "qNumber": 7,
+    "stem": "A transformer works on the principle of",
+    "options": [
+      "a) Mutual induction",
+      "b) Self induction",
+      "c) Force on coil in magnetic field",
+      "d) Torque on coil in magnetic field"
+    ],
+    "repeatGroupId": "pyq-ch7-1m-mcq-transformer-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "LX-2025-Q8",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q8]",
+    "paperCode": "LX-2025",
+    "qNumber": 8,
+    "stem": "In purely inductive ac circuit, the power factor is",
+    "options": [
+      "a) +1",
+      "b) −1",
+      "c) 0",
+      "d) ∞"
+    ],
+    "repeatGroupId": "pyq-ch7-1m-mcq-lcr-resonance-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "X1-2025-Q7",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q7]",
+    "paperCode": "X1-2025",
+    "qNumber": 7,
+    "stem": "The variation of voltage and current through an a.c. circuit with time is as shown in the figure.\nAlong with the a.c. source, the circuit :",
+    "options": [
+      "a) has a series combination of resistance and capacitance",
+      "b) has only inductance",
+      "c) has only capacitance",
+      "d) may have only resistance or may have a suitable series combination of inductance (L), capacitance (C) and resistance (R)"
+    ],
+    "questionDiagramKey": "x125-q7-vi-wave"
+  },
+  {
+    "id": "X1-2025-Q8",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q8]",
+    "paperCode": "X1-2025",
+    "qNumber": 8,
+    "stem": "Transformer cores are usually laminated. This is to reduce energy loss due to",
+    "options": [
+      "a) flux leakage",
+      "b) winding resistance",
+      "c) eddy currents",
+      "d) hysteresis"
+    ],
+    "repeatGroupId": "pyq-ch7-1m-mcq-transformer-mcq",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A1-2024-Q8",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q8]",
+    "paperCode": "A1-2024",
+    "qNumber": 8,
+    "stem": "The resonance phenomenon is exhibited by a circuit only if following components are present",
+    "options": [
+      "a) L and R",
+      "b) R and C",
+      "c) L and C",
+      "d) None of the above"
+    ],
+    "repeatGroupId": "pyq-ch7-1m-mcq-lcr-resonance-mcq",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A2-2024-Q8",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q8]",
+    "paperCode": "A2-2024",
+    "qNumber": 8,
+    "stem": "Mutual induction is the working principle of ________",
+    "options": [
+      "(a) ammeter",
+      "(b) electric motor",
+      "(c) transformer",
+      "(d) voltmeter"
+    ]
+  },
+  {
+    "id": "A3-2024-Q8",
+    "chapter": 7,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q8]",
+    "paperCode": "A3-2024",
+    "qNumber": 8,
+    "stem": "The opposition for current in series LCR circuit is called",
+    "options": [
+      "a) Resistance",
+      "b) Capacitive reactance",
+      "c) Inductive reactance",
+      "d) Impedance"
+    ]
+  },
+  {
+    "id": "V1-2026-Q18",
+    "chapter": 7,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q18]",
+    "paperCode": "V1-2026",
+    "qNumber": 18,
+    "stem": "For a step-down transformer, the ratio of primary current to secondary current is ________. [Options: photons, diffraction, polarity, monopoles, greater than unity, less than unity]"
+  },
+  {
+    "id": "26E204-Q18",
+    "chapter": 7,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[26E204 Q18]",
+    "paperCode": "26E204",
+    "qNumber": 18,
+    "stem": "The device which works on the principle of mutual induction is ________. [Options: Diffraction, Magnetisation, Polarisation, AC generator, Photon, Transformer]"
+  },
+  {
+    "id": "M1-25-Q18",
+    "chapter": 7,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q18]",
+    "paperCode": "M1-25",
+    "qNumber": 18,
+    "stem": "Power factor of pure resistive circuit is equal to _______."
+  },
+  {
+    "id": "E1-25-Q18",
+    "chapter": 7,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q18]",
+    "paperCode": "E1-25",
+    "qNumber": 18,
+    "stem": "A transformer works on the principle of _______."
+  },
+  {
+    "id": "H2-2025-Q19",
+    "chapter": 7,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q19]",
+    "paperCode": "H2-2025",
+    "qNumber": 19,
+    "stem": "The phase difference between peak value of voltage and current in a pure resistive circuit is ________. [Options: electrostatic potential, refraction, reflection, Iron, linear, zero]"
+  },
+  {
+    "id": "LX-2025-Q18",
+    "chapter": 7,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q18]",
+    "paperCode": "LX-2025",
+    "qNumber": 18,
+    "stem": "In step-up transformer, the number of turns in secondary coil is ________ the number of turns in primary coil. [Options: magnetic flux, magnetic susceptibility, electric dipole moment, greater than, photon, half of]"
+  },
+  {
+    "id": "H2-2025-Q26",
+    "chapter": 7,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[H2-2025 Q26]",
+    "paperCode": "H2-2025",
+    "qNumber": 26,
+    "stem": "Write the expression for average power in an a.c LCR circuit and explain the terms."
+  },
+  {
+    "id": "A1-2024-Q26",
+    "chapter": 7,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A1-2024 Q26]",
+    "paperCode": "A1-2024",
+    "qNumber": 26,
+    "stem": "Give any two sources of energy loss in actual transformer."
+  },
+  {
+    "id": "A2-2024-Q26",
+    "chapter": 7,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A2-2024 Q26]",
+    "paperCode": "A2-2024",
+    "qNumber": 26,
+    "stem": "Write an expression for instantaneous current in an ac circuit containing pure capacitor and explain the terms."
+  },
+  {
+    "id": "A3-2024-Q26",
+    "chapter": 7,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A3-2024 Q26]",
+    "paperCode": "A3-2024",
+    "qNumber": 26,
+    "stem": "Give the value of power factor of\na) Pure resistive circuit\nb) Pure inductive circuit."
+  },
+  {
+    "id": "H2-2025-Q33",
+    "chapter": 7,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[H2-2025 Q33]",
+    "paperCode": "H2-2025",
+    "qNumber": 33,
+    "stem": "Calculate resonant angular frequency of a series LCR a.c. circuit. Given R = 100 Ω, L = 1.0 mH and C = 1.0 nF"
+  },
+  {
+    "id": "V1-2026-Q44",
+    "chapter": 7,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[V1-2026 Q44]",
+    "paperCode": "V1-2026",
+    "qNumber": 44,
+    "stem": "An inductor and a resistor are connected in series with 200 V, 50 Hz a.c. source. The current in the circuit is 2 A and voltage leads the current by π/3. Calculate the inductance of the inductor."
+  },
+  {
+    "id": "26E204-Q44",
+    "chapter": 7,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[26E204 Q44]",
+    "paperCode": "26E204",
+    "qNumber": 44,
+    "stem": "A series LCR circuit with L = 0.5 H, C = 8 μF, R = 20 Ω is connected to a variable frequency 220 V AC source.\ni) Determine the source frequency that drives the circuit into resonance.\nii) Obtain the impedance and amplitude of current at resonance.",
+    "repeatGroupId": "pyq-ch7-5m-numerical-lcr-resonance-num",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "M1-25-Q44",
+    "chapter": 7,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[M1-25 Q44]",
+    "paperCode": "M1-25",
+    "qNumber": 44,
+    "stem": "A series LCR circuit with R = 3 Ω, L = 12.7 mH and C = 398 μF is connected to an AC source of peak value 28.4 V and frequency 50 Hz. Determine the rms value of current.",
+    "repeatGroupId": "pyq-ch7-5m-numerical-lcr-impedance-num",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "E1-25-Q44",
+    "chapter": 7,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[E1-25 Q44]",
+    "paperCode": "E1-25",
+    "qNumber": 44,
+    "stem": "An a.c. source of emf, ε = 282 sin 100πt volt is connected to a series LCR circuit with L = 40/π H, C = 10/π μF and R = 2 kΩ. Calculate the frequency of a.c. source and impedance of the circuit.",
+    "repeatGroupId": "pyq-ch7-5m-numerical-lcr-impedance-num",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "LX-2025-Q44",
+    "chapter": 7,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[LX-2025 Q44]",
+    "paperCode": "LX-2025",
+    "qNumber": 44,
+    "stem": "A resistor of 100 Ω, an inductor of 200 mH and a capacitor of 100 μF are connected in series to a 220 V, 50 Hz ac source. Calculate (i) impedance and (ii) current in the circuit."
+  },
+  {
+    "id": "X1-2025-Q44",
+    "chapter": 7,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[X1-2025 Q44]",
+    "paperCode": "X1-2025",
+    "qNumber": 44,
+    "stem": "A series LCR circuit with L = 0.5 H and R = 100 Ω is connected to a 200 V, 50 Hz a.c. supply.\na) Calculate the value of capacitance of the capacitor that drives the circuit into resonance.\nb) Find the value of voltage across the inductor at resonance.",
+    "repeatGroupId": "pyq-ch7-5m-numerical-lcr-resonance-num",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A1-2024-Q47",
+    "chapter": 7,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A1-2024 Q47]",
+    "paperCode": "A1-2024",
+    "qNumber": 47,
+    "stem": "A sinusoidal voltage of 250 V and frequency 50 Hz, is applied to a series LCR circuit. in which, R = 6 Ω, L = 25 mH and C = 796 μF. Calculate\na) the impedance of the circuit and\nb) the power factor.",
+    "repeatGroupId": "pyq-ch7-5m-numerical-lcr-impedance-num",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A2-2024-Q47",
+    "chapter": 7,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A2-2024 Q47]",
+    "paperCode": "A2-2024",
+    "qNumber": 47,
+    "stem": "A sinusoidal voltage of rms value 10 volts and frequency 50 Hz is applied to a series LR circuit in which R = 3 Ω and L = 12.75 mH.\nFind\na) Impedance of the circuit\nb) rms current\nc) phase difference between current and voltage."
+  },
+  {
+    "id": "A3-2024-Q47",
+    "chapter": 7,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A3-2024 Q47]",
+    "paperCode": "A3-2024",
+    "qNumber": 47,
+    "stem": "A Sinusoidal voltage of 220 V and 50 Hz is applied to a series LCR circuit, in which R = 10 Ω, L = 25.48 mH and C = 796 μF.\nFind\na) The frequency at which resonance occurs\nb) The value of current at resonance.",
+    "repeatGroupId": "pyq-ch7-5m-numerical-lcr-resonance-num",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "V1-2026-Q8",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q8]",
+    "paperCode": "V1-2026",
+    "qNumber": 8,
+    "stem": "Displacement current is produced due to :",
+    "options": [
+      "a) Constant electric field",
+      "b) Constant magnetic field",
+      "c) Changing electric field",
+      "d) Changing magnetic field"
+    ],
+    "repeatGroupId": "pyq-ch8-1m-mcq-ampere-maxwell-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 4
+  },
+  {
+    "id": "26E204-Q8",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q8]",
+    "paperCode": "26E204",
+    "qNumber": 8,
+    "stem": "Which of the following electromagnetic waves are suitable for RADAR systems used in aircraft navigation?",
+    "options": [
+      "a) Microwaves",
+      "b) X-rays",
+      "c) Ultraviolet rays",
+      "d) Gamma rays"
+    ]
+  },
+  {
+    "id": "M1-25-Q8",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q8]",
+    "paperCode": "M1-25",
+    "qNumber": 8,
+    "stem": "When heavy metals are bombarded by high energy electrons, the electromagnetic waves generated are:",
+    "options": [
+      "(a) X-rays",
+      "(b) Radio waves",
+      "(c) Microwaves",
+      "(d) Infrared radiations"
+    ]
+  },
+  {
+    "id": "E1-25-Q9",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q9]",
+    "paperCode": "E1-25",
+    "qNumber": 9,
+    "stem": "The source of electromagnetic wave is:",
+    "options": [
+      "(a) Stationary charge",
+      "(b) Charge in uniform motion",
+      "(c) Accelerating charge",
+      "(d) Uniform electric field"
+    ]
+  },
+  {
+    "id": "H2-2025-Q8",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q8]",
+    "paperCode": "H2-2025",
+    "qNumber": 8,
+    "stem": "The existence of electromagnetic waves by a set of equations was given by",
+    "options": [
+      "a) Michel Faraday",
+      "b) Andre Ampere",
+      "c) Albert Einstein",
+      "d) JC Maxwell"
+    ]
+  },
+  {
+    "id": "LX-2025-Q9",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q9]",
+    "paperCode": "LX-2025",
+    "qNumber": 9,
+    "stem": "In which of the following sequence, does electromagnetic waves are arranged in increasing order of wavelength?",
+    "options": [
+      "a) X-rays, ultraviolet rays, microwaves",
+      "b) Ultraviolet rays, X-rays, microwaves",
+      "c) Microwaves, Ultraviolet rays, X-rays",
+      "d) X-rays, Microwaves, Ultraviolet rays"
+    ]
+  },
+  {
+    "id": "X1-2025-Q9",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q9]",
+    "paperCode": "X1-2025",
+    "qNumber": 9,
+    "stem": "'Ampere-Maxwell Law' is written as (symbols have usual meanings) :",
+    "options": [
+      "a) ∮ B⃗·dl⃗ = μ₀i + μ₀ε₀ dφ_E/dt",
+      "b) ∮ B⃗·dl⃗ = μ₀i + ε₀ dφ_E/dt",
+      "c) ∮ B⃗·dl⃗ = μ₀i",
+      "d) ∮ E⃗·dl⃗ = −dφ_B/dt"
+    ],
+    "repeatGroupId": "pyq-ch8-1m-mcq-ampere-maxwell-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 4
+  },
+  {
+    "id": "A1-2024-Q9",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q9]",
+    "paperCode": "A1-2024",
+    "qNumber": 9,
+    "stem": "According to the generalised Ampere-Maxwell law, ∮ B⃗·dl⃗ is equal to",
+    "options": [
+      "a) μ₀i_c + μ₀ε₀ dφ_E/dt",
+      "b) μ₀i_c",
+      "c) ε₀ dφ_E/dt",
+      "d) μ₀ε₀ dφ_E/dt"
+    ],
+    "repeatGroupId": "pyq-ch8-1m-mcq-ampere-maxwell-mcq",
+    "repeatIndex": 3,
+    "repeatTotal": 4
+  },
+  {
+    "id": "A2-2024-Q9",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q9]",
+    "paperCode": "A2-2024",
+    "qNumber": 9,
+    "stem": "Which one of the following electromagnetic waves has highest frequency?",
+    "options": [
+      "(a) X-rays",
+      "(b) Radiowaves",
+      "(c) Infrared rays",
+      "(d) Gamma rays"
+    ]
+  },
+  {
+    "id": "A3-2024-Q4",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q4]",
+    "paperCode": "A3-2024",
+    "qNumber": 4,
+    "stem": "The relation between permittivity of free space (ε₀), permeability of free space (μ₀) and speed of light in vacuum (C) is given by",
+    "options": [
+      "a) ε₀μ₀ = C",
+      "b) ε₀μ₀ = C²",
+      "c) ε₀μ₀ = 1/C²",
+      "d) ε₀μ₀ = 1/C"
+    ]
+  },
+  {
+    "id": "A3-2024-Q9",
+    "chapter": 8,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q9]",
+    "paperCode": "A3-2024",
+    "qNumber": 9,
+    "stem": "The concept of displacement current was introduced by",
+    "options": [
+      "a) Gauss",
+      "b) Ampere",
+      "c) Maxwell",
+      "d) Faraday"
+    ],
+    "repeatGroupId": "pyq-ch8-1m-mcq-ampere-maxwell-mcq",
+    "repeatIndex": 4,
+    "repeatTotal": 4
+  },
+  {
+    "id": "V1-2026-Q26",
+    "chapter": 8,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[V1-2026 Q26]",
+    "paperCode": "V1-2026",
+    "qNumber": 26,
+    "stem": "Name the electromagnetic waves used in :\ni) the radar systems of aircrafts.\nii) the laser assisted eye surgery (LASIK)."
+  },
+  {
+    "id": "26E204-Q26",
+    "chapter": 8,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[26E204 Q26]",
+    "paperCode": "26E204",
+    "qNumber": 26,
+    "stem": "What is displacement current? Write the mathematical form of 'Ampere-Maxwell law'.",
+    "repeatGroupId": "pyq-ch8-2m-sa-disp-current-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q26",
+    "chapter": 8,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[M1-25 Q26]",
+    "paperCode": "M1-25",
+    "qNumber": 26,
+    "stem": "What is displacement current? Write its expression.",
+    "repeatGroupId": "pyq-ch8-2m-sa-disp-current-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "E1-25-Q25",
+    "chapter": 8,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[E1-25 Q25]",
+    "paperCode": "E1-25",
+    "qNumber": 25,
+    "stem": "Write any two uses of X-rays."
+  },
+  {
+    "id": "H2-2025-Q27",
+    "chapter": 8,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[H2-2025 Q27]",
+    "paperCode": "H2-2025",
+    "qNumber": 27,
+    "stem": "Mention any two uses of infrared radiations.",
+    "repeatGroupId": "pyq-ch8-2m-sa-ir-uses-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "LX-2025-Q25",
+    "chapter": 8,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[LX-2025 Q25]",
+    "paperCode": "LX-2025",
+    "qNumber": 25,
+    "stem": "Give any two uses of infrared waves.",
+    "repeatGroupId": "pyq-ch8-2m-sa-ir-uses-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "X1-2025-Q25",
+    "chapter": 8,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[X1-2025 Q25]",
+    "paperCode": "X1-2025",
+    "qNumber": 25,
+    "stem": "Give any two uses of microwaves.",
+    "repeatGroupId": "pyq-ch8-2m-sa-microwave-uses-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A1-2024-Q27",
+    "chapter": 8,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A1-2024 Q27]",
+    "paperCode": "A1-2024",
+    "qNumber": 27,
+    "stem": "Mention any two applications of UV (Ultraviolet) rays.",
+    "repeatGroupId": "pyq-ch8-2m-sa-uv-uses-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q27",
+    "chapter": 8,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A2-2024 Q27]",
+    "paperCode": "A2-2024",
+    "qNumber": 27,
+    "stem": "Give two applications of UV rays.",
+    "repeatGroupId": "pyq-ch8-2m-sa-uv-uses-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A3-2024-Q27",
+    "chapter": 8,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A3-2024 Q27]",
+    "paperCode": "A3-2024",
+    "qNumber": 27,
+    "stem": "Mention any two applications of microwaves.",
+    "repeatGroupId": "pyq-ch8-2m-sa-microwave-uses-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "V1-2026-Q9",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q9]",
+    "paperCode": "V1-2026",
+    "qNumber": 9,
+    "stem": "For total internal reflection of light :",
+    "options": [
+      "a) light should be travelling from rarer medium to denser medium",
+      "b) light should be travelling from denser medium to rarer medium",
+      "c) light should be incident along the normal",
+      "d) angle of incidence should be equal to 90°"
+    ],
+    "repeatGroupId": "pyq-ch9-1m-mcq-tir-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "V1-2026-Q10",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q10]",
+    "paperCode": "V1-2026",
+    "qNumber": 10,
+    "stem": "The angle of minimum deviation of a prism depends on :\n(i) refractive index of the material of the prism\n(ii) refractive index of surrounding medium\n(iii) refracting angle of the prism",
+    "options": [
+      "a) Only option (i)",
+      "b) Only option (ii)",
+      "c) Only option (iii)",
+      "d) All (i), (ii) and (iii)"
+    ],
+    "repeatGroupId": "pyq-ch9-1m-mcq-prism-dm-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q9",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q9]",
+    "paperCode": "26E204",
+    "qNumber": 9,
+    "stem": "The graph plotted between angle of deviation versus angle of incidence for a triangular prism is as shown below. What is the angle of minimum deviation?",
+    "options": [
+      "a) 30°",
+      "b) 38°",
+      "c) 42°",
+      "d) 45°"
+    ],
+    "questionDiagramKey": "26e204-q9-prism-graph",
+    "repeatGroupId": "pyq-ch9-1m-mcq-prism-dm-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q10",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q10]",
+    "paperCode": "26E204",
+    "qNumber": 10,
+    "stem": "When compared to the eyepiece, the objective lens of refracting telescope must have",
+    "options": [
+      "a) Larger focal length and larger aperture",
+      "b) Larger focal length and smaller aperture",
+      "c) Smaller focal length and larger aperture",
+      "d) Smaller focal length and smaller aperture"
+    ],
+    "repeatGroupId": "pyq-ch9-1m-mcq-telescope-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "M1-25-Q9",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q9]",
+    "paperCode": "M1-25",
+    "qNumber": 9,
+    "stem": "The working principle of optical fibres is:",
+    "options": [
+      "(a) Reflection",
+      "(b) Refraction",
+      "(c) Total internal reflection",
+      "(d) Partial reflection and refraction"
+    ]
+  },
+  {
+    "id": "E1-25-Q10",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q10]",
+    "paperCode": "E1-25",
+    "qNumber": 10,
+    "stem": "For transmitting audio and video signals for long distances through optic fiber cables, the following phenomenon is used:",
+    "options": [
+      "(a) Total internal reflection",
+      "(b) Reflection",
+      "(c) Refraction",
+      "(d) Interference"
+    ]
+  },
+  {
+    "id": "H2-2025-Q9",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q9]",
+    "paperCode": "H2-2025",
+    "qNumber": 9,
+    "stem": "The relation between focal length f and radius of curvature R of a spherical mirror is",
+    "options": [
+      "a) R = f",
+      "b) R = f/2",
+      "c) f = R/2",
+      "d) f = 1/R"
+    ]
+  },
+  {
+    "id": "LX-2025-Q10",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q10]",
+    "paperCode": "LX-2025",
+    "qNumber": 10,
+    "stem": "A ray of light travelling from denser to rarer medium undergoes total internal reflection when",
+    "options": [
+      "a) angle of incidence is less than critical angle",
+      "b) angle of incidence is greater than critical angle",
+      "c) angle of incidence is equal to critical angle",
+      "d) angle of incidence is zero"
+    ],
+    "repeatGroupId": "pyq-ch9-1m-mcq-tir-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "X1-2025-Q10",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q10]",
+    "paperCode": "X1-2025",
+    "qNumber": 10,
+    "stem": "Final image of a real object formed by a compound microscope is ________ with respect to the object.",
+    "options": [
+      "a) real, inverted and magnified",
+      "b) virtual, erect and magnified",
+      "c) virtual, erect and diminished",
+      "d) virtual, inverted and magnified"
+    ]
+  },
+  {
+    "id": "A1-2024-Q10",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q10]",
+    "paperCode": "A1-2024",
+    "qNumber": 10,
+    "stem": "Modern telescopes called reflecting telescopes use a concave mirror rather than a lens for the objective because\nI. no chromatic aberration in a mirror.\nII. giving mechanical support to a mirror is easier.",
+    "options": [
+      "a) I is true, II is false",
+      "b) I is false, II is true",
+      "c) Both I and II are true",
+      "d) Both I and II are false"
+    ],
+    "repeatGroupId": "pyq-ch9-1m-mcq-telescope-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A2-2024-Q10",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q10]",
+    "paperCode": "A2-2024",
+    "qNumber": 10,
+    "stem": "The ratio of speed of light in vacuum to the speed of light in a medium gives:",
+    "options": [
+      "(a) absolute refractive index of the medium",
+      "(b) relative refractive index",
+      "(c) relative mass density",
+      "(d) mass density of the medium"
+    ]
+  },
+  {
+    "id": "A3-2024-Q10",
+    "chapter": 9,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q10]",
+    "paperCode": "A3-2024",
+    "qNumber": 10,
+    "stem": "The resolving power of a telescope can be increased by",
+    "options": [
+      "a) Using objective of larger diameter",
+      "b) Using eye piece of smaller diameter",
+      "c) Using objective of smaller diameter",
+      "d) Using eye piece of larger diameter"
+    ],
+    "repeatGroupId": "pyq-ch9-1m-mcq-telescope-mcq",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "H2-2025-Q20",
+    "chapter": 9,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q20]",
+    "paperCode": "H2-2025",
+    "qNumber": 20,
+    "stem": "The bottom of a tank filled with water appears to be raised, it is due to ________ of light. [Options: electrostatic potential, refraction, reflection, Iron, linear, zero]"
+  },
+  {
+    "id": "E1-25-Q26",
+    "chapter": 9,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[E1-25 Q26]",
+    "paperCode": "E1-25",
+    "qNumber": 26,
+    "stem": "Mention the expression for refractive index of a glass prism and hence explain the terms in it."
+  },
+  {
+    "id": "E1-25-Q27",
+    "chapter": 9,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[E1-25 Q27]",
+    "paperCode": "E1-25",
+    "qNumber": 27,
+    "stem": "Draw a labeled ray diagram for the formation of image at near point by a compound microscope."
+  },
+  {
+    "id": "LX-2025-Q26",
+    "chapter": 9,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[LX-2025 Q26]",
+    "paperCode": "LX-2025",
+    "qNumber": 26,
+    "stem": "Define power of a lens. Write its SI unit.",
+    "repeatGroupId": "pyq-ch9-2m-sa-lens-power-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "LX-2025-Q27",
+    "chapter": 9,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[LX-2025 Q27]",
+    "paperCode": "LX-2025",
+    "qNumber": 27,
+    "stem": "Write two advantages of reflecting telescope over refracting telescope."
+  },
+  {
+    "id": "X1-2025-Q26",
+    "chapter": 9,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[X1-2025 Q26]",
+    "paperCode": "X1-2025",
+    "qNumber": 26,
+    "stem": "How are focal length (f) and radius of curvature (R) of a spherical mirror related? What is the sign of focal length of a convex mirror?"
+  },
+  {
+    "id": "X1-2025-Q27",
+    "chapter": 9,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[X1-2025 Q27]",
+    "paperCode": "X1-2025",
+    "qNumber": 27,
+    "stem": "Mention the conditions for total internal reflection."
+  },
+  {
+    "id": "A1-2024-Q28",
+    "chapter": 9,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A1-2024 Q28]",
+    "paperCode": "A1-2024",
+    "qNumber": 28,
+    "stem": "What is power of a lens? Write its SI unit.",
+    "repeatGroupId": "pyq-ch9-2m-sa-lens-power-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q28",
+    "chapter": 9,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A2-2024 Q28]",
+    "paperCode": "A2-2024",
+    "qNumber": 28,
+    "stem": "Define critical angle of a medium. Mention the relation between refractive index and critical angle of a medium."
+  },
+  {
+    "id": "A3-2024-Q28",
+    "chapter": 9,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A3-2024 Q28]",
+    "paperCode": "A3-2024",
+    "qNumber": 28,
+    "stem": "Two thin convex lenses of focal length f₁ and f₂ are kept in contact. Write the expression for effective focal length and effective power of the combination."
+  },
+  {
+    "id": "V1-2026-Q34",
+    "chapter": 9,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[V1-2026 Q34]",
+    "paperCode": "V1-2026",
+    "qNumber": 34,
+    "stem": "A refracting telescope has an objective lens of focal length 144 cm and the length of the tube is 150 cm. Calculate the magnification due to the telescope."
+  },
+  {
+    "id": "26E204-Q34",
+    "chapter": 9,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[26E204 Q34]",
+    "paperCode": "26E204",
+    "qNumber": 34,
+    "stem": "Give the three Cartesian sign conventions used in spherical mirrors.",
+    "repeatGroupId": "pyq-ch9-3m-sa-cartesian-sign-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q34",
+    "chapter": 9,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[M1-25 Q34]",
+    "paperCode": "M1-25",
+    "qNumber": 34,
+    "stem": "Name the two types of telescope based on the objective used. Also mention any one factor on which magnifying power of telescope depends."
+  },
+  {
+    "id": "H2-2025-Q34",
+    "chapter": 9,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[H2-2025 Q34]",
+    "paperCode": "H2-2025",
+    "qNumber": 34,
+    "stem": "Write the two conditions for total internal reflection of light and mention its one technological application."
+  },
+  {
+    "id": "A1-2024-Q36",
+    "chapter": 9,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A1-2024 Q36]",
+    "paperCode": "A1-2024",
+    "qNumber": 36,
+    "stem": "Write Cartesian sign conventions adopted for measuring distances in reflection of light at spherical mirrors.",
+    "repeatGroupId": "pyq-ch9-3m-sa-cartesian-sign-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q36",
+    "chapter": 9,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A2-2024 Q36]",
+    "paperCode": "A2-2024",
+    "qNumber": 36,
+    "stem": "Draw a ray diagram of refraction of monochromatic light through a prism. Mention the expression for deviation in a thin prism."
+  },
+  {
+    "id": "A3-2024-Q36",
+    "chapter": 9,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A3-2024 Q36]",
+    "paperCode": "A3-2024",
+    "qNumber": 36,
+    "stem": "Write two conditions for total internal reflection of light and hence define critical angle."
+  },
+  {
+    "id": "V1-2026-Q40",
+    "chapter": 9,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[V1-2026 Q40]",
+    "paperCode": "V1-2026",
+    "qNumber": 40,
+    "stem": "Derive mirror equation 1/v + 1/u = 1/f for a concave mirror."
+  },
+  {
+    "id": "26E204-Q45",
+    "chapter": 9,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[26E204 Q45]",
+    "paperCode": "26E204",
+    "qNumber": 45,
+    "stem": "The radii of curvature of two surfaces of a convex lens are 20 cm and 22 cm. Find the focal length and power of the lens. (Given Refractive index of material of lens is 1.5).",
+    "repeatGroupId": "pyq-ch9-5m-numerical-convex-lens-num",
+    "repeatIndex": 1,
+    "repeatTotal": 4
+  },
+  {
+    "id": "M1-25-Q45",
+    "chapter": 9,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[M1-25 Q45]",
+    "paperCode": "M1-25",
+    "qNumber": 45,
+    "stem": "Double convex lens of radii of curvature 10 cm and 15 cm is placed in air. Its focal length is 12 cm. Find the refractive index of material of lens. Also find its new focal length when it is completely immersed in liquid of refractive index 1.5.",
+    "repeatGroupId": "pyq-ch9-5m-numerical-convex-lens-num",
+    "repeatIndex": 2,
+    "repeatTotal": 4
+  },
+  {
+    "id": "E1-25-Q45",
+    "chapter": 9,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[E1-25 Q45]",
+    "paperCode": "E1-25",
+    "qNumber": 45,
+    "stem": "A red (real) image of an object is formed at a distance of 20 cm from a lens in air. On placing another lens in contact with the above lens, the image gets shifted 10 cm towards the combination. Determine the focal length of second lens."
+  },
+  {
+    "id": "H2-2025-Q44",
+    "chapter": 9,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[H2-2025 Q44]",
+    "paperCode": "H2-2025",
+    "qNumber": 44,
+    "stem": "A sharp object of height 3.0 cm is placed at 21 cm in front of a convex lens of focal length 14 cm. Find the position and magnification of the image. What happens to the height of the image if the object is moved further away from the lens?",
+    "repeatGroupId": "pyq-ch9-5m-numerical-convex-lens-num",
+    "repeatIndex": 3,
+    "repeatTotal": 4
+  },
+  {
+    "id": "LX-2025-Q45",
+    "chapter": 9,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[LX-2025 Q45]",
+    "paperCode": "LX-2025",
+    "qNumber": 45,
+    "stem": "The angle of minimum deviation produced in a glass prism is 40°. Calculate the refractive index of the material of the prism, if the refracting angle of prism is 60°. Also calculate the new angle of minimum deviation when the prism is immersed in water of refractive index 1.33.",
+    "repeatGroupId": "pyq-ch9-5m-numerical-prism-num",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "X1-2025-Q45",
+    "chapter": 9,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[X1-2025 Q45]",
+    "paperCode": "X1-2025",
+    "qNumber": 45,
+    "stem": "An object of height 1 mm is kept perpendicular to the axis of a thin convex lens of power +10 D. The distance between the object and the lens is 15 cm. Find the position and height of the image formed."
+  },
+  {
+    "id": "A1-2024-Q48",
+    "chapter": 9,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A1-2024 Q48]",
+    "paperCode": "A1-2024",
+    "qNumber": 48,
+    "stem": "A small bulb (a point source) is placed at the bottom of a tank containing water to a depth of 80 cm. What is the radius of the circular surface of water through which light emerge out? Refractive index of water is 1.33."
+  },
+  {
+    "id": "A2-2024-Q48",
+    "chapter": 9,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A2-2024 Q48]",
+    "paperCode": "A2-2024",
+    "qNumber": 48,
+    "stem": "Double-Convex lenses are to be manufactured from a glass of refractive index 1.52, with both faces of the same radius of curvature. What is the radius of curvature required if the focal length is to be 25 cm? What will be the new focal length, when the lens is immersed in water of refractive index 1.33?",
+    "repeatGroupId": "pyq-ch9-5m-numerical-convex-lens-num",
+    "repeatIndex": 4,
+    "repeatTotal": 4
+  },
+  {
+    "id": "A3-2024-Q48",
+    "chapter": 9,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[A3-2024 Q48]",
+    "paperCode": "A3-2024",
+    "qNumber": 48,
+    "stem": "An equilateral prism of refractive index 1.532 is placed in air. If a parallel beam of light is incident on one face of the prism at the minimum deviation position, find the angle of deviation.",
+    "repeatGroupId": "pyq-ch9-5m-numerical-prism-num",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "V1-2026-Q11",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q11]",
+    "paperCode": "V1-2026",
+    "qNumber": 11,
+    "stem": "According to Huygen's principle, speed of the secondary wavelets is :",
+    "options": [
+      "a) twice that of the wave",
+      "b) zero",
+      "c) same as that of the wave",
+      "d) infinite"
+    ],
+    "repeatGroupId": "pyq-ch10-1m-mcq-huygens-speed-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "26E204-Q11",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q11]",
+    "paperCode": "26E204",
+    "qNumber": 11,
+    "stem": "Two light sources are said to be coherent, when both the sources emit light of",
+    "options": [
+      "a) Same speed",
+      "b) Same intensity",
+      "c) Same amplitude",
+      "d) Same wavelength and constant phase difference"
+    ]
+  },
+  {
+    "id": "M1-25-Q10",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q10]",
+    "paperCode": "M1-25",
+    "qNumber": 10,
+    "stem": "Polaroids are used in sunglasses to:",
+    "options": [
+      "(a) Increase intensity",
+      "(b) Increase frequency",
+      "(c) Control the intensity of light",
+      "(d) Control velocity"
+    ]
+  },
+  {
+    "id": "E1-25-Q11",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q11]",
+    "paperCode": "E1-25",
+    "qNumber": 11,
+    "stem": "Match Column-I (i. Interference, ii. Diffraction, iii. Polarisation) with Column-II (p. Restricting electric vibrations in a particular plane, q. Superposition of two coherent waves, r. Bending of light around sharp edges):",
+    "options": [
+      "(a) (i)-(p);(ii)-(r);(iii)-(q)",
+      "(b) (i)-(q);(ii)-(p);(iii)-(r)",
+      "(c) (i)-(r);(ii)-(p);(iii)-(q)",
+      "(d) (i)-(q);(ii)-(r);(iii)-(p)"
+    ],
+    "matchTable": {
+      "col1Title": "Column I (Phenomenon)",
+      "col2Title": "Column II (Description)",
+      "rows": [
+        [
+          "i",
+          "Interference",
+          "p",
+          "Restricting electric vibrations in a particular plane"
+        ],
+        [
+          "ii",
+          "Diffraction",
+          "q",
+          "Superposition of two coherent waves"
+        ],
+        [
+          "iii",
+          "Polarisation",
+          "r",
+          "Bending of light around sharp edges"
+        ]
+      ]
+    },
+    "repeatGroupId": "pyq-ch10-1m-mcq-polarisation-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "H2-2025-Q10",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q10]",
+    "paperCode": "H2-2025",
+    "qNumber": 10,
+    "stem": "Statement I : Wave fronts obtained from a point source of light in an isotropic medium are always spherical at finite distance.\nStatement II : Speed of light in an isotropic medium is constant.",
+    "options": [
+      "a) Only Statement I is correct",
+      "b) Only Statement II is correct",
+      "c) Both Statement I and Statement II are wrong",
+      "d) Both Statement I and Statement II are correct"
+    ]
+  },
+  {
+    "id": "H2-2025-Q11",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q11]",
+    "paperCode": "H2-2025",
+    "qNumber": 11,
+    "stem": "Which of the following phenomenon confirms the transverse nature of light waves?",
+    "options": [
+      "a) Diffraction",
+      "b) Polarization",
+      "c) Interference",
+      "d) Reflection"
+    ]
+  },
+  {
+    "id": "LX-2025-Q11",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q11]",
+    "paperCode": "LX-2025",
+    "qNumber": 11,
+    "stem": "For which one of the following phase difference between two coherent light waves, the constructive interference takes place?",
+    "options": [
+      "a) π / 2",
+      "b) π",
+      "c) 2π",
+      "d) 3π"
+    ],
+    "repeatGroupId": "pyq-ch10-1m-mcq-interference-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "X1-2025-Q11",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q11]",
+    "paperCode": "X1-2025",
+    "qNumber": 11,
+    "stem": "Which one of the following statements is WRONG about interference of light?",
+    "options": [
+      "a) Light waves of same wavelength coming from two independent sources can be coherent and can produce interference",
+      "b) When the path difference between two interfering waves in nλ, bright fringe is produced (Here n = 0, 1, 2, .... and λ is the wavelength of light)",
+      "c) When the phase difference between two interfering waves is (2n+1)π, dark fringe is produced (Here n = 0, 1, 2, ..)",
+      "d) In Young's double slit experiment, dark and bright fringes are equally spaced"
+    ],
+    "repeatGroupId": "pyq-ch10-1m-mcq-interference-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A1-2024-Q11",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q11]",
+    "paperCode": "A1-2024",
+    "qNumber": 11,
+    "stem": "According to Huygen's principle, the speed of the secondary wavelets is",
+    "options": [
+      "a) twice that of the wave",
+      "b) zero",
+      "c) same as that of the wave",
+      "d) infinite"
+    ],
+    "repeatGroupId": "pyq-ch10-1m-mcq-huygens-speed-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q11",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q11]",
+    "paperCode": "A2-2024",
+    "qNumber": 11,
+    "stem": "Statement I : Light is a transverse electromagnetic wave\nStatement II : Polarisation of light confirms transverse nature of light",
+    "options": [
+      "(a) Statement I is correct but statement II is wrong",
+      "(b) Statement I is wrong but Statement II is correct",
+      "(c) Both the statements are correct and statement II is correct confirmation of Statement I",
+      "(d) Both the statements are wrong"
+    ],
+    "repeatGroupId": "pyq-ch10-1m-mcq-polarisation-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A3-2024-Q11",
+    "chapter": 10,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q11]",
+    "paperCode": "A3-2024",
+    "qNumber": 11,
+    "stem": "Polaroids are used to",
+    "options": [
+      "a) Produce coherent waves",
+      "b) Control the intensity of light",
+      "c) Produce diffraction pattern",
+      "d) Produce interference pattern"
+    ]
+  },
+  {
+    "id": "V1-2026-Q19",
+    "chapter": 10,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q19]",
+    "paperCode": "V1-2026",
+    "qNumber": 19,
+    "stem": "The bending of light around the corners and entering into the geometric shadow region is called ________. [Options: photons, diffraction, polarity, monopoles, greater than unity, less than unity]",
+    "repeatGroupId": "pyq-ch10-1m-fib-diffraction-fib",
+    "repeatIndex": 1,
+    "repeatTotal": 6
+  },
+  {
+    "id": "26E204-Q19",
+    "chapter": 10,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[26E204 Q19]",
+    "paperCode": "26E204",
+    "qNumber": 19,
+    "stem": "The bending of light around the sharp edges and its entry into expected geometrical shadow is called ________. [Options: Diffraction, Magnetisation, Polarisation, AC generator, Photon, Transformer]",
+    "repeatGroupId": "pyq-ch10-1m-fib-diffraction-fib",
+    "repeatIndex": 2,
+    "repeatTotal": 6
+  },
+  {
+    "id": "M1-25-Q19",
+    "chapter": 10,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q19]",
+    "paperCode": "M1-25",
+    "qNumber": 19,
+    "stem": "In single slit diffraction experiment of light, on either side of central bright region the intensity keeps on _______.",
+    "repeatGroupId": "pyq-ch10-1m-fib-diffraction-fib",
+    "repeatIndex": 3,
+    "repeatTotal": 6
+  },
+  {
+    "id": "E1-25-Q19",
+    "chapter": 10,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q19]",
+    "paperCode": "E1-25",
+    "qNumber": 19,
+    "stem": "The polarisation of light can be successfully explained on the basis of _______ nature of light.",
+    "repeatGroupId": "pyq-ch10-1m-fib-polarisation-fib",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "LX-2025-Q19",
+    "chapter": 10,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q19]",
+    "paperCode": "LX-2025",
+    "qNumber": 19,
+    "stem": "The intensity of light coming out of a single polaroid is ________ the incident intensity. [Options: magnetic flux, magnetic susceptibility, electric dipole moment, greater than, photon, half of]"
+  },
+  {
+    "id": "X1-2025-Q19",
+    "chapter": 10,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q19]",
+    "paperCode": "X1-2025",
+    "qNumber": 19,
+    "stem": "Polarization of light shows that light is a ________ wave. [Options: diamagnetic, ferromagnetic, instantaneous, transverse, force, torque]",
+    "repeatGroupId": "pyq-ch10-1m-fib-polarisation-fib",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A1-2024-Q18",
+    "chapter": 10,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q18]",
+    "paperCode": "A1-2024",
+    "qNumber": 18,
+    "stem": "Fringes of unequal intensities are obtained in ________ pattern. [Options: decreasing, interference, helium, greater, diffraction, increasing]",
+    "repeatGroupId": "pyq-ch10-1m-fib-diffraction-fib",
+    "repeatIndex": 4,
+    "repeatTotal": 6
+  },
+  {
+    "id": "A2-2024-Q18",
+    "chapter": 10,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q18]",
+    "paperCode": "A2-2024",
+    "qNumber": 18,
+    "stem": "The phenomenon in which formation of alternate dark and bright regions in geometrical shadow of a opaque object is called ________. [Options: Heavy nucleus, diffraction, attract, decreases, Lenz's law, repel]",
+    "repeatGroupId": "pyq-ch10-1m-fib-diffraction-fib",
+    "repeatIndex": 5,
+    "repeatTotal": 6
+  },
+  {
+    "id": "A3-2024-Q18",
+    "chapter": 10,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q18]",
+    "paperCode": "A3-2024",
+    "qNumber": 18,
+    "stem": "Encroachment of light in the region of geometrical shadow is called ________. [Options: Diffraction, Circular, Silicon, Independent, Interference, AC generator]",
+    "repeatGroupId": "pyq-ch10-1m-fib-diffraction-fib",
+    "repeatIndex": 6,
+    "repeatTotal": 6
+  },
+  {
+    "id": "26E204-Q40",
+    "chapter": 10,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[26E204 Q40]",
+    "paperCode": "26E204",
+    "qNumber": 40,
+    "stem": "i) Using Huygen's Principle, show that the angle of incidence is equal to the angle of reflection when a plane wavefront is reflected by a plane surface. (3)\nii) Mention two uses of polaroids. (2)",
+    "markSplit": "3+2",
+    "repeatGroupId": "pyq-ch10-5m-derivation-huygens-reflection-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q40",
+    "chapter": 10,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[M1-25 Q40]",
+    "paperCode": "M1-25",
+    "qNumber": 40,
+    "stem": "(a) Deduce the expression for resultant displacement when two coherent waves superpose. (3) (b) Write the condition for constructive and destructive interference in terms of phase difference. (2)",
+    "markSplit": "3+2",
+    "repeatGroupId": "pyq-ch10-5m-derivation-interference-polaroids-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "E1-25-Q40",
+    "chapter": 10,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[E1-25 Q40]",
+    "paperCode": "E1-25",
+    "qNumber": 40,
+    "stem": "(a) What is a wave front? (1) (b) Prove Snell's law for refraction of plane waves in denser medium using Huygen's principle. (4)",
+    "markSplit": "1+4",
+    "repeatGroupId": "pyq-ch10-5m-derivation-huygens-snell-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 4
+  },
+  {
+    "id": "H2-2025-Q40",
+    "chapter": 10,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[H2-2025 Q40]",
+    "paperCode": "H2-2025",
+    "qNumber": 40,
+    "stem": "a) Prove Snell's law of refraction of light, when a plane wavefront passes from rarer to denser medium. (3)\nb) Mention any two uses of polaroids. (2)",
+    "markSplit": "3+2",
+    "repeatGroupId": "pyq-ch10-5m-derivation-huygens-snell-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 4
+  },
+  {
+    "id": "LX-2025-Q40",
+    "chapter": 10,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[LX-2025 Q40]",
+    "paperCode": "LX-2025",
+    "qNumber": 40,
+    "stem": "a) State Huygen's principle of wavefronts. (2)\nb) Using Huygen's principle, show that the angle of incidence is equal to the angle of reflection, when a plane wavefront is reflected by a plane surface. (3)",
+    "markSplit": "2+3",
+    "repeatGroupId": "pyq-ch10-5m-derivation-huygens-reflection-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "X1-2025-Q40",
+    "chapter": 10,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[X1-2025 Q40]",
+    "paperCode": "X1-2025",
+    "qNumber": 40,
+    "stem": "a) State Huygen's principle. (1)\nb) Prove Snell's law of refraction using Huygen's principle by considering refraction of a plane wave by a surface. (4)",
+    "markSplit": "1+4",
+    "repeatGroupId": "pyq-ch10-5m-derivation-huygens-snell-5m",
+    "repeatIndex": 3,
+    "repeatTotal": 4
+  },
+  {
+    "id": "A1-2024-Q42",
+    "chapter": 10,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A1-2024 Q42]",
+    "paperCode": "A1-2024",
+    "qNumber": 42,
+    "stem": "a) What is the interference of light? (1)\nb) Give the conditions for constructive and destructive interference of light in terms of path difference. (2)\nc) Mention any two applications of Polaroids. (2)",
+    "markSplit": "1+2+2",
+    "repeatGroupId": "pyq-ch10-5m-derivation-interference-polaroids-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A2-2024-Q42",
+    "chapter": 10,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A2-2024 Q42]",
+    "paperCode": "A2-2024",
+    "qNumber": 42,
+    "stem": "(a) What are coherent sources? (1)\n(b) Mention the conditions for constructive and destructive interference of light in terms of path difference. (2)\n(c) Write any two uses of Polaroids. (2)",
+    "markSplit": "1+2+2",
+    "repeatGroupId": "pyq-ch10-5m-derivation-interference-polaroids-5m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A3-2024-Q42",
+    "chapter": 10,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A3-2024 Q42]",
+    "paperCode": "A3-2024",
+    "qNumber": 42,
+    "stem": "a) Prove the law of reflection of a plane wave using Huygen's principle. (3)\nb) Draw a schematic diagram of refraction of a plane wave by a thin prism. (2)",
+    "markSplit": "3+2",
+    "repeatGroupId": "pyq-ch10-5m-derivation-huygens-snell-5m",
+    "repeatIndex": 4,
+    "repeatTotal": 4
+  },
+  {
+    "id": "V1-2026-Q45",
+    "chapter": 10,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[V1-2026 Q45]",
+    "paperCode": "V1-2026",
+    "qNumber": 45,
+    "stem": "A beam of light consisting of two wavelengths 500 nm and 600 nm is used to obtain interference fringes in Young's double slit experiment. Distance between the slits is 1 mm and the screen is placed at a distance of 1.2 m from the slits.\ni) Find the least distance between the central maximum and the point where the bright fringes due to both the wavelengths coincide.\nii) Find the distance of the third dark fringe from the central bright fringe for the first wavelength."
+  },
+  {
+    "id": "V1-2026-Q12",
+    "chapter": 11,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q12]",
+    "paperCode": "V1-2026",
+    "qNumber": 12,
+    "stem": "An α-particle, a proton, an electron and a neutron are moving with the same velocity. Then the particle having longest de Broglie wavelength is :",
+    "options": [
+      "a) proton",
+      "b) electron",
+      "c) neutron",
+      "d) α-particle"
+    ],
+    "repeatGroupId": "pyq-ch11-1m-mcq-debroglie-same-v-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 4
+  },
+  {
+    "id": "26E204-Q12",
+    "chapter": 11,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q12]",
+    "paperCode": "26E204",
+    "qNumber": 12,
+    "stem": "An electron(e), a proton(p), a neutron(n) and an alpha(α) particles are moving with same speed. Which of these particles has the shortest de Broglie wavelength? (Given: Masses are m_e < m_p < m_n < m_α)",
+    "options": [
+      "a) Electron",
+      "b) Proton",
+      "c) Neutron",
+      "d) Alpha particle"
+    ],
+    "repeatGroupId": "pyq-ch11-1m-mcq-debroglie-same-v-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 4
+  },
+  {
+    "id": "M1-25-Q11",
+    "chapter": 11,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q11]",
+    "paperCode": "M1-25",
+    "qNumber": 11,
+    "stem": "The de Broglie wavelength of proton [λ_p] and an electron [λ_e] moving with same velocity is related as:",
+    "options": [
+      "(a) λ_e > λ_p",
+      "(b) λ_e < λ_p",
+      "(c) λ_e = λ_p",
+      "(d) λ_e = h/λ_p"
+    ],
+    "repeatGroupId": "pyq-ch11-1m-mcq-debroglie-same-v-mcq",
+    "repeatIndex": 3,
+    "repeatTotal": 4
+  },
+  {
+    "id": "E1-25-Q12",
+    "chapter": 11,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q12]",
+    "paperCode": "E1-25",
+    "qNumber": 12,
+    "stem": "If a photon is moving in a region containing both electric and magnetic fields, then it is:",
+    "options": [
+      "(a) deflected by only electric field",
+      "(b) deflected by only magnetic field",
+      "(c) deflected by both",
+      "(d) neither deflected by electric field nor by magnetic field"
+    ]
+  },
+  {
+    "id": "H2-2025-Q12",
+    "chapter": 11,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q12]",
+    "paperCode": "H2-2025",
+    "qNumber": 12,
+    "stem": "Emission of electrons from a metal surface by heating is called as",
+    "options": [
+      "a) Photo-electric emission",
+      "b) Field emission",
+      "c) Secondary emission",
+      "d) Thermionic emission"
+    ]
+  },
+  {
+    "id": "LX-2025-Q12",
+    "chapter": 11,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q12]",
+    "paperCode": "LX-2025",
+    "qNumber": 12,
+    "stem": "If Planck's constant and basic unit of electric charge are 'h' and 'e' respectively, then in photoelectric effect, the graph between stopping potential (V₀) and frequency (γ) is a straight line with slope equal to ________.",
+    "options": [
+      "a) h/e",
+      "b) e/h",
+      "c) e",
+      "d) h"
+    ]
+  },
+  {
+    "id": "X1-2025-Q12",
+    "chapter": 11,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q12]",
+    "paperCode": "X1-2025",
+    "qNumber": 12,
+    "stem": "A ball is dropped from a certain height and it falls freely under gravity. During the fall, the de Broglie wavelength associated with it :",
+    "options": [
+      "a) keeps increasing",
+      "b) keeps decreasing",
+      "c) is zero",
+      "d) may increase or decrease"
+    ]
+  },
+  {
+    "id": "A1-2024-Q12",
+    "chapter": 11,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q12]",
+    "paperCode": "A1-2024",
+    "qNumber": 12,
+    "stem": "Macroscopic particles in our daily life do not show wave-like properties because",
+    "options": [
+      "a) they are not associated with waves",
+      "b) their wavelength is extremely high",
+      "c) their wavelength is zero",
+      "d) their wavelength is negligibly small"
+    ]
+  },
+  {
+    "id": "A2-2024-Q12",
+    "chapter": 11,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q12]",
+    "paperCode": "A2-2024",
+    "qNumber": 12,
+    "stem": "Following particles are moving with same speed, which one of them has longest de Broglie wavelength?",
+    "options": [
+      "(a) proton",
+      "(b) neutron",
+      "(c) alpha particle",
+      "(d) electron"
+    ],
+    "repeatGroupId": "pyq-ch11-1m-mcq-debroglie-same-v-mcq",
+    "repeatIndex": 4,
+    "repeatTotal": 4
+  },
+  {
+    "id": "A3-2024-Q12",
+    "chapter": 11,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q12]",
+    "paperCode": "A3-2024",
+    "qNumber": 12,
+    "stem": "The statements given below are related to the properties of photons:\nI. photons are electrically neutral.\nII. photons are undeflected by electric and magnetic fields.\nIII. photons are light waves.\nIV. in photon particle collision, total energy and momentum are not conserved.",
+    "options": [
+      "a) Only statements I and III are correct",
+      "b) Only statements II and IV are correct",
+      "c) Only statements I and II are correct",
+      "d) Only statements I and IV are correct"
+    ]
+  },
+  {
+    "id": "V1-2026-Q20",
+    "chapter": 11,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q20]",
+    "paperCode": "V1-2026",
+    "qNumber": 20,
+    "stem": "In interaction with matter, light behaves as if it is made up of packets of energy called ________. [Options: photons, diffraction, polarity, monopoles, greater than unity, less than unity]",
+    "repeatGroupId": "pyq-ch11-1m-fib-photon-fib",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "26E204-Q20",
+    "chapter": 11,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[26E204 Q20]",
+    "paperCode": "26E204",
+    "qNumber": 20,
+    "stem": "The tiny packet of energy of light is called ________. [Options: Diffraction, Magnetisation, Polarisation, AC generator, Photon, Transformer]",
+    "repeatGroupId": "pyq-ch11-1m-fib-photon-fib",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "M1-25-Q20",
+    "chapter": 11,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q20]",
+    "paperCode": "M1-25",
+    "qNumber": 20,
+    "stem": "The particles of light energy are called _______."
+  },
+  {
+    "id": "E1-25-Q20",
+    "chapter": 11,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q20]",
+    "paperCode": "E1-25",
+    "qNumber": 20,
+    "stem": "The wave associated with moving material particles is called _______ waves."
+  },
+  {
+    "id": "LX-2025-Q20",
+    "chapter": 11,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q20]",
+    "paperCode": "LX-2025",
+    "qNumber": 20,
+    "stem": "In interaction of radiation with matter, radiation behaves as if it is made up of packet of energy called ________. [Options: magnetic flux, magnetic susceptibility, electric dipole moment, greater than, photon, half of]",
+    "repeatGroupId": "pyq-ch11-1m-fib-photon-fib",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "X1-2025-Q20",
+    "chapter": 11,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q20]",
+    "paperCode": "X1-2025",
+    "qNumber": 20,
+    "stem": "Photoelectric effect is a/an ________ effect. [Options: diamagnetic, ferromagnetic, instantaneous, transverse, force, torque]"
+  },
+  {
+    "id": "V1-2026-Q35",
+    "chapter": 11,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[V1-2026 Q35]",
+    "paperCode": "V1-2026",
+    "qNumber": 35,
+    "stem": "Write the experimental observations of photoelectric effect.",
+    "repeatGroupId": "pyq-ch11-3m-sa-pe-observations-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 4
+  },
+  {
+    "id": "26E204-Q35",
+    "chapter": 11,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[26E204 Q35]",
+    "paperCode": "26E204",
+    "qNumber": 35,
+    "stem": "The work function of Caesium is 2.14 eV. When light of frequency 6 × 10¹⁴ Hz is incident on Caesium surface, find the maximum kinetic energy of photoelectrons emitted. (Given: Planck's constant, h = 6.63 × 10⁻³⁴ J s and e = 1.6 × 10⁻¹⁹ C)."
+  },
+  {
+    "id": "M1-25-Q35",
+    "chapter": 11,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[M1-25 Q35]",
+    "paperCode": "M1-25",
+    "qNumber": 35,
+    "stem": "List any three experimental observations of photoelectric effect.",
+    "repeatGroupId": "pyq-ch11-3m-sa-pe-observations-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 4
+  },
+  {
+    "id": "E1-25-Q34",
+    "chapter": 11,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[E1-25 Q34]",
+    "paperCode": "E1-25",
+    "qNumber": 34,
+    "stem": "Write any three experimental observations of photoelectric effect.",
+    "repeatGroupId": "pyq-ch11-3m-sa-pe-observations-3m",
+    "repeatIndex": 3,
+    "repeatTotal": 4
+  },
+  {
+    "id": "LX-2025-Q34",
+    "chapter": 11,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[LX-2025 Q34]",
+    "paperCode": "LX-2025",
+    "qNumber": 34,
+    "stem": "Write three experimental observations of photoelectric effect.",
+    "repeatGroupId": "pyq-ch11-3m-sa-pe-observations-3m",
+    "repeatIndex": 4,
+    "repeatTotal": 4
+  },
+  {
+    "id": "X1-2025-Q34",
+    "chapter": 11,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[X1-2025 Q34]",
+    "paperCode": "X1-2025",
+    "qNumber": 34,
+    "stem": "When a light radiation of energy 3 eV falls on a metal surface, photoelectrons with a maximum kinetic energy 1 eV are emitted from the surface. Find the threshold frequency for the metal surface. (Given : Planck's constant, h = 6.63 × 10⁻³⁴ J s; Charge on the electron e = 1.6 × 10⁻¹⁹ C)."
+  },
+  {
+    "id": "A1-2024-Q43",
+    "chapter": 11,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A1-2024 Q43]",
+    "paperCode": "A1-2024",
+    "qNumber": 43,
+    "stem": "Write Einstein's photoelectric equation. Using this, explain the experimental observations of photo electric effect."
+  },
+  {
+    "id": "A2-2024-Q43",
+    "chapter": 11,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A2-2024 Q43]",
+    "paperCode": "A2-2024",
+    "qNumber": 43,
+    "stem": "(a) What is meant by photoelectric effect? (1)\n(b) Mention any two experimental observations of photoelectric effect. (2)\n(c) Write Einstein's photoelectric equation and explain the terms. (2)",
+    "markSplit": "1+2+2"
+  },
+  {
+    "id": "A3-2024-Q43",
+    "chapter": 11,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A3-2024 Q43]",
+    "paperCode": "A3-2024",
+    "qNumber": 43,
+    "stem": "What is photoelectric effect? Write experimental observations of photoelectric effect."
+  },
+  {
+    "id": "H2-2025-Q45",
+    "chapter": 11,
+    "category": "5m-numerical",
+    "marks": 5,
+    "sourceTag": "[H2-2025 Q45]",
+    "paperCode": "H2-2025",
+    "qNumber": 45,
+    "stem": "The work function of a metal is 2.20 eV when radiation of frequency 6.50 × 10¹⁴ Hz incident on the metal surface photo emission of electrons occurs. Calculate\na) energy of incident photon and b) stopping potential of photoelectrons.\n(Given h = 6.63 × 10⁻³⁴ J s and e = 1.6 × 10⁻¹⁹ C)"
+  },
+  {
+    "id": "V1-2026-Q13",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q13]",
+    "paperCode": "V1-2026",
+    "qNumber": 13,
+    "stem": "Let K be the kinetic energy, U be the potential energy and E be the total energy of an electron revolving around the nucleus in a hydrogen atom, then which of the following is correct?",
+    "options": [
+      "a) K > 0, U > 0, E > 0",
+      "b) K > 0, U < 0, E < 0",
+      "c) K > 0, U > 0, E < 0",
+      "d) K < 0, U < 0, E < 0"
+    ]
+  },
+  {
+    "id": "26E204-Q13",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q13]",
+    "paperCode": "26E204",
+    "qNumber": 13,
+    "stem": "The minimum energy required to free an electron from the ground state of hydrogen atom is called ________.",
+    "options": [
+      "a) Work function",
+      "b) Binding energy",
+      "c) Ionization energy",
+      "d) Excitation energy"
+    ]
+  },
+  {
+    "id": "M1-25-Q12",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q12]",
+    "paperCode": "M1-25",
+    "qNumber": 12,
+    "stem": "Bohr's atomic model is called as:",
+    "options": [
+      "(a) Plum Pudding model",
+      "(b) Quantum model",
+      "(c) Nuclear model",
+      "(d) Vector atom model"
+    ]
+  },
+  {
+    "id": "M1-25-Q13",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q13]",
+    "paperCode": "M1-25",
+    "qNumber": 13,
+    "stem": "When an electron makes a transition from higher non-radiating orbit to another of lower orbit, then its kinetic energy [K] and potential energy [U] are:",
+    "options": [
+      "(a) K decreases and U increases",
+      "(b) Both K and U decrease",
+      "(c) Both K and U increase",
+      "(d) K increases and U decreases"
+    ]
+  },
+  {
+    "id": "E1-25-Q13",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q13]",
+    "paperCode": "E1-25",
+    "qNumber": 13,
+    "stem": "The minimum energy required to free the electron from the ground state of the hydrogen atom is:",
+    "options": [
+      "(a) −13.6 eV",
+      "(b) 13.6 eV",
+      "(c) 12.09 eV",
+      "(d) 1.51 eV"
+    ]
+  },
+  {
+    "id": "H2-2025-Q13",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q13]",
+    "paperCode": "H2-2025",
+    "qNumber": 13,
+    "stem": "Bohr's atom model is applicable to only",
+    "options": [
+      "a) Hydrogen atom",
+      "b) Gold atom",
+      "c) Silver atom",
+      "d) Oxygen atom"
+    ]
+  },
+  {
+    "id": "LX-2025-Q13",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q13]",
+    "paperCode": "LX-2025",
+    "qNumber": 13,
+    "stem": "de Broglie hypothesis provides an explanation for",
+    "options": [
+      "a) J. J. Thomson's atomic model",
+      "b) Rutherford's nuclear model of atom",
+      "c) Geiger-Marsden experiment",
+      "d) Bohr's second postulate of quantization of angular momentum"
+    ]
+  },
+  {
+    "id": "X1-2025-Q13",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q13]",
+    "paperCode": "X1-2025",
+    "qNumber": 13,
+    "stem": "In Rutherford's α-ray scattering experiment, α-particles of specific energy are projected towards a thin gold foil. If the impact parameter for the α-particles is zero, the angle of scattering is",
+    "options": [
+      "a) θ = 0°",
+      "b) θ = 90°",
+      "c) θ = 180°",
+      "d) θ = 45°"
+    ]
+  },
+  {
+    "id": "A1-2024-Q13",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q13]",
+    "paperCode": "A1-2024",
+    "qNumber": 13,
+    "stem": "At the distance of closest approach of an α-particle with gold nucleus,",
+    "options": [
+      "a) both kinetic energy and potential energy are equal",
+      "b) entire kinetic energy is converted into potential energy",
+      "c) entire potential energy is converted into kinetic energy",
+      "d) both kinetic energy and potential energy are zero"
+    ]
+  },
+  {
+    "id": "A2-2024-Q13",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q13]",
+    "paperCode": "A2-2024",
+    "qNumber": 13,
+    "stem": "The plum pudding model of atom was given by",
+    "options": [
+      "(a) J.J. Thomson",
+      "(b) Rutherford",
+      "(c) Niels Bohr",
+      "(d) Einstein"
+    ]
+  },
+  {
+    "id": "A3-2024-Q13",
+    "chapter": 12,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q13]",
+    "paperCode": "A3-2024",
+    "qNumber": 13,
+    "stem": "The result of Geiger-Marsden experiment leads to the discovery of",
+    "options": [
+      "a) Atom",
+      "b) Nucleus",
+      "c) Radioactivity",
+      "d) Line spectra of hydrogen atom"
+    ]
+  },
+  {
+    "id": "V1-2026-Q27",
+    "chapter": 12,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[V1-2026 Q27]",
+    "paperCode": "V1-2026",
+    "qNumber": 27,
+    "stem": "Define impact parameter. What is the angle of scattering of an α-particle for zero impact parameter?"
+  },
+  {
+    "id": "26E204-Q27",
+    "chapter": 12,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[26E204 Q27]",
+    "paperCode": "26E204",
+    "qNumber": 27,
+    "stem": "Give two limitations of Bohr's model of hydrogen atom."
+  },
+  {
+    "id": "M1-25-Q27",
+    "chapter": 12,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[M1-25 Q27]",
+    "paperCode": "M1-25",
+    "qNumber": 27,
+    "stem": "Write any two limitations of Rutherford's atomic model."
+  },
+  {
+    "id": "E1-25-Q35",
+    "chapter": 12,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[E1-25 Q35]",
+    "paperCode": "E1-25",
+    "qNumber": 35,
+    "stem": "Give de Broglie's explanation of Bohr's second postulate of quantisation of angular momentum."
+  },
+  {
+    "id": "H2-2025-Q35",
+    "chapter": 12,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[H2-2025 Q35]",
+    "paperCode": "H2-2025",
+    "qNumber": 35,
+    "stem": "Deduce an expression for total energy of electron in an orbit of hydrogen atom in terms of radius of orbit.",
+    "repeatGroupId": "pyq-ch12-3m-sa-bohr-energy-radius-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "LX-2025-Q35",
+    "chapter": 12,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[LX-2025 Q35]",
+    "paperCode": "LX-2025",
+    "qNumber": 35,
+    "stem": "State the three postulates of Bohr's atomic model.",
+    "repeatGroupId": "pyq-ch12-3m-sa-bohr-postulates-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "X1-2025-Q35",
+    "chapter": 12,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[X1-2025 Q35]",
+    "paperCode": "X1-2025",
+    "qNumber": 35,
+    "stem": "State the postulates of Bohr's hydrogen atom model.",
+    "repeatGroupId": "pyq-ch12-3m-sa-bohr-postulates-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A1-2024-Q37",
+    "chapter": 12,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A1-2024 Q37]",
+    "paperCode": "A1-2024",
+    "qNumber": 37,
+    "stem": "Write three postulates of Bohr's atom model.",
+    "repeatGroupId": "pyq-ch12-3m-sa-bohr-postulates-3m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A2-2024-Q37",
+    "chapter": 12,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A2-2024 Q37]",
+    "paperCode": "A2-2024",
+    "qNumber": 37,
+    "stem": "Deduce an expression for energy of electron in hydrogen atom in terms of radius of the orbit.",
+    "repeatGroupId": "pyq-ch12-3m-sa-bohr-energy-radius-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A3-2024-Q37",
+    "chapter": 12,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A3-2024 Q37]",
+    "paperCode": "A3-2024",
+    "qNumber": 37,
+    "stem": "Give any three limitations of Bohr's atom model of hydrogen."
+  },
+  {
+    "id": "V1-2026-Q14",
+    "chapter": 13,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q14]",
+    "paperCode": "V1-2026",
+    "qNumber": 14,
+    "stem": "An example for isobars is :",
+    "options": [
+      "a) ₁²H and ₁³H",
+      "b) ₁²H and ₂⁴He",
+      "c) ₈₀¹⁹⁸Hg and ₇₉¹⁹⁷Au",
+      "d) ₁³H and ₂³He"
+    ]
+  },
+  {
+    "id": "26E204-Q14",
+    "chapter": 13,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q14]",
+    "paperCode": "26E204",
+    "qNumber": 14,
+    "stem": "Match the following:",
+    "options": [
+      "a) (i) → (r), (ii) → (p), (iii) → (q)",
+      "b) (i) → (q), (ii) → (r), (iii) → (p)",
+      "c) (i) → (p), (ii) → (q), (iii) → (r)",
+      "d) (i) → (p), (ii) → (r), (iii) → (q)"
+    ],
+    "matchTable": {
+      "col1Title": "Column – I",
+      "col2Title": "Column – II",
+      "rows": [
+        [
+          "(i)",
+          "Isotopes",
+          "(p)",
+          "₁³H and ₂⁴He"
+        ],
+        [
+          "(ii)",
+          "Isobars",
+          "(q)",
+          "₁¹H and ₁²H"
+        ],
+        [
+          "(iii)",
+          "Isotones",
+          "(r)",
+          "₁³H and ₂³He"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M1-25-Q14",
+    "chapter": 13,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q14]",
+    "paperCode": "M1-25",
+    "qNumber": 14,
+    "stem": "The nuclides with different mass numbers but same number of neutrons are called:",
+    "options": [
+      "(a) Isotones",
+      "(b) Isotopes",
+      "(c) Isobars",
+      "(d) Isomers"
+    ]
+  },
+  {
+    "id": "E1-25-Q14",
+    "chapter": 13,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q14]",
+    "paperCode": "E1-25",
+    "qNumber": 14,
+    "stem": "The volume of an atomic nucleus is directly proportional to:",
+    "options": [
+      "(a) atomic number",
+      "(b) mass number",
+      "(c) cube root of mass number",
+      "(d) cube root of atomic number"
+    ]
+  },
+  {
+    "id": "H2-2025-Q14",
+    "chapter": 13,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q14]",
+    "paperCode": "H2-2025",
+    "qNumber": 14,
+    "stem": "Match the following columns:",
+    "options": [
+      "a) a – ii, b – iii, c – i",
+      "b) a – iii, b – ii, c – i",
+      "c) a – ii, b – i, c – iii",
+      "d) a – iii, b – i, c – ii"
+    ],
+    "matchTable": {
+      "col1Title": "Column - I",
+      "col2Title": "Column - II",
+      "rows": [
+        [
+          "a)",
+          "Isotopes",
+          "i)",
+          "Nucleii having same number of neutrons"
+        ],
+        [
+          "b)",
+          "Isobars",
+          "ii)",
+          "Nucleii having same number of protons"
+        ],
+        [
+          "c)",
+          "Isotones",
+          "iii)",
+          "Nucleii having same number of nucleons"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LX-2025-Q14",
+    "chapter": 13,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q14]",
+    "paperCode": "LX-2025",
+    "qNumber": 14,
+    "stem": "The nuclear radius 'R' depends on mass number 'A' as",
+    "options": [
+      "a) R ∝ A²",
+      "b) R ∝ A^(1/2)",
+      "c) R ∝ A³",
+      "d) R ∝ A^(1/3)"
+    ]
+  },
+  {
+    "id": "X1-2025-Q14",
+    "chapter": 13,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q14]",
+    "paperCode": "X1-2025",
+    "qNumber": 14,
+    "stem": "Binding energy per nucleon of a nucleus is a measure of its",
+    "options": [
+      "a) radius",
+      "b) mass",
+      "c) volume",
+      "d) stability"
+    ]
+  },
+  {
+    "id": "A1-2024-Q14",
+    "chapter": 13,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q14]",
+    "paperCode": "A1-2024",
+    "qNumber": 14,
+    "stem": "The nuclear force is",
+    "options": [
+      "a) attractive for distance r = 0.5 fm",
+      "b) attractive for distance r < 0.8 fm",
+      "c) repulsive for distance r > 0.8 fm",
+      "d) repulsive for distance r < 0.8 fm"
+    ],
+    "repeatGroupId": "pyq-ch13-1m-mcq-nuclear-force-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q14",
+    "chapter": 13,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q14]",
+    "paperCode": "A2-2024",
+    "qNumber": 14,
+    "stem": "Which one of the following is not a characteristic of Nuclear forces?",
+    "options": [
+      "(a) strongest forces",
+      "(b) saturated forces",
+      "(c) charge independent forces",
+      "(d) charge dependent forces"
+    ],
+    "repeatGroupId": "pyq-ch13-1m-mcq-nuclear-force-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A3-2024-Q14",
+    "chapter": 13,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q14]",
+    "paperCode": "A3-2024",
+    "qNumber": 14,
+    "stem": "Stellar energy is due to",
+    "options": [
+      "a) Nuclear fission",
+      "b) β-decay",
+      "c) α-decay",
+      "d) Thermonuclear fussion"
+    ]
+  },
+  {
+    "id": "A1-2024-Q19",
+    "chapter": 13,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q19]",
+    "paperCode": "A1-2024",
+    "qNumber": 19,
+    "stem": "Alpha particle is a ________ nucleus. [Options: decreasing, interference, helium, greater, diffraction, increasing]"
+  },
+  {
+    "id": "A2-2024-Q19",
+    "chapter": 13,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q19]",
+    "paperCode": "A2-2024",
+    "qNumber": 19,
+    "stem": "The breaking of ________ into two nuclei of intermediate masses and release of energy is called nuclear fission. [Options: Heavy nucleus, diffraction, attract, decreases, Lenz's law, repel]"
+  },
+  {
+    "id": "A3-2024-Q19",
+    "chapter": 13,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q19]",
+    "paperCode": "A3-2024",
+    "qNumber": 19,
+    "stem": "The nuclear density is ________ of its mass number. [Options: Diffraction, Circular, Silicon, Independent, Interference, AC generator]"
+  },
+  {
+    "id": "V1-2026-Q36",
+    "chapter": 13,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[V1-2026 Q36]",
+    "paperCode": "V1-2026",
+    "qNumber": 36,
+    "stem": "List three conclusions drawn from observations of binding energy per nucleon versus mass number curve."
+  },
+  {
+    "id": "26E204-Q36",
+    "chapter": 13,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[26E204 Q36]",
+    "paperCode": "26E204",
+    "qNumber": 36,
+    "stem": "Mention the three features of nuclear force.",
+    "repeatGroupId": "pyq-ch13-3m-sa-nuclear-force-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "M1-25-Q36",
+    "chapter": 13,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[M1-25 Q36]",
+    "paperCode": "M1-25",
+    "qNumber": 36,
+    "stem": "What is nuclear fission and fusion? Write any one neutron induced fission reaction of ²³⁵₉₂U isotope."
+  },
+  {
+    "id": "E1-25-Q36",
+    "chapter": 13,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[E1-25 Q36]",
+    "paperCode": "E1-25",
+    "qNumber": 36,
+    "stem": "Calculate the mass defect and binding energy (in MeV) of the nucleus ⁵⁶₂₆Fe from the following data: m_p = 1.007825 u, m_n = 1.008665 u, m(⁵⁶₂₆Fe) = 55.934939 u.",
+    "repeatGroupId": "pyq-ch13-3m-sa-binding-energy-num-3m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "H2-2025-Q36",
+    "chapter": 13,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[H2-2025 Q36]",
+    "paperCode": "H2-2025",
+    "qNumber": 36,
+    "stem": "a) What is meant by Nuclear fusion? Explain.\nb) Why it is called thermonuclear reaction?"
+  },
+  {
+    "id": "LX-2025-Q36",
+    "chapter": 13,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[LX-2025 Q36]",
+    "paperCode": "LX-2025",
+    "qNumber": 36,
+    "stem": "Mention the characteristic features of nuclear force.",
+    "repeatGroupId": "pyq-ch13-3m-sa-nuclear-force-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "X1-2025-Q36",
+    "chapter": 13,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[X1-2025 Q36]",
+    "paperCode": "X1-2025",
+    "qNumber": 36,
+    "stem": "Write any three properties of nuclear force.",
+    "repeatGroupId": "pyq-ch13-3m-sa-nuclear-force-3m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A1-2024-Q38",
+    "chapter": 13,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A1-2024 Q38]",
+    "paperCode": "A1-2024",
+    "qNumber": 38,
+    "stem": "Mass defect of ₇N¹⁴ is 0.11236 u. Calculate the binding energy and binding energy per nucleon in MeV.",
+    "repeatGroupId": "pyq-ch13-3m-sa-binding-energy-num-3m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q38",
+    "chapter": 13,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A2-2024 Q38]",
+    "paperCode": "A2-2024",
+    "qNumber": 38,
+    "stem": "Calculate binding energy of oxygen nucleus (₈¹⁶O) in MeV using the following data:\nMass of oxygen nucleus = 15.99053 u\nMass of a proton = 1.00727 u\nMass of a neutron = 1.00866 u"
+  },
+  {
+    "id": "A3-2024-Q38",
+    "chapter": 13,
+    "category": "3m-sa",
+    "marks": 3,
+    "sourceTag": "[A3-2024 Q38]",
+    "paperCode": "A3-2024",
+    "qNumber": 38,
+    "stem": "Determine the radius of nucleus of mass number 125. [Given R₀ = 1.2 × 10⁻¹⁵ m]"
+  },
+  {
+    "id": "V1-2026-Q15",
+    "chapter": 14,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[V1-2026 Q15]",
+    "paperCode": "V1-2026",
+    "qNumber": 15,
+    "stem": "Which of the following pairs are elemental semiconductors?",
+    "options": [
+      "a) Silicon and aluminium",
+      "b) Silicon and germanium",
+      "c) Germanium and cadmium",
+      "d) Aluminium and cadmium"
+    ],
+    "repeatGroupId": "pyq-ch14-1m-mcq-semi-gap-mcq",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "26E204-Q15",
+    "chapter": 14,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[26E204 Q15]",
+    "paperCode": "26E204",
+    "qNumber": 15,
+    "stem": "Which of the following elements has to be doped with silicon to obtain n-type semiconductor?",
+    "options": [
+      "a) Aluminium",
+      "b) Boron",
+      "c) Phosphorus",
+      "d) Indium"
+    ]
+  },
+  {
+    "id": "M1-25-Q15",
+    "chapter": 14,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[M1-25 Q15]",
+    "paperCode": "M1-25",
+    "qNumber": 15,
+    "stem": "The process of adding impurity to pure semiconductor is called:",
+    "options": [
+      "(a) Biasing",
+      "(b) Doping",
+      "(c) Rectifying",
+      "(d) Filtering"
+    ]
+  },
+  {
+    "id": "E1-25-Q15",
+    "chapter": 14,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[E1-25 Q15]",
+    "paperCode": "E1-25",
+    "qNumber": 15,
+    "stem": "The energy gap in conductors, semiconductors and insulators are E₁, E₂ and E₃ respectively. The relation between them is:",
+    "options": [
+      "(a) E₁ < E₂ < E₃",
+      "(b) E₁ > E₂ > E₃",
+      "(c) E₁ < E₂ > E₃",
+      "(d) E₁ = E₂ = E₃"
+    ],
+    "repeatGroupId": "pyq-ch14-1m-mcq-semi-gap-mcq",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "H2-2025-Q15",
+    "chapter": 14,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[H2-2025 Q15]",
+    "paperCode": "H2-2025",
+    "qNumber": 15,
+    "stem": "The impurity atoms added to a pure semiconductor crystal to convert it into p-type semiconductor are",
+    "options": [
+      "a) tetravalent",
+      "b) trivalent",
+      "c) pentavalent",
+      "d) hexavalent"
+    ]
+  },
+  {
+    "id": "LX-2025-Q15",
+    "chapter": 14,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[LX-2025 Q15]",
+    "paperCode": "LX-2025",
+    "qNumber": 15,
+    "stem": "The List – I and List – II respectively represent materials and energy band gap E_g. Identify the correct match.",
+    "options": [
+      "a) (i) – (q); (ii) – (r); (iii) – (p)",
+      "b) (i) – (r); (ii) – (p); (iii) – (q)",
+      "c) (i) – (p); (ii) – (r); (iii) – (q)",
+      "d) (i) – (r); (ii) – (q); (iii) – (p)"
+    ],
+    "matchTable": {
+      "col1Title": "List – I",
+      "col2Title": "List – II",
+      "rows": [
+        [
+          "(i)",
+          "Conductors",
+          "(p)",
+          "E_g > 3 eV"
+        ],
+        [
+          "(ii)",
+          "Insulators",
+          "(q)",
+          "E_g < 3 eV"
+        ],
+        [
+          "(iii)",
+          "Semiconductors",
+          "(r)",
+          "E_g = 0"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "X1-2025-Q15",
+    "chapter": 14,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[X1-2025 Q15]",
+    "paperCode": "X1-2025",
+    "qNumber": 15,
+    "stem": "The energy gap for silicon is :",
+    "options": [
+      "a) 0.72 eV",
+      "b) 1.1 eV",
+      "c) 3 eV",
+      "d) 5 eV"
+    ],
+    "repeatGroupId": "pyq-ch14-1m-mcq-semi-gap-mcq",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A1-2024-Q15",
+    "chapter": 14,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q15]",
+    "paperCode": "A1-2024",
+    "qNumber": 15,
+    "stem": "p-type semiconductor is electrically",
+    "options": [
+      "a) positive",
+      "b) negative",
+      "c) neutral",
+      "d) as temperature increases it becomes negative"
+    ]
+  },
+  {
+    "id": "A2-2024-Q15",
+    "chapter": 14,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q15]",
+    "paperCode": "A2-2024",
+    "qNumber": 15,
+    "stem": "An intrinsic semiconductor is",
+    "options": [
+      "(a) a substance having equal number of free electrons and holes at room temperature",
+      "(b) a substance having unequal number of free electrons and holes at room temperature",
+      "(c) a conductor at temperature T = 0 K",
+      "(d) an insulator at room temperature"
+    ]
+  },
+  {
+    "id": "A3-2024-Q15",
+    "chapter": 14,
+    "category": "1m-mcq",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q15]",
+    "paperCode": "A3-2024",
+    "qNumber": 15,
+    "stem": "In intrinsic semiconductors",
+    "options": [
+      "a) Only free electrons are present",
+      "b) Only holes are present",
+      "c) Number of free electrons are equal to the number of holes",
+      "d) Number of free electrons are not equal to the number of holes"
+    ]
+  },
+  {
+    "id": "A1-2024-Q20",
+    "chapter": 14,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A1-2024 Q20]",
+    "paperCode": "A1-2024",
+    "qNumber": 20,
+    "stem": "The value of energy band in insulators is ________ than 3 eV. [Options: decreasing, interference, helium, greater, diffraction, increasing]"
+  },
+  {
+    "id": "A2-2024-Q20",
+    "chapter": 14,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A2-2024 Q20]",
+    "paperCode": "A2-2024",
+    "qNumber": 20,
+    "stem": "When a p-n junction is in forward-biased as biased potential increases, the width of depletion region ________. [Options: Heavy nucleus, diffraction, attract, decreases, Lenz's law, repel]"
+  },
+  {
+    "id": "A3-2024-Q20",
+    "chapter": 14,
+    "category": "1m-fib",
+    "marks": 1,
+    "sourceTag": "[A3-2024 Q20]",
+    "paperCode": "A3-2024",
+    "qNumber": 20,
+    "stem": "________ is an example for elemental semiconductor. [Options: Diffraction, Circular, Silicon, Independent, Interference, AC generator]"
+  },
+  {
+    "id": "V1-2026-Q28",
+    "chapter": 14,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[V1-2026 Q28]",
+    "paperCode": "V1-2026",
+    "qNumber": 28,
+    "stem": "List out two differences between p-type and n-type semiconductors.",
+    "repeatGroupId": "pyq-ch14-2m-sa-p-vs-n-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "26E204-Q28",
+    "chapter": 14,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[26E204 Q28]",
+    "paperCode": "26E204",
+    "qNumber": 28,
+    "stem": "Distinguish between intrinsic and extrinsic semiconductors.",
+    "repeatGroupId": "pyq-ch14-2m-sa-intr-vs-extr-2m",
+    "repeatIndex": 1,
+    "repeatTotal": 2
+  },
+  {
+    "id": "M1-25-Q28",
+    "chapter": 14,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[M1-25 Q28]",
+    "paperCode": "M1-25",
+    "qNumber": 28,
+    "stem": "Name the majority charge carriers in (a) n-type of semiconductor (b) p-type of semiconductor."
+  },
+  {
+    "id": "E1-25-Q28",
+    "chapter": 14,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[E1-25 Q28]",
+    "paperCode": "E1-25",
+    "qNumber": 28,
+    "stem": "Write any two differences between p-type and n-type semiconductors.",
+    "repeatGroupId": "pyq-ch14-2m-sa-p-vs-n-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "H2-2025-Q28",
+    "chapter": 14,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[H2-2025 Q28]",
+    "paperCode": "H2-2025",
+    "qNumber": 28,
+    "stem": "a) Draw a diagram of unbiased depletion region of p-n junction showing immobile charges.\nb) What is meant by rectification?"
+  },
+  {
+    "id": "LX-2025-Q28",
+    "chapter": 14,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[LX-2025 Q28]",
+    "paperCode": "LX-2025",
+    "qNumber": 28,
+    "stem": "On which factors does the conductivity of extrinsic semiconductor depend?"
+  },
+  {
+    "id": "X1-2025-Q28",
+    "chapter": 14,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[X1-2025 Q28]",
+    "paperCode": "X1-2025",
+    "qNumber": 28,
+    "stem": "An intrinsic semi conductor crystal is doped with pentavalent atoms has an electron concentration of 5 × 10²² m⁻³. If, at thermal equilibrium, the intrinsic concentration n_i = 1.5 × 10¹⁶ m⁻³, find the hole concentration."
+  },
+  {
+    "id": "A1-2024-Q29",
+    "chapter": 14,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A1-2024 Q29]",
+    "paperCode": "A1-2024",
+    "qNumber": 29,
+    "stem": "Distinguish between intrinsic and extrinsic semiconductors.",
+    "repeatGroupId": "pyq-ch14-2m-sa-intr-vs-extr-2m",
+    "repeatIndex": 2,
+    "repeatTotal": 2
+  },
+  {
+    "id": "A2-2024-Q29",
+    "chapter": 14,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A2-2024 Q29]",
+    "paperCode": "A2-2024",
+    "qNumber": 29,
+    "stem": "Write any two differences between p-type and n-type semi conductors.",
+    "repeatGroupId": "pyq-ch14-2m-sa-p-vs-n-2m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  },
+  {
+    "id": "A3-2024-Q29",
+    "chapter": 14,
+    "category": "2m-sa",
+    "marks": 2,
+    "sourceTag": "[A3-2024 Q29]",
+    "paperCode": "A3-2024",
+    "qNumber": 29,
+    "stem": "Distinguish between conductors and insulators on the basis of band theory."
+  },
+  {
+    "id": "V1-2026-Q41",
+    "chapter": 14,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[V1-2026 Q41]",
+    "paperCode": "V1-2026",
+    "qNumber": 41,
+    "stem": "What is half wave rectifier? Describe with a circuit diagram, the working of a semiconductor diode as a half wave rectifier. Draw input and output waveforms.",
+    "repeatGroupId": "pyq-ch14-5m-derivation-hwr-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 3
+  },
+  {
+    "id": "26E204-Q41",
+    "chapter": 14,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[26E204 Q41]",
+    "paperCode": "26E204",
+    "qNumber": 41,
+    "stem": "i) What is a rectifier? (1)\nii) Draw the circuit diagram and input-output waveforms for half-wave rectifier. (2)\niii) Explain the working of half-wave rectifier. (2)",
+    "markSplit": "1+2+2",
+    "repeatGroupId": "pyq-ch14-5m-derivation-hwr-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 3
+  },
+  {
+    "id": "M1-25-Q41",
+    "chapter": 14,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[M1-25 Q41]",
+    "paperCode": "M1-25",
+    "qNumber": 41,
+    "stem": "What is rectification? Explain the working of full wave rectifier with neat circuit diagram. Also draw input and output waveform.",
+    "repeatGroupId": "pyq-ch14-5m-derivation-fwr-5m",
+    "repeatIndex": 1,
+    "repeatTotal": 6
+  },
+  {
+    "id": "E1-25-Q41",
+    "chapter": 14,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[E1-25 Q41]",
+    "paperCode": "E1-25",
+    "qNumber": 41,
+    "stem": "What is rectification? With a neat diagram, explain the working of p-n junction diode as full wave rectifier and hence draw input and output wave forms.",
+    "repeatGroupId": "pyq-ch14-5m-derivation-fwr-5m",
+    "repeatIndex": 2,
+    "repeatTotal": 6
+  },
+  {
+    "id": "H2-2025-Q41",
+    "chapter": 14,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[H2-2025 Q41]",
+    "paperCode": "H2-2025",
+    "qNumber": 41,
+    "stem": "a) Explain the classification of solids using band theory. (3)\nb) Give any two differences between intrinsic and extrinsic semiconductors. (2)",
+    "markSplit": "3+2"
+  },
+  {
+    "id": "LX-2025-Q41",
+    "chapter": 14,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[LX-2025 Q41]",
+    "paperCode": "LX-2025",
+    "qNumber": 41,
+    "stem": "a) What is full-wave rectifier? (1)\nb) Explain the working of a full-wave rectifier using neat circuit diagram. (3)\nc) Draw input-output waveforms of full-wave rectifier. (1)",
+    "markSplit": "1+3+1",
+    "repeatGroupId": "pyq-ch14-5m-derivation-fwr-5m",
+    "repeatIndex": 3,
+    "repeatTotal": 6
+  },
+  {
+    "id": "X1-2025-Q41",
+    "chapter": 14,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[X1-2025 Q41]",
+    "paperCode": "X1-2025",
+    "qNumber": 41,
+    "stem": "a) What is a rectifier? (1)\nb) With the help of a circuit diagram, input and output waveforms, explain the working of a full wave rectifier. (4)",
+    "markSplit": "1+4",
+    "repeatGroupId": "pyq-ch14-5m-derivation-fwr-5m",
+    "repeatIndex": 4,
+    "repeatTotal": 6
+  },
+  {
+    "id": "A1-2024-Q44",
+    "chapter": 14,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A1-2024 Q44]",
+    "paperCode": "A1-2024",
+    "qNumber": 44,
+    "stem": "What is a rectifier? Explain the working of p-n junction diode as a fullwave rectifier with circuit and input-output waveforms.",
+    "repeatGroupId": "pyq-ch14-5m-derivation-fwr-5m",
+    "repeatIndex": 5,
+    "repeatTotal": 6
+  },
+  {
+    "id": "A2-2024-Q44",
+    "chapter": 14,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A2-2024 Q44]",
+    "paperCode": "A2-2024",
+    "qNumber": 44,
+    "stem": "With a neat circuit diagram explain the working of p-n junction diodes as full wave rectifier, also draw input and output waveforms.",
+    "repeatGroupId": "pyq-ch14-5m-derivation-fwr-5m",
+    "repeatIndex": 6,
+    "repeatTotal": 6
+  },
+  {
+    "id": "A3-2024-Q44",
+    "chapter": 14,
+    "category": "5m-derivation",
+    "marks": 5,
+    "sourceTag": "[A3-2024 Q44]",
+    "paperCode": "A3-2024",
+    "qNumber": 44,
+    "stem": "What is rectification? Using p-n junction diode explain the working of half wave rectifier with circuit diagram and write the input and output waveform.",
+    "repeatGroupId": "pyq-ch14-5m-derivation-hwr-5m",
+    "repeatIndex": 3,
+    "repeatTotal": 3
+  }
+]

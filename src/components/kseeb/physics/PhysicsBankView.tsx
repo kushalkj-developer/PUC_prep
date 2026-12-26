@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { motion } from "framer-motion";
 import {
   ArrowLeft,
   ChevronDown,
@@ -18,17 +19,23 @@ import {
   CHAPTER_META,
   MARK_CATEGORIES,
   PAPER_INVENTORY,
+  PYQ_PAPER_INVENTORY,
   type MarkCategory,
   type PhysicsAnswer,
   type PhysicsQuestion,
 } from "../../../data/physics/types";
 import { PHYSICS_ANSWERS, PHYSICS_QUESTIONS } from "../../../data/physics/answers";
+import { PYQ_ANSWERS, PYQ_QUESTIONS } from "../../../data/physics/pyq-answers";
 import { PhysicsDiagram } from "./PhysicsDiagrams";
 import { ConservationAuditView } from "./ConservationAuditView";
 
 type WorkspaceTab = "chapters" | "audit";
 
-export function PhysicsBankView() {
+export function PhysicsBankView({ mode = "models" }: { mode?: "models" | "pyqs" }) {
+  const activeQuestions = mode === "pyqs" ? PYQ_QUESTIONS : PHYSICS_QUESTIONS;
+  const activeAnswers = mode === "pyqs" ? PYQ_ANSWERS : PHYSICS_ANSWERS;
+  const activeInventory = mode === "pyqs" ? PYQ_PAPER_INVENTORY : PAPER_INVENTORY;
+
   const [tab, setTab] = useState<WorkspaceTab>("chapters");
   const [selectedChapter, setSelectedChapter] = useState<number | null>(null);
   const [markFilter, setMarkFilter] = useState<MarkCategory | "all">("all");
@@ -41,6 +48,18 @@ export function PhysicsBankView() {
   const [zoom, setZoom] = useState(1);
 
   useEffect(() => {
+    setTab("chapters");
+    setSelectedChapter(null);
+    setMarkFilter("all");
+    setPaperFilter("all");
+    setRepeatsOnly(false);
+    setHighlightedGroup(null);
+    setQuery("");
+    setExpandedIds(new Set());
+    setLightbox(null);
+  }, [mode]);
+
+  useEffect(() => {
     if (!lightbox) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setLightbox(null);
@@ -51,19 +70,19 @@ export function PhysicsBankView() {
 
   const chapterSummaries = useMemo(() => {
     return CHAPTER_META.map((ch) => {
-      const qs = PHYSICS_QUESTIONS.filter((q) => q.chapter === ch.number);
+      const qs = activeQuestions.filter((q) => q.chapter === ch.number);
       const breakdown = MARK_CATEGORIES.map((c) => ({
         short: c.shortLabel,
         count: qs.filter((q) => q.category === c.id).length,
       })).filter((b) => b.count > 0);
       const topperCount = qs.filter((q) => {
-        const t = PHYSICS_ANSWERS[q.id]?.sourceType;
+        const t = activeAnswers[q.id]?.sourceType;
         return t === "topper" || t === "topper-plus-kseeb";
       }).length;
       const repeatCount = qs.filter((q) => q.repeatGroupId).length;
       return { ...ch, total: qs.length, breakdown, topperCount, repeatCount };
     });
-  }, []);
+  }, [activeQuestions, activeAnswers]);
 
   const currentChapterMeta = useMemo(
     () => CHAPTER_META.find((c) => c.number === selectedChapter) ?? null,
@@ -72,8 +91,8 @@ export function PhysicsBankView() {
 
   const chapterQuestions = useMemo(() => {
     if (selectedChapter === null) return [];
-    return PHYSICS_QUESTIONS.filter((q) => q.chapter === selectedChapter);
-  }, [selectedChapter]);
+    return activeQuestions.filter((q) => q.chapter === selectedChapter);
+  }, [activeQuestions, selectedChapter]);
 
   const markCounts = useMemo(() => {
     const counts: Record<string, number> = { all: chapterQuestions.length };
@@ -91,13 +110,15 @@ export function PhysicsBankView() {
       if (repeatsOnly && !q.repeatGroupId) return false;
       if (highlightedGroup && q.repeatGroupId !== highlightedGroup) return false;
       if (needle) {
-        const ans = PHYSICS_ANSWERS[q.id];
+        const ans = activeAnswers[q.id];
         const hay = [
           q.stem,
           q.sourceTag,
           ...(q.options ?? []),
           ans?.finalAnswer ?? "",
           ...(ans?.steps ?? []),
+          ans?.secondary?.finalAnswer ?? "",
+          ...(ans?.secondary?.steps ?? []),
         ]
           .join(" ")
           .toLowerCase();
@@ -105,7 +126,7 @@ export function PhysicsBankView() {
       }
       return true;
     });
-  }, [chapterQuestions, markFilter, paperFilter, repeatsOnly, highlightedGroup, query]);
+  }, [chapterQuestions, activeAnswers, markFilter, paperFilter, repeatsOnly, highlightedGroup, query]);
 
   const allVisibleExpanded =
     visibleQuestions.length > 0 && visibleQuestions.every((q) => expandedIds.has(q.id));
@@ -151,48 +172,73 @@ export function PhysicsBankView() {
       {/* Compact Unboxed Metadata & Mode Switch */}
       <div className="print-hide flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
         <p className="text-xs text-slate-400 tabular-nums">
-          14 chapters <span aria-hidden="true">·</span> 585 verbatim questions{" "}
-          <span aria-hidden="true">·</span> 13 papers (11 MQPs + 2 PYQs){" "}
-          <span aria-hidden="true">·</span> Priority: Topper 70/70 → Jeevith → KSEEB Scheme
+          {mode === "pyqs" ? (
+            <>
+              14 chapters <span aria-hidden="true">·</span> {activeQuestions.length} verbatim questions{" "}
+              <span aria-hidden="true">·</span> {activeInventory.length} PYQ papers (2024–2026){" "}
+              <span aria-hidden="true">·</span> Priority: Topper → Jeevith → KSEEB Scheme{" "}
+              <span aria-hidden="true">·</span> Dual solutions for all &gt;2M
+            </>
+          ) : (
+            <>
+              14 chapters <span aria-hidden="true">·</span> 585 verbatim questions{" "}
+              <span aria-hidden="true">·</span> 13 papers (11 MQPs + 2 PYQs){" "}
+              <span aria-hidden="true">·</span> Priority: Topper 70/70 → Jeevith → KSEEB Scheme
+            </>
+          )}
         </p>
 
         <div
           role="tablist"
           aria-label="Physics question bank view"
-          className="inline-flex items-center gap-1 rounded-lg border border-white/10 bg-white/[0.03] p-1"
+          className="inline-flex items-center gap-1 rounded-lg border border-white/10 bg-[#0D1424]/80 p-1"
         >
           <button
             type="button"
             role="tab"
             aria-selected={tab === "chapters"}
             onClick={() => setTab("chapters")}
-            className={`whitespace-nowrap rounded-md px-3 py-1.5 text-xs font-medium transition-colors ${
+            className={`relative whitespace-nowrap rounded-md px-3.5 py-1.5 text-xs font-medium transition-colors ${
               tab === "chapters"
-                ? "bg-cyan-400/20 text-cyan-200"
+                ? "text-sky-100"
                 : "text-slate-400 hover:text-slate-200"
             }`}
           >
-            Chapter Bank
+            {tab === "chapters" && (
+              <motion.span
+                layoutId="physics-tab-pill"
+                transition={{ type: "spring", stiffness: 420, damping: 32 }}
+                className="absolute inset-0 rounded-md bg-sky-400/20 border border-sky-400/35"
+              />
+            )}
+            <span className="relative z-10">Chapter Bank</span>
           </button>
           <button
             type="button"
             role="tab"
             aria-selected={tab === "audit"}
             onClick={() => setTab("audit")}
-            className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-md px-3 py-1.5 text-xs font-medium transition-colors ${
+            className={`relative inline-flex items-center gap-1.5 whitespace-nowrap rounded-md px-3.5 py-1.5 text-xs font-medium transition-colors ${
               tab === "audit"
-                ? "bg-cyan-400/20 text-cyan-200"
+                ? "text-sky-100"
                 : "text-slate-400 hover:text-slate-200"
             }`}
           >
-            <FileCheck2 size={13} aria-hidden="true" />
-            Conservation Audit
+            {tab === "audit" && (
+              <motion.span
+                layoutId="physics-tab-pill"
+                transition={{ type: "spring", stiffness: 420, damping: 32 }}
+                className="absolute inset-0 rounded-md bg-sky-400/20 border border-sky-400/35"
+              />
+            )}
+            <FileCheck2 size={13} className="relative z-10" aria-hidden="true" />
+            <span className="relative z-10">Conservation Audit</span>
           </button>
         </div>
       </div>
 
       {tab === "audit" ? (
-        <ConservationAuditView />
+        <ConservationAuditView mode={mode} />
       ) : selectedChapter === null ? (
         /* Chapter Picker Grid (Chapters 1–14) */
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -201,16 +247,16 @@ export function PhysicsBankView() {
               key={ch.number}
               type="button"
               onClick={() => openChapter(ch.number)}
-              className="group flex flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-left transition-colors duration-150 hover:border-cyan-400/35 hover:bg-white/[0.055] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
+              className="nova-surface-interactive group flex flex-col justify-between rounded-2xl p-5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
             >
               <div>
-                <div className="flex items-center justify-between gap-2 text-xs text-slate-400 tabular-nums">
+                <div className="flex items-center justify-between gap-2 font-mono text-[11px] text-slate-400 tabular-nums">
                   <span>
                     Chapter {String(ch.number).padStart(2, "0")} · {ch.part}
                   </span>
-                  <span className="font-medium text-cyan-300">{ch.total} Qs</span>
+                  <span className="font-semibold text-sky-300">{ch.total} Qs</span>
                 </div>
-                <h3 className="mt-2 text-base font-semibold text-white group-hover:text-cyan-100">
+                <h3 className="font-display mt-2 text-base font-bold text-white group-hover:text-sky-100">
                   {ch.title}
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-slate-400 tabular-nums">
@@ -225,7 +271,7 @@ export function PhysicsBankView() {
                   {" · "}
                   {ch.repeatCount} repeat-linked
                 </span>
-                <span className="font-medium text-cyan-300 transition-transform duration-150 group-hover:translate-x-0.5">
+                <span className="font-semibold text-sky-300 transition-transform duration-150 group-hover:translate-x-0.5">
                   Open chapter →
                 </span>
               </div>
@@ -348,8 +394,10 @@ export function PhysicsBankView() {
               aria-label="Filter by paper code"
               className="rounded-lg border border-white/10 bg-[#0b1120] px-3 py-2 text-xs text-slate-200 focus:border-cyan-400/60 focus:outline-none"
             >
-              <option value="all">All 13 papers</option>
-              {PAPER_INVENTORY.map((p) => (
+              <option value="all">
+                All {activeInventory.length} {mode === "pyqs" ? "PYQ papers" : "papers"}
+              </option>
+              {activeInventory.map((p) => (
                 <option key={p.code} value={p.code}>
                   {p.code} ({p.kind})
                 </option>
@@ -393,7 +441,7 @@ export function PhysicsBankView() {
                   key={q.id}
                   question={q}
                   index={idx + 1}
-                  answer={PHYSICS_ANSWERS[q.id]}
+                  answer={activeAnswers[q.id]}
                   expanded={expandedIds.has(q.id)}
                   onToggle={() => toggleAnswer(q.id)}
                   onCompareRepeat={(gid) =>
@@ -528,6 +576,7 @@ function QuestionCard({
         {srcMeta && (
           <span className="text-[11px] font-medium text-slate-300">
             Source: {srcMeta.label}
+            {answer?.secondary ? " · 2 solutions" : ""}
           </span>
         )}
       </div>
@@ -674,6 +723,83 @@ function QuestionCard({
               {/* Inline SVG Answer Diagram / Graph / Waveform / Energy Band */}
               {answer.answerDiagramKey && (
                 <PhysicsDiagram diagramKey={answer.answerDiagramKey} />
+              )}
+
+              {/* Secondary / Alternate Solution (Approach 2 for >2M PYQs) */}
+              {answer.secondary && (
+                <div className="mt-4 space-y-3 rounded-xl border border-cyan-400/20 bg-cyan-400/[0.03] p-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <span className="font-semibold text-cyan-200">
+                      Alternate Solution (Approach 2) ·{" "}
+                      {ANSWER_SOURCE_LABELS[answer.secondary.sourceType].label}
+                    </span>
+                    <span className="text-slate-400">{answer.secondary.sourceRef}</span>
+                  </div>
+
+                  {answer.secondary.finalAnswer && (
+                    <p className="font-mono text-xs font-semibold text-emerald-300">
+                      Ans: {answer.secondary.finalAnswer}
+                    </p>
+                  )}
+
+                  {answer.secondary.croppedImages && answer.secondary.croppedImages.length > 0 && (
+                    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                      {answer.secondary.croppedImages.map((img) => (
+                        <figure
+                          key={`sec-${img.src}`}
+                          className="overflow-hidden rounded-xl border border-white/10 bg-[#0b1120]"
+                        >
+                          <button
+                            type="button"
+                            onClick={() => onZoomImage(img.src, `${q.sourceTag} (Approach 2) — ${img.caption}`)}
+                            className="group relative block w-full overflow-hidden text-left"
+                          >
+                            <img
+                              src={img.src}
+                              alt={img.caption}
+                              loading="lazy"
+                              referrerPolicy="no-referrer"
+                              className="h-auto max-h-[380px] w-full bg-white object-contain transition-transform duration-150 group-hover:scale-[1.01]"
+                            />
+                            <span className="print-hide absolute bottom-2 right-2 inline-flex items-center gap-1 rounded bg-black/75 px-2 py-1 text-[10px] font-medium text-white">
+                              <ZoomIn size={11} aria-hidden="true" />
+                              Zoom
+                            </span>
+                          </button>
+                          <figcaption className="px-3 py-2 text-[11px] text-slate-400">
+                            {img.caption} · <span className="text-emerald-300">{img.marksCovered}</span>
+                          </figcaption>
+                        </figure>
+                      ))}
+                    </div>
+                  )}
+
+                  {answer.secondary.steps.length > 0 && (
+                    <ol className="list-decimal space-y-1.5 pl-5 text-xs leading-relaxed text-slate-200">
+                      {answer.secondary.steps.map((step, i) => (
+                        <li key={i}>{step}</li>
+                      ))}
+                    </ol>
+                  )}
+
+                  {answer.secondary.additionalPoints && answer.secondary.additionalPoints.length > 0 && (
+                    <div className="rounded-lg border border-amber-400/25 bg-amber-400/[0.06] p-3">
+                      <p className="text-xs font-semibold text-amber-200">
+                        {answer.secondary.additionalLabel ?? "Additional Points (KSEEB Scheme)"}
+                      </p>
+                      <ul className="mt-1.5 list-disc space-y-1 pl-4 text-xs leading-relaxed text-slate-200">
+                        {answer.secondary.additionalPoints.map((pt, i) => (
+                          <li key={i}>{pt}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+
+                  {answer.secondary.answerDiagramKey &&
+                    answer.secondary.answerDiagramKey !== answer.answerDiagramKey && (
+                      <PhysicsDiagram diagramKey={answer.secondary.answerDiagramKey} />
+                    )}
+                </div>
               )}
             </div>
           )}
